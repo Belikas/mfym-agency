@@ -43,3 +43,8 @@ La règle du pipeline prend le meilleur total parmi les pistes `scored`, pas par
 - superprof-code et n8n-productized : micro-entreprise nécessaire (cours de programmation pour adultes = hors services à la personne, pas de CESU) → même blocage A-07.
 - **prolific (27)** : seule pistes à 27 lançable sans A-07, 0 €, premier euro sous ~7 jours, ~80 €/mois. Prolific recrute activement en France (offres par ville, Paris inclus, 27/11). Inconnue : Prolific demande de déclarer les gains en « self-employed » → vérifier si un BNC non professionnel sans RNE suffit, avant de lancer.
 - **Proposition pour le 30/11** : test suivant = prolific (cashback en repli). Il ne remplace un test que si l'un des 3 tests en cours est tué ou mis en pause (maximum 3 tests à la fois).
+
+## Mise à jour du 28/11 07:30
+- Prolific vérifié (`prolific-fiscalite.md`) : 27 → **24**. Liste d'attente sans durée publiée, France absente des listes officielles, gains déclarés au fisc via DAC7, besoin d'immatriculation ni prouvé ni exclu (confiance low).
+- Cashback (26) redevient la proposition pour le 30/11. Fiscalité : aucune doctrine BOFiP trouvée sur le cashback (recherche du 28/11). La position « remise sur prix, non imposable » reste de source secondaire (low). Montants visés < 15 €, donc risque faible.
+- Le 30/11 : un 4e test exige de mettre un test en pause (3 au maximum). Candidat naturel : exp-01 (plafonné, kill date 06/12). Ne pas ajouter de demande à Baptiste tant qu'il n'a répondu à rien : une approbation de plus ne lève aucun blocage.

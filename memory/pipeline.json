@@ -617,20 +617,32 @@
      "kind": "job-board",
      "financial_interest": true,
      "finding": "27/11 : Prolific recrute activement des participants en France, par ville (Paris inclus) ; jusqu a 18 $/h (maximum, pas typique) ; paiement PayPal ; participant doit declarer ses gains comme independant ; screening 10-15 min."
+    },
+    {
+     "url": "https://researcher-help.prolific.com/en/articles/445266-how-much-should-i-pay-participants",
+     "kind": "official-help",
+     "financial_interest": false,
+     "finding": "28/11 : plancher 6 £/h (8 $), recommande 9 £/h, hors bonus. Retrait des 6 £/6 $ cumules via PayPal, conversion par PayPal (participant-help 3bfbb2). DAC7 : Prolific declare les gains au fisc du pays de residence (participant-help 445070). Liste d attente sans delai publie."
+    },
+    {
+     "url": "https://www.european-funding-guide.eu/fr/sondages-remuneres-impots",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "28/11 secondaire : sondages = BNC, 2042 C PRO, micro-entreprise non necessaire si occasionnel ; BOFiP/service-public non lus (403)."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": true,
    "scores": {
-    "time_to_first_euro": 4,
+    "time_to_first_euro": 3,
     "evidence": 3,
     "monthly_revenue": 1,
     "startup_cost": 5,
     "baptiste_hours": 2,
     "automation": 1,
-    "risk": 4
+    "risk": 3
    },
-   "total": 27,
+   "total": 24,
    "est_monthly_eur": 80,
    "startup_cost_eur": 0,
    "first_euro_days": 7,

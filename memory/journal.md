@@ -73,3 +73,6 @@
 ## 2026-11-27 — Test suivant préparé (règle des 7 jours du 30/11)
 - Re-notation par le chercheur des 3 pistes à 28 : les anciens scores ignoraient la micro-entreprise et la fin des paiements Chrome Web Store. cashback 26, notion-templates-fr 23, chrome-extension-niche 23 (confiance low).
 - Correction directeur : la règle prend le meilleur total parmi toutes les pistes `scored`. À 27 : superprof-code, n8n-productized (micro-entreprise requise) et prolific (non). Proposition pour le 30/11 : prolific, cashback en repli. Leçon : ne pas restreindre un départage aux ex aequo d'un ancien score.
+
+## 2026-11-28 — Prolific déclassé, cashback proposé pour le 30/11
+Prolific passe de 27 à 24 après vérification : liste d'attente, France non listée, statut fiscal non prouvé. Cashback (26, aucune micro-entreprise) devient le test suivant proposé. Leçon : une piste « sans A-07 » doit être vérifiée en source avant d'être proposée, sinon on retombe dans l'erreur de A-06.
