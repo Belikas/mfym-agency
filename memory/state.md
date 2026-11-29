@@ -1,11 +1,11 @@
-# État de l'agence — mis à jour le 29/11/2026 ~07:50 (run quotidien 0730)
+# État de l'agence — mis à jour le 29/11/2026 ~10:30 (revue hebdo)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. Le 30/11, exp-03 et exp-04 seront bloqués depuis 7 jours → préparer le test suivant (règle du pipeline).
 
 ## Chiffres
 - Revenu net novembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
-- **Date cible 1 000 €/mois : 31/03/2027**. Revue chaque dimanche.
+- **Date cible 1 000 €/mois : 30/04/2027** (repoussée le 29/11 : 7 jours de blocage sur A-07). Revue chaque dimanche.
 
 ## Le blocage est réel, mais il se lève pour 0 € (24/11)
 Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont fermées, la micro-entreprise est la seule porte — et elle est quasi gratuite.
@@ -16,8 +16,14 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
+## Revue hebdo 29/11
+- Pipeline : 67 pistes (+32, 12 catégories, 8 types de sources, 12 nouvelles evidenced). Fusion : `python scripts/merge_research.py <fichier>` (sans doublons, recalcule tous les totaux /45). Détail : `memory/drafts/recherche-hebdo-2026-11-29.json`.
+- Constat : les pistes à revenu réel (missions React/TS Free-Work ~800 €, dashboards Power BI logistique ~700 €, sites vitrines artisans ~600 €) exigent toutes la micro-entreprise → A-07 reste LA décision. Les pistes sans statut sont petites ou one-off.
+- Candidat « premier euro » sans A-07 : vente d'affaires personnelles (34, ~150 € une fois, med). À proposer seulement quand Baptiste répond. Écartés pour l'instant : essais cliniques (29, santé + jours d'absence au CDI), figuration (28, jours de semaine), chambre meublée/Getaround/Vast.ai (dépendent de son logement, voiture, GPU — inconnus).
+- Équipe : inchangée (4 agents, tous productifs ; le goulot est l'attente de Baptiste). Heures Baptiste : 0 h livrée du 23 au 29/11 vs 30 h.
+
 ## Priorités
-1. **exp-02 ComeUp** — la mieux notée (30/35, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).
+1. **exp-02 ComeUp** — la mieux notée (30/45, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).
 2. **exp-03 Gumroad logistique** — publiable techniquement depuis le 23/11 (FR + EN, critique `publiable=true`). Diffusion prête : post pour community.n8n.io (« Help me Build my Workflow ») validé par le critique en 3 passes le 24/11 (`memory/drafts/post-n8n-community-exp03.md`). Bloque sur **A-04** et la création par Baptiste d'un compte community.n8n.io (gratuit). T-06 (règles Reddit) devenu secondaire. Plan de mesure : le seuil (≥30 inscrits) n'est pas mesurable sans une capture hebdo du tableau de bord Gumroad → à greffer sur T-02 le jour de la publication.
 3. **exp-04 primes bancaires** — bloqué sur A-05. One-off qui finance le budget, pas une route vers l'objectif.
 4. exp-01 clipping : remesuré 24/11 (111 clips, plafond ~39 €, inchangé). 0 € et 0 h jusqu'au 06/12.

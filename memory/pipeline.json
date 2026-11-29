@@ -20,6 +20,18 @@
      "kind": "marketplace",
      "financial_interest": false,
      "finding": "70-230 € dans Paris"
+    },
+    {
+     "url": "https://edito.seloger.com/actualites/villes/paris-le-nombre-des-caves-louees-explose-163-depuis-le-debut-2017-article-22407.html",
+     "kind": "presse",
+     "financial_interest": true,
+     "finding": "Paris : nombre de caves louées +163 % depuis 2017."
+    },
+    {
+     "url": "https://www.pap.fr/bailleur/choisir-investissement/immobilier-la-cave-un-bon-plan-pour-investir/a19269",
+     "kind": "presse",
+     "financial_interest": true,
+     "finding": "Cave : 17 à 30 €/m²/mois à Paris ; revenus fonciers, micro-foncier 30 % sous 15 000 €."
     }
    ],
    "confidence": "med",
@@ -43,69 +55,212 @@
    "updated": "2026-11-22"
   },
   {
-   "id": "comeup-n8n-gigs",
-   "name": "Gigs n8n/IA sur ComeUp",
-   "category": "freelance-dev-ia",
-   "description": "Workflows n8n/IA en forfaits fixes pour TPE francophones.",
-   "edge": "Dev fort + agents qui livrent vite ; 0 avis au départ",
+   "id": "vente-affaires-personnelles",
+   "name": "Désencombrement : vente d'affaires personnelles (Vinted, Leboncoin)",
+   "category": "revente",
+   "description": "Vendre ce que Baptiste possède déjà sans l'avoir acheté pour revendre ; revente occasionnelle à prix inférieur à l'achat non imposable.",
+   "edge": "Aucun ; 0 € ; gain unique, non récurrent.",
    "sources": [
     {
-     "url": "https://comeup.com/fr/service/524736/configurer-et-automatiser-vos-workflows-n8n-sur-mesure",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "n8n à 165 € base, vendeur 470 ventes (mix)"
+     "url": "https://www.economie.gouv.fr/particuliers/vente-biens-declarer-revenus",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Bercy : vente de biens personnels, faut-il déclarer."
     },
     {
-     "url": "https://comeup.com/fr/service/467396/creer-et-gerer-vos-workflows-dautomatisation-avec-n8n",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "106 ventes, 85 avis, depuis 2022, dès 72 €"
+     "url": "https://www.legifiscal.fr/impots-personnels/impot-revenu/revenus-professionnels/imposition-ventes-biens-personnels.html",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Imposition des ventes de biens personnels ; achat pour revendre = imposable dès le 1er euro (abattement 305 € micro-BIC)."
     },
     {
-     "url": "https://comeup.com/fr/service/549446/automatiser-vos-devis-et-vos-relances-avec-n8n",
-     "kind": "marketplace",
+     "url": "https://www.vinted.fr/no-changes-to-taxes",
+     "kind": "doc-plateforme",
      "financial_interest": true,
-     "finding": "~20 services n8n/Make par page, entrées 20-40 $, plusieurs à 0 vente"
-    },
+     "finding": "Vinted : déclaration DAC7 à partir de 30 ventes ou 2 000 €."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 5,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 2,
+    "risk": 5
+   },
+   "total": 34,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 7,
+   "legal_notes": "Micro-entreprise NON requise : vente d'objets personnels d'occasion à prix inférieur à l'achat. Dès qu'on achète pour revendre, activité imposable (voir lead revente). Seuil plateforme DAC7 : 30 ventes ou 2 000 €/an.",
+   "first_test": "Lister 10 objets inutilisés sur Vinted/LBC cette semaine ; mesurer le CA en 30 jours.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "primes-bancaires",
+   "name": "Primes de bienvenue bancaires (one-off)",
+   "category": "primes",
+   "description": "Fortuneo 250 €, BoursoBank 180 €, Monabanq 280 €, BforBank 330 € (fenêtre courte au 09/12), Hello bank! 330 € (dont 200 € en bon d'achat, non vérifié en primaire). N26 et Orange Bank : offres mortes.",
+   "edge": "Aucun ; légal, plafonné ; compte et carte gratuits chez Fortuneo/BoursoBank donc coût réel ≈ 0",
+   "sources": [
     {
-     "url": "https://comeup.com/fr/terms-of-use",
+     "url": "https://www.fortuneo.fr/compte-bancaire/offre-exclusive-mobilite-sea",
      "kind": "official",
      "financial_interest": true,
-     "finding": "CGU art. 7.12.1 'Cas d'un Vendeur particulier' : le site edite les documents au nom et pour le compte du vendeur ; pour un particulier c'est un recepissé, pas une facture. Art. 3 : service 'professionnel ou non professionnel'."
+     "finding": "250 € (code FTNSEA, carte Gold + mobilité), valable 01/07-31/12/2026, compte et carte gratuits"
     },
     {
-     "url": "https://support-fr.comeup.com/article/1609-comment-devenir-vendeur",
+     "url": "https://www.boursobank.com/banque/compte-bancaire",
      "kind": "official",
      "financial_interest": true,
-     "finding": "'Etre particulier ou professionnel (aucun statut n'est impose)', 'tout le monde peut vendre'"
+     "finding": "180 € (code BBKOPE180) ; EasyMove exige seulement 'au moins un' prélèvement/virement récurrent, pas le salaire ; compte et carte Welcome gratuits"
     },
     {
-     "url": "https://support-fr.comeup.com/article/1605-est-ce-que-jai-besoin-de-declarer-mes-gains",
+     "url": "https://www.monabanq.com/fr/ma-prime.html",
      "kind": "official",
      "financial_interest": true,
-     "finding": "'tous les revenus percus sur ComeUp doivent etre declares, sans exception', transmission au fisc 'des le premier euro'"
+     "finding": "280 € en 5 tranches dont 60 € au 13ᵉ mois ; reprise intégrale si clôture <12 mois ; carte Pratiq+ 3,90 €/mois"
+    },
+    {
+     "url": "https://www.bforbank.com/",
+     "kind": "official",
+     "financial_interest": true,
+     "finding": "330 € (80+250 €) mais fenêtre 12/11-09/12/2026 ; carte 5 €/mois ; clause de reprise trouvée seulement pour l'assurance-vie, pas le compte courant"
+    },
+    {
+     "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111128/hello-bank-jusqua-330-euros-avantages-pour-ouvrir-un-compte-au-plus-tard-le-8-decembre",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "330 € dont 200 € en bon d'achat ; site officiel hellobank.fr inaccessible (403 systématique) donc non vérifié en primaire"
+    },
+    {
+     "url": "https://www.plus.transformation.gouv.fr/experiences/6146287_impossible-davoir-une-reponse-du-service-des-impots",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "SIP : ces gains doivent être déclarés dans la plupart des cas comme revenu imposable"
+    },
+    {
+     "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/mobilite-bancaire",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "Aucune limite légale au nombre de comptes ; fichage FICP lié aux incidents de paiement, pas au nombre d'ouvertures"
     }
    ],
    "confidence": "high",
    "evidenced": true,
    "scores": {
     "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 31,
+   "est_monthly_eur": 55,
+   "startup_cost_eur": 0,
+   "first_euro_days": 20,
+   "legal_notes": "Imposable au barème IR au-delà de 305 €/an de gains divers (abattement), pas de retenue automatique ; mobilité bancaire n'exige généralement pas le salaire principal (texte exact confirmé chez BoursoBank) ; reprise si clôture <12 mois chez Monabanq (confirmé), zone grise ailleurs ; Hello bank! et BforBank à valider avant le 08/12 et 09/12/2026 respectivement. Détail complet : memory/benchmarks/primes-bancaires.md",
+   "first_test": "Ouvrir un compte Fortuneo (code FTNSEA, carte Gold CB Mastercard) : 5 paiements carte en 90 j + mobilité bancaire sur un prélèvement non-salarial ; seuil ≥160 € crédités sous 90 j",
+   "status": "scored",
+   "updated": "2026-11-23"
+  },
+  {
+   "id": "shopmium-quoty-odr",
+   "name": "Offres remboursées (Shopmium, Quoty) sur courses déjà prévues",
+   "category": "primes-indemnites",
+   "description": "Apps d'offres de remboursement : économies sur courses déjà faites ; 80 % des utilisateurs économisent jusqu'à 5 €/mois (étude Quoty), cumul d'apps jusqu'à ~60 €/mois selon un guide promo.",
+   "edge": "Aucun ; effet négligeable face à l'objectif 1 000 €/mois.",
+   "sources": [
+    {
+     "url": "https://fr.custplace.com/shopmium",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Avis clients Shopmium (remboursement rapide)."
+    },
+    {
+     "url": "https://apps.apple.com/fr/app/shopmium-promos-cashback/id453007855",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "App Store : 4,7/5 sur ~50 800 avis (chiffres publics)."
+    },
+    {
+     "url": "https://www.detective-banque.fr/cashback/shopmium-avis/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Trustpilot 3,3/5 sur 424 avis ; site à liens d'affiliation."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
     "evidence": 3,
-    "monthly_revenue": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 2,
+    "risk": 5
+   },
+   "total": 31,
+   "est_monthly_eur": 15,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Micro-entreprise NON requise : remboursement d'achat = réduction de prix, pas un revenu. Impact négligeable.",
+   "first_test": "Installer 2 apps sur les courses habituelles ; suivre les € remboursés sur 4 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "site-vitrine-artisans",
+   "name": "Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress)",
+   "category": "services-tpe",
+   "description": "Vendre des sites 5 pages : médiane 3 800 € (2 000 à 8 000 €) selon baromètre ; freelances entrée de gamme 800 à 3 000 €.",
+   "edge": "Dev front ; Claude Code accélère la production ; peut cibler la logistique/transport.",
+   "sources": [
+    {
+     "url": "https://www.lafabriquedunet.fr/creation-site-vitrine/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Baromètre juillet 2026 : médiane 3 800 € pour un vitrine."
+    },
+    {
+     "url": "https://www.codeur.com/projects/481321-creation-d-un-site-vitrine-moderne-pour-activite-locale-artisan-ind",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Appel d'offres réel d'un artisan (budget public)."
+    },
+    {
+     "url": "https://comeup.com/fr/experts/creation-site-vitrine-freelance",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Offre ComeUp concurrente : nombreux vendeurs, prix bas."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 4,
     "startup_cost": 5,
     "baptiste_hours": 3,
     "automation": 3,
     "risk": 4
    },
-   "total": 30,
-   "est_monthly_eur": 350,
+   "total": 31,
+   "est_monthly_eur": 600,
    "startup_cost_eur": 0,
-   "first_euro_days": 14,
-   "legal_notes": "CORRIGE le 24/11 : aucun statut n'est exige par la plateforme. CGU art. 7.12.1 'Cas d'un Vendeur particulier' ; art. 3 : prestation 'qu'elle soit professionnelle ou non professionnelle' ; FAQ officielle 'Etre particulier ou professionnel (aucun statut n'est impose)'. ComeUp edite le document de vente au nom du vendeur (recepissé, pas facture, pour un particulier) : rien a facturer. Revenus integralement declarables (BNC, 2042) et transmis au fisc des le premier euro. Commission 20 % HT (offre gratuite) ou 1 EUR/commande avec ComeUp Plus ; prix 15-5000 EUR ; retrait 3-5 jours ouvres via Hyperwallet. Zone grise restante : la frontiere vente occasionnelle / activite habituelle est un critere qualitatif sans seuil chiffre officiel (confiance med) - elle concerne la repetition des ventes, donc la micro-entreprise redevient necessaire des que ca vend regulierement. Detail : memory/benchmarks/facturer-sans-statut.md",
-   "first_test": "3 gigs (60/150/300 €) ; seuil ≥1 vente et ≥3 contacts en 21 j",
-   "status": "testing",
-   "updated": "2026-11-24",
-   "experiment_id": "exp-02-comeup-gigs"
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise (prestation de service). Vérifier clause de non-concurrence du CDI.",
+   "first_test": "Après immatriculation : 5 réponses à appels d'offres Codeur de sites artisans ; objectif 1 devis signé en 4 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
   },
   {
    "id": "gbp-optimisation",
@@ -235,6 +390,83 @@
    "experiment_id": "exp-01-clipping-mesure"
   },
   {
+   "id": "comeup-n8n-gigs",
+   "name": "Gigs n8n/IA sur ComeUp",
+   "category": "freelance-dev-ia",
+   "description": "Workflows n8n/IA en forfaits fixes pour TPE francophones.",
+   "edge": "Dev fort + agents qui livrent vite ; 0 avis au départ",
+   "sources": [
+    {
+     "url": "https://comeup.com/fr/service/524736/configurer-et-automatiser-vos-workflows-n8n-sur-mesure",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "n8n à 165 € base, vendeur 470 ventes (mix)"
+    },
+    {
+     "url": "https://comeup.com/fr/service/467396/creer-et-gerer-vos-workflows-dautomatisation-avec-n8n",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "106 ventes, 85 avis, depuis 2022, dès 72 €"
+    },
+    {
+     "url": "https://comeup.com/fr/service/549446/automatiser-vos-devis-et-vos-relances-avec-n8n",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "~20 services n8n/Make par page, entrées 20-40 $, plusieurs à 0 vente"
+    },
+    {
+     "url": "https://comeup.com/fr/terms-of-use",
+     "kind": "official",
+     "financial_interest": true,
+     "finding": "CGU art. 7.12.1 'Cas d'un Vendeur particulier' : le site edite les documents au nom et pour le compte du vendeur ; pour un particulier c'est un recepissé, pas une facture. Art. 3 : service 'professionnel ou non professionnel'."
+    },
+    {
+     "url": "https://support-fr.comeup.com/article/1609-comment-devenir-vendeur",
+     "kind": "official",
+     "financial_interest": true,
+     "finding": "'Etre particulier ou professionnel (aucun statut n'est impose)', 'tout le monde peut vendre'"
+    },
+    {
+     "url": "https://support-fr.comeup.com/article/1605-est-ce-que-jai-besoin-de-declarer-mes-gains",
+     "kind": "official",
+     "financial_interest": true,
+     "finding": "'tous les revenus percus sur ComeUp doivent etre declares, sans exception', transmission au fisc 'des le premier euro'"
+    },
+    {
+     "url": "https://uphunt.io/blog/upwork-ai-consultant-hourly-rate-2026-data",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Upwork automation (n8n/Make) : médiane 15 à 30 $/h, 7,1 % des offres à 100 $/h et plus (août-oct 2026)."
+    },
+    {
+     "url": "https://www.upwork.com/jobs/~022064050611472933006",
+     "kind": "job-board",
+     "financial_interest": false,
+     "finding": "Offre réelle Upwork : AI Automation Engineer n8n, make, Claude."
+    }
+   ],
+   "confidence": "high",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 29,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "CORRIGE le 24/11 : aucun statut n'est exige par la plateforme. CGU art. 7.12.1 'Cas d'un Vendeur particulier' ; art. 3 : prestation 'qu'elle soit professionnelle ou non professionnelle' ; FAQ officielle 'Etre particulier ou professionnel (aucun statut n'est impose)'. ComeUp edite le document de vente au nom du vendeur (recepissé, pas facture, pour un particulier) : rien a facturer. Revenus integralement declarables (BNC, 2042) et transmis au fisc des le premier euro. Commission 20 % HT (offre gratuite) ou 1 EUR/commande avec ComeUp Plus ; prix 15-5000 EUR ; retrait 3-5 jours ouvres via Hyperwallet. Zone grise restante : la frontiere vente occasionnelle / activite habituelle est un critere qualitatif sans seuil chiffre officiel (confiance med) - elle concerne la repetition des ventes, donc la micro-entreprise redevient necessaire des que ca vend regulierement. Detail : memory/benchmarks/facturer-sans-statut.md",
+   "first_test": "3 gigs (60/150/300 €) ; seuil ≥1 vente et ≥3 contacts en 21 j",
+   "status": "testing",
+   "updated": "2026-11-24",
+   "experiment_id": "exp-02-comeup-gigs"
+  },
+  {
    "id": "codeur-n8n-ai-projects",
    "name": "Appels d'offres Codeur.com (n8n, chatbot, agent IA)",
    "category": "freelance-dev-ia",
@@ -279,6 +511,98 @@
    "first_test": "15 devis <1000 € en 2 sem ; seuil ≥2 shortlists, ≥1 mission",
    "status": "parked",
    "updated": "2026-11-24"
+  },
+  {
+   "id": "essais-cliniques-volontaire-sain",
+   "name": "Essais cliniques rémunérés (volontaire sain)",
+   "category": "primes-indemnites",
+   "description": "Participer à des essais de phase 1 / bioéquivalence en centre (Île-de-France) : indemnité versée par le promoteur, plafonnée à 6 000 €/12 mois, inscription au fichier national des volontaires.",
+   "edge": "Aucun savoir-faire requis ; disponibilité sur congés/week-ends ; 0 € de démarrage.",
+   "sources": [
+    {
+     "url": "https://www.sante.fr/node/7561111",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Page ouverte : indemnité exceptionnelle, plafond 6 000 € par période de 12 mois, fixée par le CPP, déclarée dans un fichier national ; frais remboursés en plus."
+    },
+    {
+     "url": "https://www.quechoisir.org/enquete-participer-a-un-essai-clinique-les-risques-sont-ils-payants-n73891/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Enquête UFC-Que Choisir sur la rémunération et les risques des essais cliniques."
+    },
+    {
+     "url": "https://www.lna-sante.com/app/uploads/2025/07/lexique-capr.pdf",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Lexique : l'indemnité n'est ni un salaire ni un honoraire (traitement fiscal à confirmer, sante.fr ne le précise pas)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 29,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise NON requise : indemnité de participation (ni salaire ni honoraire) plafonnée à 6 000 €/12 mois ; traitement fiscal exact à confirmer (non vérifié sur page officielle). Compatible CDI mais séjours de 2 à 10 jours : à poser en congés.",
+   "first_test": "Inscription sur 2 sites de recrutement de centres ; objectif : 1 pré-sélection en 3 semaines. Risque santé : lire le consentement, refuser les essais invasifs.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "chambre-meublee-residence",
+   "name": "Louer une chambre meublée dans sa résidence principale",
+   "category": "location-actifs",
+   "description": "Louer une chambre : revenus exonérés d'impôt si le loyer reste sous le plafond au m² (IdF ~213 €/m²/an en 2025, soit ~213 €/mois pour 12 m²) ; dispositif signalé comme s'éteignant fin 2026.",
+   "edge": "Dépend de la situation de logement de Baptiste (propriétaire ou bail autorisant) : à vérifier avant tout.",
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744?lang=fr",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Fiche officielle sur l'impôt des revenus d'une location meublée (non ouverte, vue en résultat de recherche)."
+    },
+    {
+     "url": "https://www.pap.fr/bailleur/location-vide-meuble/quand-la-location-meublee-est-elle-exoneree-d-impot/a12159",
+     "kind": "presse",
+     "financial_interest": true,
+     "finding": "Exonération sous plafond de loyer (213 €/m² IdF 2025) ; page 403 à l'ouverture, contenu vu via résumé de recherche."
+    },
+    {
+     "url": "https://www.legifiscal.fr/placements/immobilier/investissements-locatifs/locations-en-meuble-champ-dapplication-et-exonerations.html",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Plafonds BOFiP 206 €/m² (2024) et 199 € (2023) en IdF ; dépassement = tout imposable."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 29,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise NON requise (location meublée d'une pièce de la résidence principale, exonérée sous plafond ; sinon LMNP à déclarer). Sous-location interdite sans accord du bailleur.",
+   "first_test": "Vérifier statut du logement ; si OK, annonce sur 2 sites de colocation/chambre, loyer sous le plafond.",
+   "status": "scored",
+   "updated": "2026-11-29"
   },
   {
    "id": "claude-skills-bundle",
@@ -328,35 +652,333 @@
    "experiment_id": "exp-03-skills-gumroad"
   },
   {
-   "id": "notion-templates-fr",
-   "name": "Templates Notion/Excel niche FR",
-   "category": "produits-numeriques",
-   "description": "Templates pour public FR précis.",
-   "edge": "Niche FR",
+   "id": "figuration-cinema",
+   "name": "Figuration / silhouette cinéma et TV (Île-de-France)",
+   "category": "emploi-salarie",
+   "description": "Contrats de figuration payés en salaire (minimum ~107 € brut/jour, silhouettes 150 à 250 €) via agences de figuration et castings.",
+   "edge": "Aucun ; disponible en semaine uniquement sur congés.",
    "sources": [
     {
-     "url": "https://www.notion.com/fr/help/selling-on-marketplace",
-     "kind": "official",
+     "url": "https://www.nrmagazine.com/?p=43892",
+     "kind": "presse",
      "financial_interest": false,
-     "finding": "Marketplace Notion : liste d'attente + approbation ; pas de compteur de ventes public vérifiable"
+     "finding": "Figurant : minimum journalier 107 € brut en 2025, silhouette muette 150,04 €, parlante 250,01 €."
     },
     {
-     "url": "https://www.indiehackers.com/post/15000-from-selling-a-notion-template-the-process-and-results-ee64d3bf8f",
+     "url": "https://www.artcena.fr/precis-juridique/droit-du-travail/embauche-et-contrats-de-travail/statut-des-figurants",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Statut juridique du figurant (salarié du spectacle, convention collective)."
+    },
+    {
+     "url": "https://www.lyoncapitale.fr/actualite/clovis-cornillac-cherche-des-figurants-pour-un-film-tourne-a-lyon",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Annonce réelle de casting : figurants payés 105 € brut/jour."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise NON requise : rémunéré en salaire (fiche de paie). Vérifier clause d'exclusivité/autorisation de cumul dans le CDI.",
+   "first_test": "S'inscrire sur 2 fichiers de figuration IdF ; objectif : 1 journée tournée en 4 semaines (congé à poser).",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "vast-ai-gpu",
+   "name": "Location du GPU du PC (Vast.ai)",
+   "category": "location-actifs",
+   "description": "Mettre un GPU grand public en location sur Vast.ai : ~0,36 $/h médian pour une RTX 4090, net 30 à 150 $/mois après électricité selon l'utilisation.",
+   "edge": "PC allumé en permanence ; sait administrer Linux/Docker. Dépend du GPU réel de Baptiste.",
+   "sources": [
+    {
+     "url": "https://vast.ai/article/how-much-money-can-you-earn-renting-out-your-gpu-on-vast-ai",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Estimations de revenus fournies par la plateforme."
+    },
+    {
+     "url": "https://dev.to/samhartley_dev/i-expanded-my-gpu-rental-fleet-to-6-cards-heres-what-happened-to-my-earnings-38oj",
      "kind": "forum",
      "financial_interest": false,
-     "finding": "Cas isolé 15 000 $ sur un template EN, audience préexistante ; non représentatif"
+     "finding": "Retour d'un hôte indépendant avec 6 cartes."
     },
     {
-     "url": "https://gumroad.com/discover?query=notion%20template%20fran%C3%A7ais",
+     "url": "https://computeprices.com/providers/vast/gpus/rtx4090",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Prix médian RTX 4090 ~0,36 $/h ; plancher 0,13 $/h."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 28,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 20,
+   "legal_notes": "Location de biens mobiliers : revenus imposables à déclarer ; immatriculation probablement non requise tant que occasionnel (à confirmer). Conflit possible avec l'usage du PC pour l'agence.",
+   "first_test": "Vérifier le GPU de Baptiste (1 min) ; si >= RTX 3060, calculer le net avec le calculateur Vast.ai avant installation.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "free-work-react-missions",
+   "name": "Missions courtes dev React/TypeScript (Free-Work, Malt, hors IA)",
+   "category": "freelance-dev",
+   "description": "Missions de dev front/full-stack au TJM : Free-Work indique 337 € en direct / 382 € via ESN pour le front-end ; estimations 450 à 565 € pour React.",
+   "edge": "Stack React/TS/Supabase ; mais disponibilité 1 à 2 jours/mois seulement (CDI).",
+   "sources": [
+    {
+     "url": "https://www.free-work.com/fr/tech-it/developpeur-front-end-javascript-node-react-angular-vue/rate-tjm-freelance",
+     "kind": "job-board",
+     "financial_interest": true,
+     "finding": "TJM moyen front-end : 337 € direct, 382 € via intermédiaire."
+    },
+    {
+     "url": "https://www.blogdumoderateur.com/freelance-tech-taux-journaliers-moyens-metier-2026/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Taux journaliers moyens freelance tech 2026."
+    },
+    {
+     "url": "https://www.codeur.com/developpeur/react/tarif",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "TJM React sur Codeur nettement plus bas (~135 €/j) : marketplace généraliste."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 28,
+   "est_monthly_eur": 800,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise requise (prestation de dev). Vérifier clause d'exclusivité et non-concurrence du CDI.",
+   "first_test": "Après immatriculation : profil Free-Work + 10 candidatures ciblées missions <= 5 jours ; objectif 1 mission en 4 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "getaround-voiture",
+   "name": "Location de sa voiture entre particuliers (Getaround)",
+   "category": "location-actifs",
+   "description": "Mettre sa voiture en location : commission ~30 % assurance incluse ; revenus cités 150 à 800 €/mois selon ville/modèle.",
+   "edge": "Dépend de la possession d'un véhicule (non vérifié).",
+   "sources": [
+    {
+     "url": "https://www.impots.gouv.fr/professionnel/questions/je-mets-en-location-ma-voiture-un-outil-ou-un-bien-divers-sur-un-site",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Revenus de location de voiture imposables et à déclarer."
+    },
+    {
+     "url": "https://businessornot.fr/creation-entreprise/louer-sa-voiture-entre-particuliers-en-2026-combien-ca-rapporte-vraiment",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "150 à 300 €/mois sans optimisation ; commission ~30 % (lien de parrainage possible)."
+    },
+    {
+     "url": "https://www.moneyvox.fr/impot/actualites/103580/airbnb-le-bon-coin-vinted-blablacar-comment-declarer-vos-gains-2025-aux-impots",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Comment déclarer les gains de plateformes ; non préremplis."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 3,
+    "risk": 2
+   },
+   "total": 28,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 20,
+   "legal_notes": "Micro-entreprise NON requise tant que location occasionnelle de son véhicule (revenu à déclarer, BIC non professionnel) ; à confirmer si activité habituelle. Risque assurance/dégâts/franchise.",
+   "first_test": "Seulement si Baptiste possède une voiture peu utilisée : simulation Getaround pour son modèle/ville.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "wordpress-maintenance-abo",
+   "name": "Abonnements maintenance WordPress/sites TPE",
+   "category": "services-tpe",
+   "description": "Forfaits mensuels de maintenance : freelances ComeUp 33 à 114 $/mois, agences 49 à 599 $/mois ; appels d'offres Codeur récurrents.",
+   "edge": "Automatisation (mises à jour, monitoring) via scripts/n8n ; revenu récurrent.",
+   "sources": [
+    {
+     "url": "https://comeup.com/fr/service/538245/assurer-la-maintenance-mensuelle-de-votre-site-wordpress-woocommerce",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Formules mensuelles ComeUp 33,44 à 114,17 $."
+    },
+    {
+     "url": "https://www.codeur.com/projects/480367-technicien-wordpress-woocommerce-maintenance-recurrente-4-sites",
      "kind": "marketplace",
      "financial_interest": false,
-     "finding": "Recherche FR Gumroad : aucun compteur ventes/avis lisible par fetch (page vide) ; marché FR non mesuré"
+     "finding": "Appel d'offres réel : maintenance récurrente de 4 sites."
     },
     {
-     "url": "https://kupkaike.com/blog/notion-templates-passive-income-how-much-can-you-earn",
+     "url": "https://seahawkmedia.com/fr/wordpress/forfaits-de-maintenance-wordpress/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Forfaits agence 49 à 599 $/mois."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise (prestation de service).",
+   "first_test": "Après immatriculation : 1 offre ComeUp + 5 réponses Codeur ; objectif 3 abonnés à 40 €/mois.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "superprof-code",
+   "name": "Cours programmation/IA (Superprof)",
+   "category": "gig-local",
+   "description": "Cours Python/automatisation IA en visio le soir.",
+   "edge": "Dev pro",
+   "sources": [
+    {
+     "url": "https://www.superprof.fr/cours/programmation/paris/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Moyenne Paris 31 €/h, 9 à 79 €/h"
+    },
+    {
+     "url": "https://www.superprof.fr/cours/python/paris-12/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "27-35 €/h par arrondissement"
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 27,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Micro-entreprise BNC",
+   "first_test": "Annonce 40 €/h ; seuil ≥2 élèves en 3 sem",
+   "status": "scored",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "n8n-productized-service",
+   "name": "Automatisation n8n/Claude productisée (template + installation)",
+   "category": "services-tpe",
+   "description": "Offre à prix fixe dans une niche, livrée avec installation.",
+   "edge": "Dev IA + logistique",
+   "sources": [
+    {
+     "url": "https://community.n8n.io/t/do-people-actually-pay-for-n8n-templates-or-only-for-someone-to-set-them-up/326627",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Templates seuls ne se vendent pas ; l'installation oui"
+    },
+    {
+     "url": "https://learnwithhasan.com/digital-product-ideas/n8n-workflow-templates/",
      "kind": "article",
      "financial_interest": true,
-     "finding": "Médiane Gumroad ~72 $/mois ; Gumroad prend 10 % + 0,50 $ (30 % via Discover)"
+     "finding": "Chiffres non sourcés"
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 500,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Micro-entreprise ; pas de données employeur",
+   "first_test": "2 offres 150-300 € + 30 messages ; seuil 1 commande",
+   "status": "scored",
+   "updated": "2026-11-22"
+  },
+  {
+   "id": "honeygain-bande-passante",
+   "name": "Partage de bande passante (Honeygain/Pawns)",
+   "category": "revenu-passif",
+   "description": "Application qui revend la connexion inutilisée : 5 à 20 $/mois par appareil, 1er retrait en plusieurs mois.",
+   "edge": "PC allumé 24/7 ; aucun travail.",
+   "sources": [
+    {
+     "url": "https://www.honeygain.com/fr/honeygain-review/",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Estimation éditeur jusqu'à 20 $/mois ; retrait avec frais 2 $ + 2 %."
+    },
+    {
+     "url": "https://dollarsprout.com/honeygain-review/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Test tiers (lien affilié) : 5 à 15 $/mois, 1er paiement 20 $ en 4 à 7 mois."
     }
    ],
    "confidence": "low",
@@ -366,88 +988,202 @@
     "evidence": 2,
     "monthly_revenue": 1,
     "startup_cost": 5,
-    "baptiste_hours": 3,
-    "automation": 3,
+    "baptiste_hours": 5,
+    "automation": 5,
     "risk": 3
    },
-   "total": 23,
-   "est_monthly_eur": 80,
+   "total": 27,
+   "est_monthly_eur": 10,
    "startup_cost_eur": 0,
-   "first_euro_days": 30,
-   "legal_notes": "Vente répétée = activité habituelle : micro-entreprise requise (A-07). Gumroad/Notion gèrent la TVA.",
-   "first_test": "5 templates ; seuil 3 ventes",
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise NON requise a priori (montants dérisoires). Vérifier les CGU de la box internet et la sécurité du réseau domestique.",
+   "first_test": "Non prioritaire : n'atteint pas 1 000 €/mois ; test sans effort sur 1 mois seulement si PC déjà allumé.",
    "status": "scored",
-   "updated": "2026-11-27"
+   "updated": "2026-11-29"
   },
   {
-   "id": "primes-bancaires",
-   "name": "Primes de bienvenue bancaires (one-off)",
-   "category": "primes",
-   "description": "Fortuneo 250 €, BoursoBank 180 €, Monabanq 280 €, BforBank 330 € (fenêtre courte au 09/12), Hello bank! 330 € (dont 200 € en bon d'achat, non vérifié en primaire). N26 et Orange Bank : offres mortes.",
-   "edge": "Aucun ; légal, plafonné ; compte et carte gratuits chez Fortuneo/BoursoBank donc coût réel ≈ 0",
+   "id": "respondent-experts-b2b",
+   "name": "Entretiens d'experts B2B payés (Respondent, User Interviews)",
+   "category": "micro-travail",
+   "description": "Interviews de professionnels : 60 à 100 $/h courant ; exemple réel : 125 $ pour 75 min sur les workflows logistiques.",
+   "edge": "10 ans+ d'expérience logistique = profil recherché, sans rien produire.",
    "sources": [
     {
-     "url": "https://www.fortuneo.fr/compte-bancaire/offre-exclusive-mobilite-sea",
-     "kind": "official",
+     "url": "https://www.userinterviews.com/blog/research-incentives-report",
+     "kind": "doc-plateforme",
      "financial_interest": true,
-     "finding": "250 € (code FTNSEA, carte Gold + mobilité), valable 01/07-31/12/2026, compte et carte gratuits"
+     "finding": "25 000+ sessions : 74 % offrent 60 à 100 $/h aux professionnels."
     },
     {
-     "url": "https://www.boursobank.com/banque/compte-bancaire",
-     "kind": "official",
-     "financial_interest": true,
-     "finding": "180 € (code BBKOPE180) ; EasyMove exige seulement 'au moins un' prélèvement/virement récurrent, pas le salaire ; compte et carte Welcome gratuits"
-    },
-    {
-     "url": "https://www.monabanq.com/fr/ma-prime.html",
-     "kind": "official",
-     "financial_interest": true,
-     "finding": "280 € en 5 tranches dont 60 € au 13ᵉ mois ; reprise intégrale si clôture <12 mois ; carte Pratiq+ 3,90 €/mois"
-    },
-    {
-     "url": "https://www.bforbank.com/",
-     "kind": "official",
-     "financial_interest": true,
-     "finding": "330 € (80+250 €) mais fenêtre 12/11-09/12/2026 ; carte 5 €/mois ; clause de reprise trouvée seulement pour l'assurance-vie, pas le compte courant"
-    },
-    {
-     "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111128/hello-bank-jusqua-330-euros-avantages-pour-ouvrir-un-compte-au-plus-tard-le-8-decembre",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "330 € dont 200 € en bon d'achat ; site officiel hellobank.fr inaccessible (403 systématique) donc non vérifié en primaire"
-    },
-    {
-     "url": "https://www.plus.transformation.gouv.fr/experiences/6146287_impossible-davoir-une-reponse-du-service-des-impots",
-     "kind": "official",
+     "url": "https://www.craigslist.org/view/d/clovis-research-study-for-logistics/odvGZTmQJEKL19VEB2hxRj",
+     "kind": "forum",
      "financial_interest": false,
-     "finding": "SIP : ces gains doivent être déclarés dans la plupart des cas comme revenu imposable"
+     "finding": "Annonce réelle : étude logistique 75 min = 125 $."
     },
     {
-     "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/mobilite-bancaire",
-     "kind": "official",
-     "financial_interest": false,
-     "finding": "Aucune limite légale au nombre de comptes ; fichage FICP lié aux incidents de paiement, pas au nombre d'ouvertures"
+     "url": "https://respondent.io/platform/incentive-payouts",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Incitations de 5 à 1 000 $."
     }
    ],
-   "confidence": "high",
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Micro-entreprise : revenus non commerciaux étrangers, requise si récurrent (à confirmer). Risque employeur : ne pas divulguer de données internes, vérifier la clause de confidentialité.",
+   "first_test": "Profil sur 2 plateformes (logistique, dev) ; objectif 1 étude payée en 4 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "framer-templates",
+   "name": "Templates payants Framer Marketplace",
+   "category": "produits-numeriques",
+   "description": "Vendre des templates de sites Framer ; le créateur garde 100 % des ventes de templates + commissions de parrainage sur abonnements.",
+   "edge": "Dev front ; mais compétence design requise (edge faible).",
+   "sources": [
+    {
+     "url": "https://www.framer.com/help/articles/how-the-creator-program-works/",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Page ouverte : 100 % des ventes conservées ; commissions de parrainage pour templates ; taux/seuil non publiés."
+    },
+    {
+     "url": "https://www.framer.com/community/posts/K43h1XBVuYQ3pCnpYpQFcN/",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Créateur : 224,36 $ gagnés en 3 mois."
+    },
+    {
+     "url": "https://uxdesign.cc/framer-is-killing-the-marketplace-or-are-they-cc96a67763b3",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Marché saturé, visibilité algorithmique erratique."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise requise (vente de créations numériques via plateforme étrangère) ; droits d'auteur à confirmer.",
+   "first_test": "Benchmark d'abord : relever ventes/prix de 10 templates top et de 10 templates récents dans la niche visée ; décider ensuite.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "sondages-toluna-isay",
+   "name": "Sondages rémunérés (Toluna, Ipsos iSay)",
+   "category": "micro-travail",
+   "description": "Panels de sondages : 0,25 à 1 € par sondage, seuils de retrait 5 à 35 € selon plateforme.",
+   "edge": "Aucun ; 0 € de démarrage ; rendement très faible.",
+   "sources": [
+    {
+     "url": "https://amonavis.fr/toluna",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Avis utilisateurs Toluna (seuils, plaintes sur récompenses)."
+    },
+    {
+     "url": "https://bonsplansmania.fr/article/ipsos-isay-sondages-remuneres-avis-recompenses-2026",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "iSay : seuil 1 527 points pour 15 € (vérifié 14/10/2026)."
+    },
+    {
+     "url": "https://www.1parrainage.com/blog/posts/Meilleurs-sites-sondage",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Comparatif ; aucun chiffre de gain mensuel fiable."
+    }
+   ],
+   "confidence": "med",
    "evidenced": true,
    "scores": {
     "time_to_first_euro": 3,
-    "evidence": 4,
-    "monthly_revenue": 2,
+    "evidence": 3,
+    "monthly_revenue": 1,
     "startup_cost": 5,
-    "baptiste_hours": 5,
+    "baptiste_hours": 4,
     "automation": 1,
     "risk": 4
    },
-   "total": 31,
-   "est_monthly_eur": 55,
+   "total": 27,
+   "est_monthly_eur": 15,
    "startup_cost_eur": 0,
-   "first_euro_days": 20,
-   "legal_notes": "Imposable au barème IR au-delà de 305 €/an de gains divers (abattement), pas de retenue automatique ; mobilité bancaire n'exige généralement pas le salaire principal (texte exact confirmé chez BoursoBank) ; reprise si clôture <12 mois chez Monabanq (confirmé), zone grise ailleurs ; Hello bank! et BforBank à valider avant le 08/12 et 09/12/2026 respectivement. Détail complet : memory/benchmarks/primes-bancaires.md",
-   "first_test": "Ouvrir un compte Fortuneo (code FTNSEA, carte Gold CB Mastercard) : 5 paiements carte en 90 j + mobilité bancaire sur un prélèvement non-salarial ; seuil ≥160 € crédités sous 90 j",
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise NON requise (gains minimes en cartes/virements).",
+   "first_test": "Non prioritaire : n'ouvrir que si Baptiste a des temps morts ; mesurer le gain/heure.",
    "status": "scored",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "freelance-powerbi-logistique",
+   "name": "Dashboards Excel/Power BI/VBA pour PME logistiques (freelance)",
+   "category": "freelance-dev",
+   "description": "Missions data/automatisation Excel VBA et Power BI en supply chain ; profils Malt à 250 à 720 €/j ; mission Power BI Paris à 630 €/j.",
+   "edge": "Expérience logistique + dev : maîtrise métier (OTIF, taux de service) rare chez les devs.",
+   "sources": [
+    {
+     "url": "https://www.malt.fr/profile/maximelachaux",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Profil Excel/VBA automatisation logistique à 400 €/jour."
+    },
+    {
+     "url": "https://www.wizbii.com/company/collective-work/job/data-analyst-senior-power-bi-paris-freelance",
+     "kind": "job-board",
+     "financial_interest": false,
+     "finding": "Offre réelle : Data Analyst Power BI Paris, TJM 630 €."
+    },
+    {
+     "url": "https://www.malt.fr/profile/jeanphilippelambert",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Profil Power BI/SAP/VBA supply chain."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 700,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise requise. Risque employeur : ne pas utiliser de données/méthodes de l'employeur ; vérifier la non-concurrence.",
+   "first_test": "Après immatriculation : profil Malt orienté logistique + 5 candidatures sur missions courtes.",
+   "status": "scored",
+   "updated": "2026-11-29"
   },
   {
    "id": "cashback",
@@ -500,209 +1236,6 @@
    "first_test": "1 achat prévu",
    "status": "scored",
    "updated": "2026-11-27"
-  },
-  {
-   "id": "chrome-extension-niche",
-   "name": "Extension Chrome IA de niche (freemium)",
-   "category": "micro-saas",
-   "description": "Extension à usage précis, Pro 5-15 €/mois.",
-   "edge": "Dev rapide",
-   "sources": [
-    {
-     "url": "https://www.indiehackers.com/post/ive-been-working-on-my-first-saas-chrome-extension-for-2-years-and-reached-36-mrr-de06d0000e",
-     "kind": "forum",
-     "financial_interest": false,
-     "finding": "36 $ MRR après 2 ans"
-    },
-    {
-     "url": "https://www.indiehackers.com/post/6-weeks-in-52-installs-0-revenue-heres-what-i-ve-learned-so-far-8bfcdad1b0",
-     "kind": "forum",
-     "financial_interest": false,
-     "finding": "52 installs, 0 revenu après 6 semaines"
-    },
-    {
-     "url": "https://9to5google.com/2020/03/12/chrome-web-store-fee/",
-     "kind": "article",
-     "financial_interest": false,
-     "finding": "Frais développeur 5 $ unique ; paiements natifs CWS supprimés : Stripe/ExtensionPay requis"
-    },
-    {
-     "url": "https://bigideasdb.com/how-to-monetize-a-chrome-extension",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "57 % à 0 $/mois, 6 % >1000 $"
-    },
-    {
-     "url": "https://www.exitbid.io/blog/monetize-chrome-extension-2026",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "Conversion free->payant 0,3-1 %"
-    },
-    {
-     "url": "memory/benchmarks/extension-chrome-logistique.md",
-     "kind": "marketplace",
-     "financial_interest": false,
-     "finding": "29/11 : niches logistiques testées. Suivi colis en masse saturé en gratuit (leader 2 000 utilisateurs, gratuit, Ship24/AfterShip couvrent) ; validateur SSCC/GTIN sans demande (seul concurrent : 3 utilisateurs). Plafond 60-100 EUR/mois brut."
-    }
-   ],
-   "confidence": "low",
-   "evidenced": false,
-   "scores": {
-    "time_to_first_euro": 2,
-    "evidence": 2,
-    "monthly_revenue": 2,
-    "startup_cost": 4,
-    "baptiste_hours": 2,
-    "automation": 4,
-    "risk": 3
-   },
-   "total": 23,
-   "est_monthly_eur": 300,
-   "startup_cost_eur": 5,
-   "first_euro_days": 60,
-   "legal_notes": "Encaisser via Stripe de façon répétée exige micro-entreprise (A-07). 5 $ CWS + commissions Stripe.",
-   "first_test": "≥100 installs et 1 payant en 14 j",
-   "status": "parked",
-   "updated": "2026-11-27",
-   "notes": "29/11 : niches logistiques (a) et (b) écartées, parquée jusqu'à une niche avec demande payante démontrée."
-  },
-  {
-   "id": "superprof-code",
-   "name": "Cours programmation/IA (Superprof)",
-   "category": "gig-local",
-   "description": "Cours Python/automatisation IA en visio le soir.",
-   "edge": "Dev pro",
-   "sources": [
-    {
-     "url": "https://www.superprof.fr/cours/programmation/paris/",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "Moyenne Paris 31 €/h, 9 à 79 €/h"
-    },
-    {
-     "url": "https://www.superprof.fr/cours/python/paris-12/",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "27-35 €/h par arrondissement"
-    }
-   ],
-   "confidence": "med",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 3,
-    "monthly_revenue": 3,
-    "startup_cost": 5,
-    "baptiste_hours": 1,
-    "automation": 1,
-    "risk": 5
-   },
-   "total": 27,
-   "est_monthly_eur": 350,
-   "startup_cost_eur": 0,
-   "first_euro_days": 14,
-   "legal_notes": "Micro-entreprise BNC",
-   "first_test": "Annonce 40 €/h ; seuil ≥2 élèves en 3 sem",
-   "status": "scored",
-   "updated": "2026-11-22"
-  },
-  {
-   "id": "prolific",
-   "name": "Prolific — études rémunérées",
-   "category": "micro-travail-ia",
-   "description": "Études académiques payées.",
-   "edge": "Aucun",
-   "sources": [
-    {
-     "url": "https://sidehustleschool.com/reviews/prolific/",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "Min 6 £/h, typique 8-15 $/h"
-    },
-    {
-     "url": "https://dev.to/remmy_lennon_5071aba9e7dc/micro-jobs-in-2026-what-the-research-actually-shows-2nj3",
-     "kind": "article",
-     "financial_interest": false,
-     "finding": "Réaliste 30-85 $/mois"
-    },
-    {
-     "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4862622101",
-     "kind": "job-board",
-     "financial_interest": true,
-     "finding": "27/11 : Prolific recrute activement des participants en France, par ville (Paris inclus) ; jusqu a 18 $/h (maximum, pas typique) ; paiement PayPal ; participant doit declarer ses gains comme independant ; screening 10-15 min."
-    },
-    {
-     "url": "https://researcher-help.prolific.com/en/articles/445266-how-much-should-i-pay-participants",
-     "kind": "official-help",
-     "financial_interest": false,
-     "finding": "28/11 : plancher 6 £/h (8 $), recommande 9 £/h, hors bonus. Retrait des 6 £/6 $ cumules via PayPal, conversion par PayPal (participant-help 3bfbb2). DAC7 : Prolific declare les gains au fisc du pays de residence (participant-help 445070). Liste d attente sans delai publie."
-    },
-    {
-     "url": "https://www.european-funding-guide.eu/fr/sondages-remuneres-impots",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "28/11 secondaire : sondages = BNC, 2042 C PRO, micro-entreprise non necessaire si occasionnel ; BOFiP/service-public non lus (403)."
-    }
-   ],
-   "confidence": "low",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 3,
-    "monthly_revenue": 1,
-    "startup_cost": 5,
-    "baptiste_hours": 2,
-    "automation": 1,
-    "risk": 3
-   },
-   "total": 24,
-   "est_monthly_eur": 80,
-   "startup_cost_eur": 0,
-   "first_euro_days": 7,
-   "legal_notes": "Revenus a declarer. A VERIFIER avant lancement : Prolific qualifie le participant de self-employed ; en France, BNC non professionnel declarable sans RNE ou activite habituelle exigeant la micro-entreprise ? (cf. benchmarks/facturer-sans-statut.md)",
-   "first_test": "1 sem ; seuil ≥8 €/h",
-   "status": "scored",
-   "updated": "2026-11-27"
-  },
-  {
-   "id": "n8n-productized-service",
-   "name": "Automatisation n8n/Claude productisée (template + installation)",
-   "category": "services-tpe",
-   "description": "Offre à prix fixe dans une niche, livrée avec installation.",
-   "edge": "Dev IA + logistique",
-   "sources": [
-    {
-     "url": "https://community.n8n.io/t/do-people-actually-pay-for-n8n-templates-or-only-for-someone-to-set-them-up/326627",
-     "kind": "forum",
-     "financial_interest": false,
-     "finding": "Templates seuls ne se vendent pas ; l'installation oui"
-    },
-    {
-     "url": "https://learnwithhasan.com/digital-product-ideas/n8n-workflow-templates/",
-     "kind": "article",
-     "financial_interest": true,
-     "finding": "Chiffres non sourcés"
-    }
-   ],
-   "confidence": "low",
-   "evidenced": false,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 2,
-    "monthly_revenue": 3,
-    "startup_cost": 5,
-    "baptiste_hours": 2,
-    "automation": 3,
-    "risk": 4
-   },
-   "total": 27,
-   "est_monthly_eur": 500,
-   "startup_cost_eur": 0,
-   "first_euro_days": 21,
-   "legal_notes": "Micro-entreprise ; pas de données employeur",
-   "first_test": "2 offres 150-300 € + 30 messages ; seuil 1 commande",
-   "status": "scored",
-   "updated": "2026-11-22"
   },
   {
    "id": "n8n-creator-hub",
@@ -802,6 +1335,18 @@
      "kind": "forum",
      "financial_interest": false,
      "finding": "Un seul avis"
+    },
+    {
+     "url": "https://players.playtestcloud.com/article/118-rewards-a-summary",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "PlaytestCloud : ~9 $ pour un test de 15 min, aucun minimum de retrait."
+    },
+    {
+     "url": "https://ie.trustpilot.com/review/playtestcloud.com?page=5",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "~160 avis Trustpilot : tests rares (1 à 2/mois), paiements parfois rejetés."
     }
    ],
    "confidence": "low",
@@ -823,6 +1368,46 @@
    "first_test": "3 plateformes ; seuil ≥14 € en 14 j",
    "status": "scored",
    "updated": "2026-11-22"
+  },
+  {
+   "id": "apify-actors",
+   "name": "Actors Apify monétisés (scrapers à la demande)",
+   "category": "micro-saas",
+   "description": "Publier des Actors (scrapers/automations) sur l'Apify Store en pay-per-event ; Apify garde 20 % + coûts de plateforme, paie chaque mois.",
+   "edge": "Python/TS/n8n, sait scraper proprement ; Claude Code accélère le build.",
+   "sources": [
+    {
+     "url": "https://docs.apify.com/platform/actors/publishing/monetize",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Modèle pay-per-event, commission 20 % + usage plateforme, paiement mensuel."
+    },
+    {
+     "url": "https://help.apify.com/en/articles/8684010-how-does-actor-monetization-work",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Marge négative possible si les prix ne couvrent pas les coûts de run ; aucun revenu moyen publié."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 26,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise requise (BNC, revenus de prestation/logiciel versés par plateforme étrangère).",
+   "first_test": "Publier 1 Actor gratuit sur une niche FR précise, vérifier runs/utilisateurs publics du Store avant de passer en payant (kill à 4 semaines si < 20 utilisateurs).",
+   "status": "scored",
+   "updated": "2026-11-29"
   },
   {
    "id": "etsy-sheets-fr",
@@ -985,6 +1570,144 @@
    "updated": "2026-11-22"
   },
   {
+   "id": "udemy-cours-fr",
+   "name": "Cours vidéo FR sur Udemy (Claude Code / n8n)",
+   "category": "produits-numeriques",
+   "description": "Créer un cours en français ; Udemy reverse 37 % sur ventes organiques, 97 % sur ventes via lien/coupon de l'auteur.",
+   "edge": "Expertise Claude Code/n8n démontrable ; marché FR moins saturé.",
+   "sources": [
+    {
+     "url": "https://support.udemy.com/hc/articles/229605008-Instructor-revenue-share",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "37 % organique, 97 % avec lien/coupon de l'instructeur ; abonnements en baisse à 15 % en 2026."
+    },
+    {
+     "url": "https://www.learningrevolution.net/udemy-business-model/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Guide Udemy 2026 (affiliation probable) ; aucun revenu moyen FR trouvé."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 50,
+   "legal_notes": "Droits d'auteur d'un cours : régime artiste-auteur à confirmer vs micro-entreprise (point juridique incertain pour la vidéo pédagogique). Pas de chiffre vérifié FR.",
+   "first_test": "Prévalider la demande : nb d'étudiants des cours concurrents FR sur Udemy avant de produire.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "focus-groups-etudes",
+   "name": "Focus groups et entretiens d'études de marché rémunérés (Paris)",
+   "category": "micro-travail",
+   "description": "Panels de cabinets d'études : 50 à 200 € pour un focus group de 2 h ; entretiens professionnels jusqu'à ~100 €/15 min.",
+   "edge": "Profil pro (logistique, dev) recherché en B2B.",
+   "sources": [
+    {
+     "url": "https://www.intotheminds.com/fr/focus-group",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Cabinet d'études : 50 à 200 € pour 2 h selon profil."
+    },
+    {
+     "url": "https://www.sisinternational.com/fr/solutions/groupes-de-discussion/rejoindre-des-groupes-de-discussion",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Cabinet qui recrute des participants à Paris."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 25,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Indemnités de participation : micro-entreprise non requise pour une participation isolée (à déclarer) ; requise si récurrent. Confidentialité employeur à respecter.",
+   "first_test": "S'inscrire à 3 panels de cabinets ; objectif 1 étude acceptée en 4 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "prolific",
+   "name": "Prolific — études rémunérées",
+   "category": "micro-travail-ia",
+   "description": "Études académiques payées.",
+   "edge": "Aucun",
+   "sources": [
+    {
+     "url": "https://sidehustleschool.com/reviews/prolific/",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "Min 6 £/h, typique 8-15 $/h"
+    },
+    {
+     "url": "https://dev.to/remmy_lennon_5071aba9e7dc/micro-jobs-in-2026-what-the-research-actually-shows-2nj3",
+     "kind": "article",
+     "financial_interest": false,
+     "finding": "Réaliste 30-85 $/mois"
+    },
+    {
+     "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4862622101",
+     "kind": "job-board",
+     "financial_interest": true,
+     "finding": "27/11 : Prolific recrute activement des participants en France, par ville (Paris inclus) ; jusqu a 18 $/h (maximum, pas typique) ; paiement PayPal ; participant doit declarer ses gains comme independant ; screening 10-15 min."
+    },
+    {
+     "url": "https://researcher-help.prolific.com/en/articles/445266-how-much-should-i-pay-participants",
+     "kind": "official-help",
+     "financial_interest": false,
+     "finding": "28/11 : plancher 6 £/h (8 $), recommande 9 £/h, hors bonus. Retrait des 6 £/6 $ cumules via PayPal, conversion par PayPal (participant-help 3bfbb2). DAC7 : Prolific declare les gains au fisc du pays de residence (participant-help 445070). Liste d attente sans delai publie."
+    },
+    {
+     "url": "https://www.european-funding-guide.eu/fr/sondages-remuneres-impots",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "28/11 secondaire : sondages = BNC, 2042 C PRO, micro-entreprise non necessaire si occasionnel ; BOFiP/service-public non lus (403)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 7,
+   "legal_notes": "Revenus a declarer. A VERIFIER avant lancement : Prolific qualifie le participant de self-employed ; en France, BNC non professionnel declarable sans RNE ou activite habituelle exigeant la micro-entreprise ? (cf. benchmarks/facturer-sans-statut.md)",
+   "first_test": "1 sem ; seuil ≥8 €/h",
+   "status": "scored",
+   "updated": "2026-11-27"
+  },
+  {
    "id": "algora-bounties",
    "name": "Bounties open source Algora",
    "category": "bounties",
@@ -1023,6 +1746,282 @@
    "first_test": "4 PR 100-500 $ ; seuil 1 paiement en 4 sem",
    "status": "scored",
    "updated": "2026-11-22"
+  },
+  {
+   "id": "adobe-stock-ia",
+   "name": "Contributeur Adobe Stock (images/vecteurs IA retouchés)",
+   "category": "produits-numeriques",
+   "description": "Vendre des illustrations/vecteurs générés puis retouchés ; Adobe accepte le contenu génératif étiqueté.",
+   "edge": "Génération par lots automatisée ; mais taux de rejet élevé.",
+   "sources": [
+    {
+     "url": "https://community.adobe.com/questions-38/how-can-i-earn-money-from-adobe-stock-contributor-using-ai-no-using-photoshop-and-illustrator-1641514",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Fil de contributeurs : ~90 % de rejets, besoin de retouche."
+    },
+    {
+     "url": "https://community.adobe.com/t5/stock-contributors-discussions/adobe-stock-2024-contributor-bonus/td-p/14865239",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Bonus Firefly reçu = 1,00 $ pour des contributeurs."
+    },
+    {
+     "url": "https://blog.adobe.com/en/publish/2024/09/10/adobe-stock-continued-commitments-to-creators",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Adobe annonce des gains de contributeurs au plus haut (non chiffrés)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 2
+   },
+   "total": 24,
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 0,
+   "first_euro_days": 40,
+   "legal_notes": "Droits d'auteur, mais protection d'images générées par IA incertaine en droit français ; micro-entreprise ou artiste-auteur à confirmer.",
+   "first_test": "Non prioritaire : évidence défavorable (rejets, bonus 1 $). Ne tester qu'avec 20 images en lot.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "insee-enqueteur",
+   "name": "Enquêteur terrain INSEE (contrat public à temps partiel)",
+   "category": "emploi-salarie",
+   "description": "Enquêtes auprès de ménages en Île-de-France ; offres France Travail récurrentes (~2 100 € brut/mois à temps complet) ; modèle de contrat autorisant d'autres activités.",
+   "edge": "Horaires flexibles possibles mais tournées en soirée/week-end ; compatible avec un CDI sous réserve.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/191SCWS",
+     "kind": "job-board",
+     "financial_interest": false,
+     "finding": "Offre enquêteur terrain INSEE (78) ; ~2 113 € brut/mois à temps complet."
+    },
+    {
+     "url": "https://lawinsider.com/fr/contracts/aNdo0jLgVfA",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Modèle de contrat vacataire INSEE : peut exercer d'autres activités pour d'autres employeurs (non daté, à vérifier)."
+    },
+    {
+     "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE6941.pdf",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Question parlementaire : enquêteurs désormais contractuels de la fonction publique."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise NON requise : contrat salarié public. Cumul avec le CDI à déclarer à l'employeur (clause d'exclusivité à vérifier) ; offres à temps partiel non confirmées.",
+   "first_test": "Vérifier sur le site INSEE/France Travail s'il existe des postes à temps partiel IdF ; candidature seulement si ≥ 10 h/semaine possibles.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "utest-testio-qa",
+   "name": "Crowdtesting QA payé au bug (uTest, Test IO)",
+   "category": "micro-travail",
+   "description": "Chasse de bugs sur apps de clients ; 5 à 50 $ par bug valide ; paie très variable, rejets fréquents.",
+   "edge": "Dev/QA ; bon profil technique pour trouver des bugs valides.",
+   "sources": [
+    {
+     "url": "https://test.io/blog/test-apps-make-money/",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Jusqu'à 50 $ par bug valide selon sévérité."
+    },
+    {
+     "url": "https://www.glassdoor.com/Reviews/Employee-Review-uTest-E370465-RVW42235069",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Avis testeurs : bonne expérience mais paiements très bas."
+    },
+    {
+     "url": "https://au.trustpilot.com/review/utest.com",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Avis Trustpilot : paie imprévisible, bugs rejetés."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 24,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise si régulier (prestation indépendante payée en USD) ; montants dérisoires hors seuil.",
+   "first_test": "Non prioritaire : à n'envisager que comme complément ; 1 cycle de test pour mesurer la paie réelle.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "medium-partner-fr",
+   "name": "Medium Partner Program (articles tech)",
+   "category": "contenu",
+   "description": "Articles payants sur Medium ; revenus variables 5 à 25 $ pour 1 000 lectures de membres ; contenu non anglophone moins rémunérateur.",
+   "edge": "Expertise Claude Code/n8n ; production de contenu automatisable.",
+   "sources": [
+    {
+     "url": "https://help.medium.com/hc/en-us/articles/360036691193-Calculating-earnings-in-the-Partner-Program",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Medium ne publie pas de taux par lecture."
+    },
+    {
+     "url": "https://medium.com/write-a-catalyst/i-spent-6-months-making-0-12-on-medium-then-i-changed-these-thing-80fc7b8211c4",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Témoignage : 6 mois à 0,12 $ avant optimisation."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 24,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Revenus de contenu versés par plateforme étrangère : micro-entreprise vraisemblablement requise ; à confirmer.",
+   "first_test": "Non prioritaire (en anglais seulement) ; 3 articles pour mesurer.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "shopify-freelance-fr",
+   "name": "Dev Shopify (Liquid) freelance pour boutiques FR",
+   "category": "freelance-dev",
+   "description": "Missions de maintenance/évolutions Shopify ; TJM relevé sur Codeur ~145 € ; offre pléthorique de freelances.",
+   "edge": "Dev front ; edge faible vs profils spécialisés.",
+   "sources": [
+    {
+     "url": "https://www.codeur.com/developpeur/shopify/tarif",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "TJM moyen Shopify ~145 € (juin 2026)."
+    },
+    {
+     "url": "https://www.codeur.com/projects/471363-freelance-shopify-maintenance-evolutions-ponctuelles",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Appel d'offres réel de maintenance Shopify."
+    },
+    {
+     "url": "https://www.malt.fr/profile/tidianekamagate",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Nombreux profils Malt Shopify/Liquid : offre abondante."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise requise.",
+   "first_test": "Ne pas lancer avant les autres leads freelance ; 3 candidatures Codeur test.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "notion-templates-fr",
+   "name": "Templates Notion/Excel niche FR",
+   "category": "produits-numeriques",
+   "description": "Templates pour public FR précis.",
+   "edge": "Niche FR",
+   "sources": [
+    {
+     "url": "https://www.notion.com/fr/help/selling-on-marketplace",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "Marketplace Notion : liste d'attente + approbation ; pas de compteur de ventes public vérifiable"
+    },
+    {
+     "url": "https://www.indiehackers.com/post/15000-from-selling-a-notion-template-the-process-and-results-ee64d3bf8f",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Cas isolé 15 000 $ sur un template EN, audience préexistante ; non représentatif"
+    },
+    {
+     "url": "https://gumroad.com/discover?query=notion%20template%20fran%C3%A7ais",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Recherche FR Gumroad : aucun compteur ventes/avis lisible par fetch (page vide) ; marché FR non mesuré"
+    },
+    {
+     "url": "https://kupkaike.com/blog/notion-templates-passive-income-how-much-can-you-earn",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "Médiane Gumroad ~72 $/mois ; Gumroad prend 10 % + 0,50 $ (30 % via Discover)"
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Vente répétée = activité habituelle : micro-entreprise requise (A-07). Gumroad/Notion gèrent la TVA.",
+   "first_test": "5 templates ; seuil 3 ventes",
+   "status": "scored",
+   "updated": "2026-11-27"
   },
   {
    "id": "faceless-youtube-fr",
@@ -1122,6 +2121,18 @@
      "kind": "forum",
      "financial_interest": false,
      "finding": "Litiges Recyclivre"
+    },
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/vente-biens-declarer-revenus",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Acheter pour revendre = activité imposable dès le 1er euro ; abattement 305 € en micro-BIC."
+    },
+    {
+     "url": "https://help.backmarket.com/hc/fr-fr/articles/10113034095772-Informations-concernant-la-directive-DAC7",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Directive DAC7 : signalement fiscal des vendeurs à 30 ventes ou 2 000 €."
     }
    ],
    "confidence": "low",
@@ -1265,6 +2276,163 @@
    "updated": "2026-11-22"
   },
   {
+   "id": "zilok-location-materiel",
+   "name": "Location de matériel entre particuliers (Zilok)",
+   "category": "location-actifs",
+   "description": "Louer du matériel peu utilisé ; petit matériel < 1 €/jour, objets chers (caméra, remorque) jusqu'à 35 €/jour ; contrat papier et caution par location.",
+   "edge": "Dépend du matériel possédé.",
+   "sources": [
+    {
+     "url": "https://www.quechoisir.org/decryptage-location-de-materiel-entre-particuliers-le-casse-tete-de-la-logistique-n55005/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Décryptage UFC-Que Choisir : logistique contraignante, pas de procédure dématérialisée."
+    },
+    {
+     "url": "https://www.presse-citron.net/la-start-up-francaise-de-la-semaine-zilok",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Cas de 700 € gagnés avec un lit parapluie acheté 45 € ; objets chers louent mieux."
+    },
+    {
+     "url": "https://www.lefrugalisme.com/location-outils-entre-particuliers/",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Petit matériel : prêter gratuitement est plus rentable que louer."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise NON requise tant que occasionnel (revenus à déclarer, BIC non professionnel/BNC) ; assurance du matériel non couverte.",
+   "first_test": "Non prioritaire : évidence défavorable. Lister seulement des objets > 500 € déjà possédés.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "redbubble-pod",
+   "name": "Print-on-demand (Redbubble, TeePublic) avec visuels IA",
+   "category": "produits-numeriques",
+   "description": "Placer des designs sur produits POD ; marge ~20 % par vente ; ventes surtout via trafic externe.",
+   "edge": "Aucun en design ; edge faible ; risque propriété intellectuelle.",
+   "sources": [
+    {
+     "url": "https://artisansdeuxpointzero.fr/redbubble-avis-artisan-2026",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Avis français : revenus non publiés ; déclaration à clarifier avec l'Urssaf artistes-auteurs."
+    },
+    {
+     "url": "https://ecommerce-platforms.com/fr/articles/teepublic-review",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Comptes débutants peu visibles ; premières ventes via trafic externe."
+    },
+    {
+     "url": "https://www.artmajeur.com/en/support/pago/26/how-to-declare-my-earnings-copyrights-royalties/313",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Déclaration des revenus d'artiste en droits d'auteur."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 2
+   },
+   "total": 23,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Droits d'auteur (artiste-auteur) ou micro-entreprise : à confirmer ; originalité d'un visuel IA incertaine.",
+   "first_test": "Non prioritaire.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "chrome-extension-niche",
+   "name": "Extension Chrome IA de niche (freemium)",
+   "category": "micro-saas",
+   "description": "Extension à usage précis, Pro 5-15 €/mois.",
+   "edge": "Dev rapide",
+   "sources": [
+    {
+     "url": "https://www.indiehackers.com/post/ive-been-working-on-my-first-saas-chrome-extension-for-2-years-and-reached-36-mrr-de06d0000e",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "36 $ MRR après 2 ans"
+    },
+    {
+     "url": "https://www.indiehackers.com/post/6-weeks-in-52-installs-0-revenue-heres-what-i-ve-learned-so-far-8bfcdad1b0",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "52 installs, 0 revenu après 6 semaines"
+    },
+    {
+     "url": "https://9to5google.com/2020/03/12/chrome-web-store-fee/",
+     "kind": "article",
+     "financial_interest": false,
+     "finding": "Frais développeur 5 $ unique ; paiements natifs CWS supprimés : Stripe/ExtensionPay requis"
+    },
+    {
+     "url": "https://bigideasdb.com/how-to-monetize-a-chrome-extension",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "57 % à 0 $/mois, 6 % >1000 $"
+    },
+    {
+     "url": "https://www.exitbid.io/blog/monetize-chrome-extension-2026",
+     "kind": "article",
+     "financial_interest": true,
+     "finding": "Conversion free->payant 0,3-1 %"
+    },
+    {
+     "url": "memory/benchmarks/extension-chrome-logistique.md",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "29/11 : niches logistiques testées. Suivi colis en masse saturé en gratuit (leader 2 000 utilisateurs, gratuit, Ship24/AfterShip couvrent) ; validateur SSCC/GTIN sans demande (seul concurrent : 3 utilisateurs). Plafond 60-100 EUR/mois brut."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 5,
+   "first_euro_days": 60,
+   "legal_notes": "Encaisser via Stripe de façon répétée exige micro-entreprise (A-07). 5 $ CWS + commissions Stripe.",
+   "first_test": "≥100 installs et 1 payant en 14 j",
+   "status": "parked",
+   "updated": "2026-11-27",
+   "notes": "29/11 : niches logistiques (a) et (b) écartées, parquée jusqu'à une niche avec demande payante démontrée."
+  },
+  {
    "id": "micro-saas-logistique",
    "name": "Micro-SaaS logistique pour PME",
    "category": "micro-saas",
@@ -1303,6 +2471,52 @@
    "first_test": "10 interviews + 3 précommandes",
    "status": "scored",
    "updated": "2026-11-22"
+  },
+  {
+   "id": "rank-and-rent-local",
+   "name": "Sites locaux rank and rent (serrurier, dépannage)",
+   "category": "services-tpe",
+   "description": "Construire des sites locaux, les positionner (SEO) puis louer les leads/le site à un artisan ; revenus récurrents.",
+   "edge": "Dev + SEO automatisable par Claude/n8n ; mais SEO lent.",
+   "sources": [
+    {
+     "url": "https://diggitymarketing.com/rank-and-rent/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Méthode et exemples ; aucun chiffre FR vérifiable."
+    },
+    {
+     "url": "https://dev.to/jiwoh/seeking-advice-on-local-website-monetization-531j",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Discussion de développeur sur la monétisation de sites locaux."
+    },
+    {
+     "url": "https://ahrefs.com/blog/fr/astuces-seo-local/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "SEO local FR 2026 : intentions de recherche de type serrurier."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 4,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 10,
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise requise (location de leads à des professionnels).",
+   "first_test": "Prototype d'1 site sur 1 niche/ville ; mesure du classement Google à 8 semaines.",
+   "status": "scored",
+   "updated": "2026-11-29"
   },
   {
    "id": "affiliation-amazon",
@@ -1505,6 +2719,52 @@
    "updated": "2026-11-22"
   },
   {
+   "id": "codecanyon-plugins-wp",
+   "name": "Plugins WordPress premium sur CodeCanyon/Envato",
+   "category": "micro-saas",
+   "description": "Vendre un plugin WP sur CodeCanyon : ~18,91 $ le prix moyen, commission 37,5 % pour un nouvel auteur + 4 $ de frais acheteur.",
+   "edge": "Dev PHP/JS ; niche FR (logistique, devis) possible.",
+   "sources": [
+    {
+     "url": "https://freemius.com/blog/codecanyon-wordpress-plugins-analysis/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Page ouverte (données 2016) : 61,6 % des plugins < 100 ventes, 84 % < 500 $ la 1re année, 2 à 4 licences/mois en médiane."
+    },
+    {
+     "url": "https://codecanyon.net/category/wordpress/add-ons?page=2",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Compteurs de ventes publics par article (ex. 3,6 K ventes à 36 $)."
+    },
+    {
+     "url": "https://flippa.com/fr/5399628-established-wordpress-plugins-and-related-codecanyon-account-making-1072-mo-net",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Compte CodeCanyon revendu sur Flippa à 1 072 $/mois net : cas exceptionnel."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 22,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise vraisemblablement requise (vente de logiciel via plateforme étrangère) ; régime exact à confirmer.",
+   "first_test": "Non prioritaire : données anciennes défavorables. Test = analyser 20 plugins concurrents (ventes cumulées/prix) avant tout build.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
    "id": "rover",
    "name": "Garde d'animaux (Rover)",
    "category": "services-locaux",
@@ -1543,6 +2803,206 @@
    "first_test": "Profil ; seuil 2 réservations en 21 j",
    "status": "scored",
    "updated": "2026-11-22"
+  },
+  {
+   "id": "hackathons-ia-prix",
+   "name": "Hackathons IA en ligne à prix (Devpost, lablab.ai)",
+   "category": "bounties-concours",
+   "description": "Participer à des hackathons en ligne avec prize pool (2 500 $ à 67 500 $) ; paiement parfois jusqu'à 90 jours.",
+   "edge": "Prototypage rapide avec Claude Code/n8n ; équipe d'une personne.",
+   "sources": [
+    {
+     "url": "https://lablab.ai/ai-hackathons/wearedevelopers-hackathon",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Prize pools, paiement sous réserve des conditions sponsors, jusqu'à 90 jours."
+    },
+    {
+     "url": "https://internshala.com/competitions/build-with-ai-basics-2026/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Exemple : pool 2 500 $ (1 250/750/500) pour un hackathon débutant."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Gains de concours : régime fiscal à confirmer ; micro-entreprise non requise pour un gain isolé, requise si régulier. Vérifier éligibilité résidents FR et règles employeur (propriété intellectuelle).",
+   "first_test": "Un hackathon à <= 10 h avec projet réutilisable ; arrêt si aucun prix après 3 participations.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "cults3d-stl",
+   "name": "Fichiers 3D à imprimer (Cults3D)",
+   "category": "produits-numeriques",
+   "description": "Vendre des modèles STL : Cults prélève 20 % ; aucune donnée de revenu publiée.",
+   "edge": "Aucun (modélisation 3D + imprimante requises) : edge faible.",
+   "sources": [
+    {
+     "url": "https://cults3d.com/en/blog/articles/who-owns-3d-printer-file-sites",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Commission 20 %, ~75 % du chiffre d'affaires reversé aux créateurs."
+    },
+    {
+     "url": "https://www.shapr3d.com/content-library/sell-3d-print-files",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Guide de vente de fichiers : prix de quelques euros, aucun chiffre de revenu."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Droits d'auteur sur modèles 3D (artiste-auteur) ou micro-entreprise : à confirmer.",
+   "first_test": "Non prioritaire (compétence absente).",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "lemon-io-toptal",
+   "name": "Plateformes de dev freelance sélectif (Lemon.io, Toptal)",
+   "category": "freelance-dev",
+   "description": "Vetting sélectif (Lemon.io ~1,2 % d'acceptation) ; taux 55 à 120 $/h ; missions à long terme et hors France.",
+   "edge": "React/TS/Python ; anglais requis ; disponibilité limitée par le CDI.",
+   "sources": [
+    {
+     "url": "https://docs.lemon.io/comparisons/lemon.io-vs-toptal",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Acceptation ~1,2 % (Lemon.io) vs ~3 % (Toptal) ; taux déclarés."
+    },
+    {
+     "url": "https://flexiple.com/compare/lemonio-vs-toptal",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Comparatif : Lemon.io ne publie pas de grille tarifaire."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 1000,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise requise (prestation à l'étranger) ; conflit horaires/exclusivité du CDI.",
+   "first_test": "Candidature Lemon.io si Baptiste a ≥ 10 h/semaine stables ; sinon laisser de côté.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "skool-communaute-fr",
+   "name": "Communauté payante francophone (Skool)",
+   "category": "contenu",
+   "description": "Communauté payante à 20 à 60 €/mois ; 50 membres à 20 € = 1 000 €/mois ; sources promotionnelles uniquement.",
+   "edge": "Aucune audience existante : edge faible.",
+   "sources": [
+    {
+     "url": "https://www.skool.com/newsletter-9619/how-much-is-skool",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Prix typiques 10 à 100 $/mois, sweet spot 20 à 60 $."
+    },
+    {
+     "url": "https://www.skool.com/business-ideas/skool-community-platform-review-what-is-skool",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Revue de plateforme ; aucun chiffre indépendant."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 20,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise requise (abonnements payants).",
+   "first_test": "Non prioritaire : audience nulle.",
+   "status": "scored",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "domain-flipping",
+   "name": "Revente de noms de domaine (.fr/.com)",
+   "category": "revente",
+   "description": "Acheter des domaines à prix bas et revendre (Sedo/Afternic, 10 à 20 % de commission) ; vente typique < 1 000 $, délais 1 à 3 mois.",
+   "edge": "Aucun ; hasardeux.",
+   "sources": [
+    {
+     "url": "https://www.dynadot.com/fr/hub/aftermarket/how-to-sell-a-domain-name",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Guide d'hébergeur sur la revente de domaines."
+    },
+    {
+     "url": "https://domainnamewire.com/?p=926",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Analyse : moyennes publiées par les marketplaces à interpréter avec prudence."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 4,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 20,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 30,
+   "first_euro_days": 90,
+   "legal_notes": "Achat pour revente = activité commerciale imposable dès le 1er euro ; micro-entreprise requise.",
+   "first_test": "Non prioritaire.",
+   "status": "scored",
+   "updated": "2026-11-29"
   }
  ]
 }

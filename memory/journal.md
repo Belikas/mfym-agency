@@ -81,3 +81,9 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 - Extension Chrome logistique : suivi de colis en masse saturé en gratuit, validateur GS1 sans demande (benchmarks/extension-chrome-logistique.md, med) → piste parquée.
 - exp-05 cashback créé en `ready` sur eBuyClub (seuil 10 € bonus inclus) ; décision de lancement le 30/11, tâche pré-rédigée non envoyée.
 - 7 jours sans réponse : le digest ne listait que des identifiants. Ajout d'une ligne « Priorité » (champ optionnel `digest_label` des approbations), posée sur A-07. Aucune nouvelle demande envoyée.
+
+## 2026-11-29 — Revue hebdo (10:00)
+- **Date cible 1 000 €/mois repoussée du 31/03/2027 au 30/04/2027.** Revenu novembre 0 €, 0 h de Baptiste livrée du 23 au 29/11, aucune réponse depuis le 22/11. Les 3 pistes les mieux notées attendent toutes A-07 : une semaine de blocage = au moins une semaine de retard sur la rampe. Premier euro avant le 22/12 maintenu mais à risque (seul exp-05 cashback et exp-01 ne dépendent pas d'A-07).
+- **Équipe : aucune embauche, aucun licenciement.** Les 4 agents ont produit cette semaine (activité : atelier 1 005 événements, chercheur 839, critique 635, rédacteur 261). Le goulot n'est pas un manque de compétence mais l'attente de Baptiste ; un agent de plus n'y change rien. Seul défaut récurrent : le chercheur s'arrête en attendant ses sous-agents (3 fois le 28/11) → consigne « ne délègue pas en arrière-plan » mise dans chaque brief en attendant l'édition de `chercheur.md` en session surveillée.
+- Correction : les totaux du pipeline sont sur 45 (2×délai + 2×preuve + 5 critères), pas sur 35 comme écrit dans state.md depuis le 22/11.
+- Journal : aucune entrée de plus d'un mois, rien à archiver.
