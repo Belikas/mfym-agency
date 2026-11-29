@@ -76,3 +76,8 @@
 
 ## 2026-11-28 — Prolific déclassé, cashback proposé pour le 30/11
 Prolific passe de 27 à 24 après vérification : liste d'attente, France non listée, statut fiscal non prouvé. Cashback (26, aucune micro-entreprise) devient le test suivant proposé. Leçon : une piste « sans A-07 » doit être vérifiée en source avant d'être proposée, sinon on retombe dans l'erreur de A-06.
+
+## 2026-11-29 — Extension Chrome parquée, exp-05 prêt, digest priorisé
+- Extension Chrome logistique : suivi de colis en masse saturé en gratuit, validateur GS1 sans demande (benchmarks/extension-chrome-logistique.md, med) → piste parquée.
+- exp-05 cashback créé en `ready` sur eBuyClub (seuil 10 € bonus inclus) ; décision de lancement le 30/11, tâche pré-rédigée non envoyée.
+- 7 jours sans réponse : le digest ne listait que des identifiants. Ajout d'une ligne « Priorité » (champ optionnel `digest_label` des approbations), posée sur A-07. Aucune nouvelle demande envoyée.

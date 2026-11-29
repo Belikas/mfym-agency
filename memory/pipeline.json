@@ -473,6 +473,12 @@
      "kind": "official",
      "financial_interest": true,
      "finding": "Cashback = part de la commission marchand, variable ; seuil de retrait et délais de validation"
+    },
+    {
+     "url": "memory/benchmarks/cashback-plateformes.md",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "29/11 : eBuyClub retenu (seuil 10 EUR bonus inclus, Trustpilot 4,3/16 062 avis). Validation <28 j seulement Cdiscount/Carrefour. exp-05 prêt."
     }
    ],
    "confidence": "low",
@@ -531,6 +537,12 @@
      "kind": "article",
      "financial_interest": true,
      "finding": "Conversion free->payant 0,3-1 %"
+    },
+    {
+     "url": "memory/benchmarks/extension-chrome-logistique.md",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "29/11 : niches logistiques testées. Suivi colis en masse saturé en gratuit (leader 2 000 utilisateurs, gratuit, Ship24/AfterShip couvrent) ; validateur SSCC/GTIN sans demande (seul concurrent : 3 utilisateurs). Plafond 60-100 EUR/mois brut."
     }
    ],
    "confidence": "low",
@@ -550,8 +562,9 @@
    "first_euro_days": 60,
    "legal_notes": "Encaisser via Stripe de façon répétée exige micro-entreprise (A-07). 5 $ CWS + commissions Stripe.",
    "first_test": "≥100 installs et 1 payant en 14 j",
-   "status": "scored",
-   "updated": "2026-11-27"
+   "status": "parked",
+   "updated": "2026-11-27",
+   "notes": "29/11 : niches logistiques (a) et (b) écartées, parquée jusqu'à une niche avec demande payante démontrée."
   },
   {
    "id": "superprof-code",

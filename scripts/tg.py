@@ -88,6 +88,9 @@ def digest() -> str:
     ids = ", ".join([a["id"] for a in appr] + [t["id"] for t in tasks])
     lines.append(f"Pour toi : {len(appr)} approbation(s), {len(tasks)} tâche(s) (~{h:.1f} h) — {ids}" if appr or tasks
                  else "Rien n'attend ta réponse.")
+    top = next((a for a in appr if a.get("digest_label")), None)
+    if top:
+        lines.append(f"Priorité : {top['id']} — {top['digest_label']}")
     return "\n".join(lines)
 
 

@@ -1,0 +1,19 @@
+{
+ "id": "exp-05-cashback",
+ "lead_id": "cashback",
+ "title": "Cashback eBuyClub sur achats déjà prévus",
+ "hypothesis": "Sur des achats que le foyer fait déjà (Cdiscount, Carrefour, Fnac), eBuyClub produit ≥10 EUR de cashback validé (hors bonus de bienvenue de 3 EUR) d'ici le 30/12, pour ~20 min de Baptiste et 0 EUR.",
+ "metric": "EUR de cashback au statut validé, bonus exclu",
+ "threshold": "≥10 EUR validés hors bonus au 30/12 = continuer et chaîner avec exp-04 ; <3 EUR = tuer",
+ "cost_eur": 0,
+ "hours_budget": 0.5,
+ "kill_date": "2026-12-30",
+ "status": "ready",
+ "results": [
+  {
+   "date": "2026-11-29",
+   "note": "Préparé, pas lancé. Plateforme choisie sur memory/benchmarks/cashback-plateformes.md : eBuyClub (seuil de retrait 10 EUR bonus inclus, Trustpilot 4,3 sur 16 062 avis), Poulpeo en repli. Validation sous 28 j réaliste seulement chez Cdiscount (~18 j) et Carrefour (~27 j) ; Fnac 39 j, Darty 70 j. Pas de cashback Amazon ni Booking. Confiance low (bonus non publié, taux gonflés par le Black Friday). Lancement le 30/11 seulement si le directeur met exp-01 en pause (3 tests max) ; tâche pré-rédigée dans memory/drafts/tache-exp05-cashback.md, non envoyée tant que Baptiste ne répond à rien."
+  }
+ ],
+ "owner_agent": "directeur"
+}

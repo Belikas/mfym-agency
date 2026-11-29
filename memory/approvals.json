@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T07:49:00+01:00",
+ "updated": "2026-11-29T07:40:00+01:00",
  "approvals": [
   {
    "id": "A-01",
@@ -84,7 +84,8 @@
    "created": "2026-11-24T07:52:00+01:00",
    "telegram_message_id": 23,
    "acted_on": false,
-   "acted_note": "Remplace A-06 (mal posee). Si oui -> T-04 (3 videos ComeUp, 45 min) devient actif et les fiches partent apres notation du critique >=4/5. Si non -> parker exp-02, gbp-optimisation et codeur-n8n, et recentrer sur exp-03, exp-04 et les droits d'auteur."
+   "acted_note": "Remplace A-06 (mal posee). Si oui -> T-04 (3 videos ComeUp, 45 min) devient actif et les fiches partent apres notation du critique >=4/5. Si non -> parker exp-02, gbp-optimisation et codeur-n8n, et recentrer sur exp-03, exp-04 et les droits d'auteur.",
+   "digest_label": "micro-entreprise oui/non (gratuit, 0 € si 0 vente). Un oui débloque 3 pistes ; un non me fait les enterrer. Réponds juste oui ou non sous le message A-07."
   }
  ]
 }

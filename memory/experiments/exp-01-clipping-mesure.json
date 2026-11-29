@@ -21,6 +21,10 @@
   {
    "date": "2026-11-24",
    "note": "Remesure (run 13:00, scripts/clipping_stats.py, 0 EUR/0 h) : 111 clips (+12), 40 525 vues cumulees (+1 043), toujours 9 clips au-dessus de 1 000 vues -- la croissance vient de petits clips, pas de nouveaux gros. CPM median des campagnes actives passe a 1,5 $/1k (vs 1,2 $ hier) -> plafond de gain ~41,0 $ (~39 EUR), mais toujours sans statut approved/rejected ni earnings rempli en base : les euros reels restent invisibles sans T-02. Conclusion inchangee, pas de nouvelle heure investie avant le 06/12."
+  },
+  {
+   "date": "2026-11-29",
+   "note": "Remesure (run 07:30, clipping_stats.py) : 129 clips (+18 depuis le 24/11), 42 020 vues (+1 495), toujours 9 clips > 1 000 vues, plafond inchangé ~41 $ (~39 EUR). 125 'submitted', 0 approuvé, 0 EUR enregistré. Le volume monte mais pas les vues éligibles : sans T-02 le 06/12, décision sur le plafond (≥15 EUR payés invérifiable → kill par défaut)."
   }
  ],
  "owner_agent": "directeur"

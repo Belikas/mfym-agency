@@ -1,4 +1,4 @@
-# État de l'agence — mis à jour le 28/11/2026 ~07:50 (run quotidien 0730)
+# État de l'agence — mis à jour le 29/11/2026 ~07:50 (run quotidien 0730)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. Le 30/11, exp-03 et exp-04 seront bloqués depuis 7 jours → préparer le test suivant (règle du pipeline).
 
@@ -29,8 +29,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | exp-02-comeup-gigs | running (vidéos faites 25/11) | 20/12 | A-07 |
 | exp-03-skills-gumroad | running (publiable, diffusion prête) | 20/12 | A-04 + compte community.n8n.io |
 | exp-04-primes-bancaires | bloqué | 31/01 | A-05 |
-Suivant si un test meurt : gbp-optimisation (30, à fusionner avec exp-02). codeur-n8n (29) parkée jusqu'à la micro-entreprise.
-**Test suivant (à décider le 30/11)** : **cashback** (26, 0 €, sans A-07, plafond ~10 €/mois, kill 30/12). Prolific vérifié le 28/11 : 27→24 (liste d'attente, France non listée, fiscalité incertaine). Un 4e test impose de mettre exp-01 en pause. Ne pas ajouter de demande tant que Baptiste est muet. Détails : `memory/benchmarks/suivant-30-11.md`, `prolific-fiscalite.md`.
+Extension Chrome logistique parquée le 29/11 (aucune demande payante). Suivant si un test meurt : gbp-optimisation (30, à fusionner avec exp-02). codeur-n8n (29) parkée jusqu'à la micro-entreprise.
+**Test suivant (à décider le 30/11)** : **exp-05 cashback, prêt en `ready`** (eBuyClub, `benchmarks/cashback-plateformes.md`, tâche dans `drafts/tache-exp05-cashback.md`, non envoyée) — ancien libellé : cashback (26, 0 €, sans A-07, plafond ~10 €/mois, kill 30/12). Prolific vérifié le 28/11 : 27→24 (liste d'attente, France non listée, fiscalité incertaine). Un 4e test impose de mettre exp-01 en pause. Ne pas ajouter de demande tant que Baptiste est muet. Détails : `memory/benchmarks/suivant-30-11.md`, `prolific-fiscalite.md`.
 
 ## En attente de Baptiste (3 approbations + 4 tâches dont T-02 hebdo)
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, Google Business Profile, Codeur.com d'un coup.
@@ -43,13 +43,13 @@ Suivant si un test meurt : gbp-optimisation (30, à fusionner avec exp-02). code
 
 ## Technique
 - Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.
-- **Revue hebdo du 22/11 perdue** (verrou pris → skip). Corrigé 25/11 dans `run.ps1` : l'hebdo attend jusqu'à 30 min le verrou et raccourcit son timeout d'autant. Non testé en vrai (le run tenait le verrou) → vérifier dim. 29/11 (`grep hebdo logs/runs.jsonl`).
+- **Revue hebdo du 22/11 perdue** (verrou pris → skip). Corrigé 25/11 dans `run.ps1` : l'hebdo attend jusqu'à 30 min le verrou et raccourcit son timeout d'autant. Non testé en vrai (le run tenait le verrou) → vérifier au run de 13:00 le 29/11 (`grep hebdo logs/runs.jsonl`).
 - Appels `claude -p` des démos S2/S3 pollués par hooks/CLAUDE.md quand lancés depuis le projet : `record_demos.py` contourne (`--setting-sources ""` dans une copie). `llm.py` des démos non corrigé.
 - **À faire en session surveillée** : ajouter à `.claude/agents/chercheur.md` « si tu délègues, c'est en avant-plan ; un livrable annoncé mais non écrit ne compte pas » — l'édition de `.claude/` est refusée aux runs. Le chercheur s'est arrêté 3 fois en attendant ses sous-agents aujourd'hui.
 - Lanceur `scripts/run.ps1` (verrou, timeout, quota/auth, alertes). Garde-fou `.claude/hooks/guard.py`. Activité `.claude/hooks/activity.py`.
 - Bot `scripts/bot.py` (service), envoi `scripts/tg.py`, maintenance `scripts/maint.py`. Le bot n'envoie que ce qui a `telegram_message_id` vide : modifier une tâche déjà envoyée ne la renvoie pas.
-- Digest : exclut désormais les approbations déjà traitées et liste les identifiants.
-- Mesure exp-01 : `python scripts/clipping_stats.py`.
+- Digest : ligne « Priorité » si une approbation en attente a `digest_label` (A-07 depuis le 29/11). Exclut désormais les approbations déjà traitées et liste les identifiants.
+- Mesure exp-01 : `python scripts/clipping_stats.py` (29/11 : 129 clips, 42 020 vues, plafond ~39 €, 0 approuvé).
 - Dashboard : `dashboard/` (port 8700, téléphone https://desktop-ava6s00.tailf6027f.ts.net:8445).
 - Appels claude hors lanceur : `python scripts/with_token.py <cmd>`. Version Claude Code figée : 2.1.278 (DISABLE_AUTOUPDATER=1).
 - Reddit bloque les outils web de l'agence (domaine entier) ; urssaf.fr, impots.gouv.fr, inpi.fr et hellobank.fr aussi (anti-bot) — passer par service-public.gouv.fr ou par Baptiste.
