@@ -87,3 +87,9 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 - **Équipe : aucune embauche, aucun licenciement.** Les 4 agents ont produit cette semaine (activité : atelier 1 005 événements, chercheur 839, critique 635, rédacteur 261). Le goulot n'est pas un manque de compétence mais l'attente de Baptiste ; un agent de plus n'y change rien. Seul défaut récurrent : le chercheur s'arrête en attendant ses sous-agents (3 fois le 28/11) → consigne « ne délègue pas en arrière-plan » mise dans chaque brief en attendant l'édition de `chercheur.md` en session surveillée.
 - Correction : les totaux du pipeline sont sur 45 (2×délai + 2×preuve + 5 critères), pas sur 35 comme écrit dans state.md depuis le 22/11.
 - Journal : aucune entrée de plus d'un mois, rien à archiver.
+
+## 2026-11-30 — Run quotidien 07:30 : règle des 7 jours, exp-06 lancé
+- exp-03/exp-04 bloqués depuis le 23/11 → test suivant. La règle prend le meilleur total `scored` : depuis l'hebdo du 29/11 c'est vente-affaires-personnelles (34), pas cashback (26) préparé avant. exp-06 lancé (kill 21/12, seuil 150 €, <30 € = tuer), T-08 envoyée (photos, 40 min). Leçon : re-vérifier la règle après chaque re-notation du pipeline, un test « prêt » n'est pas forcément le suivant.
+- Exception assumée à « pas de nouvelle demande tant que Baptiste est muet » : T-08 est la seule demande qui lui rapporte de l'argent avant Noël sans question juridique ; elle sert aussi à tester si c'est la nature des demandes (statut, banque) qui bloque.
+- exp-02/exp-03 passés en `blocked` (vrai état, rien depuis 6-7 jours) : 2 tests réellement en cours (exp-01, exp-06), tous deux à 0 €.
+- robots.txt de Vinted interdit ClaudeBot : aucune collecte automatisée de prix sur Vinted.

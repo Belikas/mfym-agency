@@ -9,7 +9,7 @@
  "hours_budget": 2,
  "start": "2026-11-22",
  "kill_date": "2026-12-20",
- "status": "running",
+ "status": "blocked",
  "blocked_on": [
   "A-04 : publier la version gratuite sur Gumroad",
   "compte community.n8n.io a creer par Baptiste (email + Discourse, gratuit) pour diffuser",
@@ -79,6 +79,10 @@
   {
    "date": "2026-11-24",
    "note": "Post community.n8n.io termine (3 passes, le maximum du manuel) : passe 1 a recadre la categorie vers 'Help me Build my Workflow' (verifiee sur community.n8n.io/categories) et reformule en vraie question d'integration -- 'Built with n8n' exigeait un projet deja construit AVEC n8n, ce qui n'est pas le cas. Passe 2 du critique a trouve un nouveau defaut (invente, pas rejoue) : pitch produit trop long (16 lignes) vs question trop vague, lisible comme promo deguisee ; citation de sortie reelle en francais non traduite dans un post anglais. Passe 3 (correction) : pitch reduit a 1 lien + 1 phrase, question rendue concrete (Execute Command vs Code node/sous-workflow), citation traduite. Verdict final du critique : ok/publiable=true, adequation_au_canal 4/5, clarte 4/5, honnetete 5/5 ; 2 ecarts mineurs restants (justification du choix par defaut absente, guillemets au lieu d'italique) acceptes tels quels, 4e passe = limite du manuel. Le post est PRET mais reste bloque sur A-04 (accord de publication) et la creation par Baptiste d'un compte community.n8n.io (gratuit, email + Discourse)."
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Statut passé de running à blocked : rien n'a bougé depuis le 23-24/11, tout attend Baptiste. Repasse en running dès la réponse (livrables prêts)."
   }
  ],
  "owner_agent": "atelier",

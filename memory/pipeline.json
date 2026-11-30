@@ -78,6 +78,12 @@
      "kind": "doc-plateforme",
      "financial_interest": true,
      "finding": "Vinted : déclaration DAC7 à partir de 30 ventes ou 2 000 €."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31725",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Vente de biens personnels d'occasion non imposable (meubles, électroménager toujours ; autres biens sous 5 000 EUR). Frais vendeur 0 sur Vinted/Leboncoin. Benchmark memory/benchmarks/vente-affaires-personnelles.md (30/11)."
     }
    ],
    "confidence": "med",
@@ -97,8 +103,9 @@
    "first_euro_days": 7,
    "legal_notes": "Micro-entreprise NON requise : vente d'objets personnels d'occasion à prix inférieur à l'achat. Dès qu'on achète pour revendre, activité imposable (voir lead revente). Seuil plateforme DAC7 : 30 ventes ou 2 000 €/an.",
    "first_test": "Lister 10 objets inutilisés sur Vinted/LBC cette semaine ; mesurer le CA en 30 jours.",
-   "status": "scored",
-   "updated": "2026-11-29"
+   "status": "testing",
+   "updated": "2026-11-29",
+   "experiment": "exp-06-vente-affaires"
   },
   {
    "id": "primes-bancaires",

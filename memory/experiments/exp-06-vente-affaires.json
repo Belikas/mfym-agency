@@ -1,0 +1,23 @@
+{
+ "id": "exp-06-vente-affaires",
+ "lead_id": "vente-affaires-personnelles",
+ "title": "Vente d'affaires personnelles inutilisées (Vinted / Leboncoin)",
+ "hypothesis": "Avec 6 à 10 objets personnels de 15-60 EUR photographiés par Baptiste et des annonces rédigées et pricées par l'agence, on encaisse ≥150 EUR nets avant le 22/12, pour ≤2 h de Baptiste, 0 EUR et sans micro-entreprise (ventes de biens personnels d'occasion non imposables, service-public F31725).",
+ "metric": "EUR reçus sur le porte-monnaie Vinted / virements Leboncoin (ventes confirmées)",
+ "threshold": "≥150 EUR reçus au 21/12 = premier euro atteint, refaire un tour si l'inventaire le permet ; <30 EUR = tuer",
+ "cost_eur": 0,
+ "hours_budget": 2,
+ "start": "2026-11-30",
+ "kill_date": "2026-12-21",
+ "status": "running",
+ "blocked_on": [
+  "T-08 : photos des objets (Baptiste)"
+ ],
+ "results": [
+  {
+   "date": "2026-11-30",
+   "note": "Lancé au run 07:30 par la règle des 7 jours (exp-03/exp-04 bloqués depuis le 23/11). Meilleur total des pistes scored (34/45) depuis la revue hebdo du 29/11 ; exp-05 cashback (26) reste en ready comme repli. Benchmark memory/benchmarks/vente-affaires-personnelles.md (légal H, décote M/B). Interdit : acheter pour revendre. robots.txt de Vinted interdit ClaudeBot : pas de collecte de prix sur Vinted par l'agence, prix estimés hors Vinted et vérifiés par Baptiste dans l'appli. Une vente doit partir avant le 12/12 pour être payée avant le 22/12."
+  }
+ ],
+ "owner_agent": "directeur"
+}

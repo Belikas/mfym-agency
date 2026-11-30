@@ -9,7 +9,7 @@
  "hours_budget": 4,
  "start": "",
  "kill_date": "2026-12-20",
- "status": "running",
+ "status": "blocked",
  "blocked_on": [
   "A-07 : creation de la micro-entreprise (seule condition restante)"
  ],
@@ -41,6 +41,10 @@
   {
    "date": "2026-11-26",
    "note": "Corrections S1/S2 faites ; critique passe 5 (livrables/comeup/critique-passe-5.json) : S1 et S2 à 4/5 sur tous les critères. Les 3 fiches + 3 vidéos sont PUBLIABLES. Reste à confirmer par Baptiste le jour de la publication : délai 'sous 48 h ouvrées'. Seul bloquant : A-07."
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Statut passé de running à blocked : rien n'a bougé depuis le 23-24/11, tout attend Baptiste. Repasse en running dès la réponse (livrables prêts)."
   }
  ],
  "owner_agent": "redacteur"

@@ -1,6 +1,6 @@
-# État de l'agence — mis à jour le 29/11/2026 ~10:30 (revue hebdo)
+# État de l'agence — mis à jour le 30/11/2026 08:00 (quotidien)
 
-Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. Le 30/11, exp-03 et exp-04 seront bloqués depuis 7 jours → préparer le test suivant (règle du pipeline).
+Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
 ## Chiffres
 - Revenu net novembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
@@ -28,28 +28,32 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 3. **exp-04 primes bancaires** — bloqué sur A-05. One-off qui finance le budget, pas une route vers l'objectif.
 4. exp-01 clipping : remesuré 24/11 (111 clips, plafond ~39 €, inchangé). 0 € et 0 h jusqu'au 06/12.
 
-## Tests (3 running, 1 bloqué)
+## Tests (2 running, 3 bloqués, 1 prêt) — au 30/11
 | id | statut | kill date | bloqué par |
 |---|---|---|---|
-| exp-01-clipping-mesure | running (plafonné) | 06/12 | T-02 (euros payés) |
-| exp-02-comeup-gigs | running (vidéos faites 25/11) | 20/12 | A-07 |
-| exp-03-skills-gumroad | running (publiable, diffusion prête) | 20/12 | A-04 + compte community.n8n.io |
-| exp-04-primes-bancaires | bloqué | 31/01 | A-05 |
-Extension Chrome logistique parquée le 29/11 (aucune demande payante). Suivant si un test meurt : gbp-optimisation (30, à fusionner avec exp-02). codeur-n8n (29) parkée jusqu'à la micro-entreprise.
-**Test suivant (à décider le 30/11)** : **exp-05 cashback, prêt en `ready`** (eBuyClub, `benchmarks/cashback-plateformes.md`, tâche dans `drafts/tache-exp05-cashback.md`, non envoyée) — ancien libellé : cashback (26, 0 €, sans A-07, plafond ~10 €/mois, kill 30/12). Prolific vérifié le 28/11 : 27→24 (liste d'attente, France non listée, fiscalité incertaine). Un 4e test impose de mettre exp-01 en pause. Ne pas ajouter de demande tant que Baptiste est muet. Détails : `memory/benchmarks/suivant-30-11.md`, `prolific-fiscalite.md`.
+| exp-01-clipping-mesure | running (plafonné ~39 €) | 06/12 | T-02 (euros payés) |
+| exp-06-vente-affaires | running (lancé 30/11) | 21/12 | T-08 (photos des objets) |
+| exp-02-comeup-gigs | blocked (prêt à publier) | 20/12 | A-07 |
+| exp-03-skills-gumroad | blocked (prêt à publier) | 20/12 | A-04 + compte community.n8n.io |
+| exp-04-primes-bancaires | blocked | 31/01 | A-05 |
+| exp-05-cashback | ready (repli) | 30/12 | non envoyé |
+- **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
+- Repli si exp-06 meurt : shopmium-quoty-odr (31) passe devant exp-05 cashback (26). Extension Chrome parquée le 29/11.
+- exp-01 : décision au 06/12 (sans T-02, tuer sur le plafond mesuré ~39 €).
 
-## En attente de Baptiste (3 approbations + 4 tâches dont T-02 hebdo)
+## En attente de Baptiste (3 approbations + 5 tâches dont T-02 hebdo)
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, Google Business Profile, Codeur.com d'un coup.
 - **A-04** (23/11) : publier la version gratuite d'exp-03 sur Gumroad. 0 €. Pas-à-pas prêt : `memory/drafts/pas-a-pas-A-04-gumroad.md`.
 - **A-05** (23/11) : ouvrir un compte Fortuneo (FTNSEA, 250 €). Pas-à-pas prêt : `memory/drafts/pas-a-pas-A-05-fortuneo.md`.
 - **T-07** (12 min) : inventaire des romans KDP/Gumroad et du compte manga+Patreon — ils ne sont dans aucune des 35 pistes, donc invisibles.
 - T-06 (8 min) : règles Reddit + ancienneté du compte. **Secondaire** depuis qu'un canal hors Reddit existe.
 - T-02 (5 min, hebdo) : capture des gains Whop. T-01 : place de parking oui/non (1 min).
-- Total ouvert : ~0,5 h.
+- **T-08** (40 min, 30/11) : photos de 6-10 objets à vendre (exp-06).
+- Total ouvert : ~1,2 h.
 
 ## Technique
 - Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.
-- **Revue hebdo du 22/11 perdue** (verrou pris → skip). Corrigé 25/11 dans `run.ps1` : l'hebdo attend jusqu'à 30 min le verrou et raccourcit son timeout d'autant. Non testé en vrai (le run tenait le verrou) → vérifier au run de 13:00 le 29/11 (`grep hebdo logs/runs.jsonl`).
+- **Revue hebdo du 22/11 perdue** (verrou pris → skip). Corrigé 25/11 dans `run.ps1` : l'hebdo attend jusqu'à 30 min le verrou et raccourcit son timeout d'autant. Hebdo du 29/11 passée (ok, 9,5 min) mais sans conflit de verrou : attente non encore testée en vrai.
 - Appels `claude -p` des démos S2/S3 pollués par hooks/CLAUDE.md quand lancés depuis le projet : `record_demos.py` contourne (`--setting-sources ""` dans une copie). `llm.py` des démos non corrigé.
 - **À faire en session surveillée** : ajouter à `.claude/agents/chercheur.md` « si tu délègues, c'est en avant-plan ; un livrable annoncé mais non écrit ne compte pas » — l'édition de `.claude/` est refusée aux runs. Le chercheur s'est arrêté 3 fois en attendant ses sous-agents aujourd'hui.
 - Lanceur `scripts/run.ps1` (verrou, timeout, quota/auth, alertes). Garde-fou `.claude/hooks/guard.py`. Activité `.claude/hooks/activity.py`.
