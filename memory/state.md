@@ -1,9 +1,9 @@
-# État de l'agence — mis à jour le 30/11/2026 08:00 (quotidien)
+# État de l'agence — mis à jour le 01/12/2026 07:35 (quotidien)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
 ## Chiffres
-- Revenu net novembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
+- Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
 - **Date cible 1 000 €/mois : 30/04/2027** (repoussée le 29/11 : 7 jours de blocage sur A-07). Revue chaque dimanche.
 
