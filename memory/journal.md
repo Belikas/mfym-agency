@@ -93,3 +93,6 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 - Exception assumée à « pas de nouvelle demande tant que Baptiste est muet » : T-08 est la seule demande qui lui rapporte de l'argent avant Noël sans question juridique ; elle sert aussi à tester si c'est la nature des demandes (statut, banque) qui bloque.
 - exp-02/exp-03 passés en `blocked` (vrai état, rien depuis 6-7 jours) : 2 tests réellement en cours (exp-01, exp-06), tous deux à 0 €.
 - robots.txt de Vinted interdit ClaudeBot : aucune collecte automatisée de prix sur Vinted.
+
+## 2026-12-02 — Run quotidien 07:30 : bot, pièces jointes perdues en cas de coupure
+- `scripts/bot.py` écrivait l'offset Telegram avant de traiter le message : un échec de `download()` (coupure réseau comme la nuit du 01/12) perdait la photo sans trace. Correctif : l'entrée inbox est toujours écrite, avec `file_id` et `download_error` si le téléchargement échoue. Pas de réordonnancement de l'offset (un message empoisonné bouclerait). Testé, bot redémarré. Leçon : vérifier la robustesse du chemin d'entrée avant d'attendre un livrable critique (T-08).

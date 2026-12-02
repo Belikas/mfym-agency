@@ -1,4 +1,4 @@
-# État de l'agence — mis à jour le 01/12/2026 07:35 (quotidien)
+# État de l'agence — mis à jour le 02/12/2026 07:40 (quotidien)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
@@ -57,7 +57,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - Appels `claude -p` des démos S2/S3 pollués par hooks/CLAUDE.md quand lancés depuis le projet : `record_demos.py` contourne (`--setting-sources ""` dans une copie). `llm.py` des démos non corrigé.
 - **À faire en session surveillée** : ajouter à `.claude/agents/chercheur.md` « si tu délègues, c'est en avant-plan ; un livrable annoncé mais non écrit ne compte pas » — l'édition de `.claude/` est refusée aux runs. Le chercheur s'est arrêté 3 fois en attendant ses sous-agents aujourd'hui.
 - Lanceur `scripts/run.ps1` (verrou, timeout, quota/auth, alertes). Garde-fou `.claude/hooks/guard.py`. Activité `.claude/hooks/activity.py`.
-- Bot `scripts/bot.py` (service), envoi `scripts/tg.py`, maintenance `scripts/maint.py`. Le bot n'envoie que ce qui a `telegram_message_id` vide : modifier une tâche déjà envoyée ne la renvoie pas.
+- Bot `scripts/bot.py` (service ; depuis 02/12 une pièce jointe dont le téléchargement échoue reste dans l'inbox avec `file_id` + `download_error` : la re-télécharger via getFile), envoi `scripts/tg.py`, maintenance `scripts/maint.py`. Le bot n'envoie que ce qui a `telegram_message_id` vide : modifier une tâche déjà envoyée ne la renvoie pas.
 - Digest : ligne « Priorité » si une approbation en attente a `digest_label` (A-07 depuis le 29/11). Exclut désormais les approbations déjà traitées et liste les identifiants.
 - Mesure exp-01 : `python scripts/clipping_stats.py` (29/11 : 129 clips, 42 020 vues, plafond ~39 €, 0 approuvé).
 - Dashboard : `dashboard/` (port 8700, téléphone https://desktop-ava6s00.tailf6027f.ts.net:8445).

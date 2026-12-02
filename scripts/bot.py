@@ -141,10 +141,15 @@ def on_message(msg):
             entry["task_id"] = t["id"]
         if a:
             entry["approval_id"] = a["id"]
-    if msg.get("document"):
-        entry.update(type="file", file_path=download(msg["document"]["file_id"], msg["document"].get("file_name", "fichier")))
-    elif msg.get("photo"):
-        entry.update(type="photo", file_path=download(msg["photo"][-1]["file_id"], "photo.jpg"))
+    doc = msg.get("document")
+    f = doc or (msg.get("photo") or [None])[-1]
+    if f:
+        # L'offset est déjà avancé : un échec de téléchargement ne doit pas perdre le message.
+        entry.update(type="file" if doc else "photo", file_id=f["file_id"])
+        try:
+            entry["file_path"] = download(f["file_id"], doc.get("file_name", "fichier") if doc else "photo.jpg")
+        except Exception as ex:
+            entry["download_error"] = str(ex)[:200]
     inbox(entry)
     tg.api("setMessageReaction", chat_id=chat_id, message_id=msg["message_id"], reaction=[{"type": "emoji", "emoji": "👍"}])
     if entry.get("task_id") or entry["type"] != "text":
