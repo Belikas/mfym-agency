@@ -1,4 +1,4 @@
-# État de l'agence — mis à jour le 02/12/2026 07:40 (quotidien)
+# État de l'agence — mis à jour le 03/12/2026 07:45 (quotidien)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
@@ -52,7 +52,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - Total ouvert : ~1,2 h.
 
 ## Technique
-- Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.
+- Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet, **sautés `skipped_idle` si `scripts/nothing_new.py` ne trouve rien depuis le 03/12**), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.
 - **Revue hebdo du 22/11 perdue** (verrou pris → skip). Corrigé 25/11 dans `run.ps1` : l'hebdo attend jusqu'à 30 min le verrou et raccourcit son timeout d'autant. Hebdo du 29/11 passée (ok, 9,5 min) mais sans conflit de verrou : attente non encore testée en vrai.
 - Appels `claude -p` des démos S2/S3 pollués par hooks/CLAUDE.md quand lancés depuis le projet : `record_demos.py` contourne (`--setting-sources ""` dans une copie). `llm.py` des démos non corrigé.
 - **À faire en session surveillée** : ajouter à `.claude/agents/chercheur.md` « si tu délègues, c'est en avant-plan ; un livrable annoncé mais non écrit ne compte pas » — l'édition de `.claude/` est refusée aux runs. Le chercheur s'est arrêté 3 fois en attendant ses sous-agents aujourd'hui.

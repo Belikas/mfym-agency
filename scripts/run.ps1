@@ -39,6 +39,11 @@ if ($Goal -eq "hebdo") {
   }
   if ($waited) { $TimeoutMin = [Math]::Max(20, $TimeoutMin - $waited) }
 }
+# Runs Sonnet (13:00, 19:00) : sautés si rien n'a bougé ; le run opus de 07:30 tourne toujours.
+if ($Goal -eq "quotidien" -and $Model -ne "opus") {
+  & $Python (Join-Path $Root "scripts\nothing_new.py") | Out-Null
+  if ($LASTEXITCODE -eq 0) { Write-RunLog @{ goal = $Goal; status = "skipped_idle" }; exit 0 }
+}
 if (Test-Path $Lock) {
   $age = (Get-Date) - (Get-Item $Lock).LastWriteTime
   $lockPid = [int](Get-Content $Lock -ErrorAction SilentlyContinue)

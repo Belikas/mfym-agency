@@ -221,7 +221,7 @@ def build_state():
         return out
 
     def runs():
-        rows = [r for r in read_jsonl(tail_lines([RUNS], 40)) if r.get("goal") not in ("test", "locktest") and r.get("status") not in ("lock_test_done", "skipped_locked")]
+        rows = [r for r in read_jsonl(tail_lines([RUNS], 40)) if r.get("goal") not in ("test", "locktest") and r.get("status") not in ("lock_test_done", "skipped_locked", "skipped_idle")]
         return rows[-10:][::-1]
 
     def state_md():

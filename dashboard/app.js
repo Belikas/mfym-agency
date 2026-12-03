@@ -346,8 +346,8 @@ const age = (f) => { const t = typeof f === "number" ? f : S && S.mtimes && S.mt
 const errBox = (sec) => (S.errors && S.errors[sec] ? `<p class="err">Fichier illisible : ${esc(S.errors[sec])}</p>` : "");
 const EXP_ST = { ready: ["prêt", "info"], running: ["en cours", "good"], blocked: ["bloqué", "warn"], scaled: ["étendu", "gold"], adjusted: ["ajusté", "info"], killed: ["tué", "bad"] };
 const LEAD_ST = { testing: ["en test", "good"], scored: ["notée", ""], parked: ["en pause", ""], killed: ["abandonnée", "bad"], scaled: ["étendue", "gold"], new: ["nouvelle", "info"] };
-const RUN_ST = { ok: "good", done: "good", success: "good", completed: "good", lock_test_done: "good", quota: "warn", timeout: "warn", skipped_locked: "", failed: "bad", error: "bad", failure: "bad", auth: "bad", wrapper_error: "bad" };
-const RUN_LBL = { skipped_locked: "verrou pris", quota: "quota", timeout: "délai dépassé", failed: "échec", error: "erreur", ok: "ok", done: "fini", success: "ok", lock_test_done: "test verrou", auth: "connexion Claude", wrapper_error: "erreur lanceur" };
+const RUN_ST = { ok: "good", done: "good", success: "good", completed: "good", lock_test_done: "good", quota: "warn", timeout: "warn", skipped_locked: "", skipped_idle: "", failed: "bad", error: "bad", failure: "bad", auth: "bad", wrapper_error: "bad" };
+const RUN_LBL = { skipped_locked: "verrou pris", skipped_idle: "rien de neuf", quota: "quota", timeout: "délai dépassé", failed: "échec", error: "erreur", ok: "ok", done: "fini", success: "ok", lock_test_done: "test verrou", auth: "connexion Claude", wrapper_error: "erreur lanceur" };
 const CONF = { low: "faible", med: "moyenne", medium: "moyenne", high: "haute" };
 const plain = (s) => String(s || "").replace(/[*_`#>|]+/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\s+/g, " ").trim();
 const chip = (lbl, cls) => `<span class="chip ${cls || ""}">${esc(lbl)}</span>`;

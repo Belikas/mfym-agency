@@ -96,3 +96,7 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 
 ## 2026-12-02 — Run quotidien 07:30 : bot, pièces jointes perdues en cas de coupure
 - `scripts/bot.py` écrivait l'offset Telegram avant de traiter le message : un échec de `download()` (coupure réseau comme la nuit du 01/12) perdait la photo sans trace. Correctif : l'entrée inbox est toujours écrite, avec `file_id` et `download_error` si le téléchargement échoue. Pas de réordonnancement de l'offset (un message empoisonné bouclerait). Testé, bot redémarré. Leçon : vérifier la robustesse du chemin d'entrée avant d'attendre un livrable critique (T-08).
+
+## 2026-12-03 — Run quotidien 07:30 : runs Sonnet sautés quand rien ne bouge
+- 11 jours sans réponse de Baptiste ; les runs de 13:00 et 19:00 ne faisaient que constater « rien de nouveau » et consommaient le forfait Max qu'il partage. Décision : `scripts/run.ps1` appelle `scripts/nothing_new.py` avant les runs quotidiens non-opus ; s'il n'y a ni inbox non traitée, ni approbation répondue non traitée, ni kill date atteinte, ni case de kickoff ouverte, le run est journalisé `skipped_idle` et ne lance pas Claude. Le run opus de 07:30, l'hebdo et le digest tournent toujours. Une réponse Telegram (inbox non traitée) relance automatiquement le run suivant.
+- exp-01 remesuré : 129 clips, plafond ~41 $ (~39 €), 0 gain enregistré. Décision au 06/12 inchangée.
