@@ -1,4 +1,4 @@
-# État de l'agence — mis à jour le 03/12/2026 07:45 (quotidien)
+# État de l'agence — mis à jour le 04/12/2026 07:40 (quotidien)
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
@@ -39,7 +39,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | exp-05-cashback | ready (repli) | 30/12 | non envoyé |
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr (31) passe devant exp-05 cashback (26). Extension Chrome parquée le 29/11.
-- exp-01 : décision au 06/12 (sans T-02, tuer sur le plafond mesuré ~39 €).
+- exp-01 : décision au 06/12 (sans T-02, tuer sur le plafond mesuré ~39 €). 04/12 : 129 clips, aucun nouveau depuis le 29/11.
+- **Hebdo 06/12** : 2 semaines de silence → revoir la façon de solliciter Baptiste (une seule demande à la fois ?) et la date cible.
 
 ## En attente de Baptiste (3 approbations + 5 tâches dont T-02 hebdo)
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, Google Business Profile, Codeur.com d'un coup.
