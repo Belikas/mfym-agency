@@ -1,0 +1,19 @@
+{
+ "id": "exp-07-shopmium-quoty-odr",
+ "lead_id": "shopmium-quoty-odr",
+ "title": "Offres remboursées Shopmium sur courses déjà prévues",
+ "hypothesis": "Sur des courses que le foyer fait déjà, Shopmium produit ≥8 EUR de remboursements encaissés (hors bonus de parrainage) en 4 semaines, pour ~2 h de Baptiste et 0 EUR.",
+ "metric": "EUR remboursés et virés sur le compte, bonus de parrainage exclu",
+ "threshold": "≥8 EUR encaissés hors bonus en 4 semaines = garder en routine passive ; <3 EUR = tuer",
+ "cost_eur": 0,
+ "hours_budget": 2,
+ "kill_date": "J+28 après lancement (lancement non fixé : conditionné à la mort d'exp-06 et à un créneau de test libre)",
+ "status": "draft",
+ "results": [
+  {
+   "date": "2026-12-05",
+   "note": "Brouillon. Gain mensuel estimé 5-10 EUR, confiance low (chiffres issus de sites affiliés). Quoty probablement fermée (fil Dealabs 2025-11-20, non officiel) : test limité à Shopmium. Minimum de retrait, bonus de bienvenue, règle un compte par foyer et statut fiscal non confirmés par source officielle : à relever dans l'appli. Voir memory/benchmarks/shopmium-quoty-odr.md."
+  }
+ ],
+ "owner_agent": "directeur"
+}

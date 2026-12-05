@@ -201,27 +201,39 @@
      "kind": "blog",
      "financial_interest": true,
      "finding": "Trustpilot 3,3/5 sur 424 avis ; site à liens d'affiliation."
+    },
+    {
+     "url": "https://www.dealabs.com/discussions/fermeture-quoty-3194607",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Fil du 2025-11-20 : fermeture de Quoty annoncée via réseaux sociaux, non confirmée officiellement."
+    },
+    {
+     "url": "https://bonsplansmania.fr/article/offres-de-remboursement-odr-applis-gratuites-2026",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "1 appli = 5-15 EUR/mois ; 2-3 applis = 15-40 EUR/mois (affilié)."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": true,
    "scores": {
     "time_to_first_euro": 4,
-    "evidence": 3,
+    "evidence": 2,
     "monthly_revenue": 1,
     "startup_cost": 5,
     "baptiste_hours": 4,
     "automation": 2,
     "risk": 5
    },
-   "total": 31,
-   "est_monthly_eur": 15,
+   "total": 29,
+   "est_monthly_eur": 8,
    "startup_cost_eur": 0,
    "first_euro_days": 14,
-   "legal_notes": "Micro-entreprise NON requise : remboursement d'achat = réduction de prix, pas un revenu. Impact négligeable.",
+   "legal_notes": "Statut fiscal non confirmé par source officielle : remboursement d'achat personnel = réduction de prix (raisonnement), primes de parrainage négligeables.",
    "first_test": "Installer 2 apps sur les courses habituelles ; suivre les € remboursés sur 4 semaines.",
    "status": "scored",
-   "updated": "2026-11-29"
+   "updated": "2026-12-05"
   },
   {
    "id": "site-vitrine-artisans",

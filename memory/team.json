@@ -41,9 +41,9 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-11-30T07:50:00+01:00",
-   "last_result": "Benchmark vente-affaires-personnelles : cadre légal (F31725), plateformes, grille 8 critères. 150 EUR en 3 semaines réaliste si ≥6 objets.",
-   "current_task": "aucune (disponible)"
+   "last_run": "2026-12-05T07:40:00+01:00",
+   "last_result": "Repli shopmium-quoty-odr vérifié : 31→29/45, confiance low, ~8 €/mois, Quoty probablement fermée. Brouillon exp-07 dans drafts.",
+   "current_task": ""
   },
   {
    "id": "critique",
