@@ -1979,6 +1979,64 @@
    "updated": "2026-11-29"
   },
   {
+   "id": "tiktok-shop-affilie-carrousels",
+   "name": "TikTok Shop affilié : carrousels bons plans",
+   "category": "affiliation",
+   "description": "Compte TikTok FR de carrousels photo (visuels IA étiquetés via Mage) sur des deals TikTok Shop, payé à la commission.",
+   "edge": "Chaîne agent + API Mage : ~80 % automatisé, Baptiste ancre le produit (~2 min/post)",
+   "sources": [
+    {
+     "url": "https://seller-ie.tiktok.com/university/essay?knowledge_id=7624910475265824",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "UE/FR : 18 ans, 500 abonnés FR, pas de SIRET exigé pour l'éligibilité"
+    },
+    {
+     "url": "https://seller-ie.tiktok.com/university/essay?knowledge_id=6300676378904341",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "Carrousel shoppable en bêta, accès variable"
+    },
+    {
+     "url": "https://developers.tiktok.com/doc/content-posting-api-reference-photo-post",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "API photo oui, aucun champ lien produit"
+    },
+    {
+     "url": "https://blog.lengow.com/tiktok-shop-europe-q2-2026-e500m-across-four-markets",
+     "kind": "article",
+     "financial_interest": false,
+     "finding": "GMV FR 132,8 M€/90 j, 73 % affiliation"
+    },
+    {
+     "url": "https://www.instagram.com/reel/DgI_70kuJ3x/",
+     "kind": "social",
+     "financial_interest": true,
+     "finding": "NL, 1 capture Black Friday 1,4 k€ de commission en un jour, faux témoignages IA"
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 2
+   },
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Mention Publicité (loi 2023-451) ; Images virtuelles si visage/silhouette ; commissions = activité → A-07 ; un seul compte ; aucun faux témoignage",
+   "first_test": "Atteindre 500 abonnés FR en 21 j avec des carrousels bons plans sans lien (0 €, sans statut) ; mesurer vues/abonnés",
+   "status": "scored",
+   "updated": "2026-12-04",
+   "total": 24
+  },
+  {
    "id": "notion-templates-fr",
    "name": "Templates Notion/Excel niche FR",
    "category": "produits-numeriques",

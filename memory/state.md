@@ -2,6 +2,8 @@
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
 
+**04/12 08:00 : Baptiste a répondu en chat** (étude TikTok Shop affilié, voir `benchmarks/tiktok-shop-affiliation.md`, piste 24/45). Test « 500 abonnés » proposé, réponse attendue.
+
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.

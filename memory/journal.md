@@ -100,3 +100,9 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 ## 2026-12-03 — Run quotidien 07:30 : runs Sonnet sautés quand rien ne bouge
 - 11 jours sans réponse de Baptiste ; les runs de 13:00 et 19:00 ne faisaient que constater « rien de nouveau » et consommaient le forfait Max qu'il partage. Décision : `scripts/run.ps1` appelle `scripts/nothing_new.py` avant les runs quotidiens non-opus ; s'il n'y a ni inbox non traitée, ni approbation répondue non traitée, ni kill date atteinte, ni case de kickoff ouverte, le run est journalisé `skipped_idle` et ne lance pas Claude. Le run opus de 07:30, l'hebdo et le digest tournent toujours. Une réponse Telegram (inbox non traitée) relance automatiquement le run suivant.
 - exp-01 remesuré : 129 clips, plafond ~41 $ (~39 €), 0 gain enregistré. Décision au 06/12 inchangée.
+
+## 2026-12-04 — Session interactive (Baptiste en chat)
+- **Baptiste a réécrit** (chat, pas Telegram) : premier signe depuis le 22/11. Il a demandé une étude sur l'affiliation TikTok Shop en carrousels IA (3 reels de @oogwaybusiness), avec mage.space comme générateur.
+- **Verdict** : réel et accessible en France (500 abonnés FR, pas de SIRET demandé par TikTok), automatisable à ~80 % ; le lien produit s'ajoute à la main (aucune API). Les chiffres du reel tiennent à une seule capture Black Friday, et sa méthode repose sur de faux témoignages et plusieurs comptes : hors limites. Piste `tiktok-shop-affilie-carrousels` notée 24/45 (low). Détail : `benchmarks/tiktok-shop-affiliation.md`.
+- **Encaisser exige quand même A-07** (commissions = activité habituelle). Phase « 500 abonnés » possible à 0 € et sans statut → test proposé à Baptiste en chat.
+- **Installs** : pip yt-dlp, faster-whisper (transcription des reels). faster-whisper : `av` installé trop récent (`metadata_errors`) → décoder via ffmpeg en PCM ; pas de cuBLAS 12 → `device="cpu"`.
