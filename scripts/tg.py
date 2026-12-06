@@ -78,7 +78,8 @@ def digest() -> str:
     month = date.today().strftime("%Y-%m")
     net = sum(e["net_eur"] for e in rev if e["date"].startswith(month))
     exps = [json.loads(p.read_text(encoding="utf-8")) for p in (M / "experiments").glob("*.json")]
-    running = [x for x in exps if x["status"] in ("running", "blocked", "ready")]
+    running = sorted((x for x in exps if x["status"] in ("running", "blocked", "ready")),
+                     key=lambda x: x["status"] != "running")
     appr = [a for a in load("approvals.json")["approvals"]
             if a["status"] == "pending" and not a.get("acted_on")]
     tasks = [t for t in load("tasks.json")["tasks"] if t["status"] == "open"]

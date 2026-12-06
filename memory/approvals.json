@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:40:00+01:00",
+ "updated": "2026-12-06T10:20:00+01:00",
  "approvals": [
   {
    "id": "A-01",
@@ -48,8 +48,8 @@
    "status": "pending",
    "created": "2026-11-23T08:05:00+01:00",
    "telegram_message_id": 17,
-   "acted_on": false,
-   "acted_note": "GARDE-FOU : un oui a A-04 ne publie rien tout seul. Ne PAS envoyer la tache de publication (le pas-a-pas Gumroad) avant que le critique ait rendu un verdict 'ok' sur livrables/gumroad/presell-logistique.md. Verdict du 23/11 : a_corriger (coherence 3/5 ligne 3, robustesse du skill 3/5) ; correction lancee."
+   "acted_on": true,
+   "acted_note": "GARDE-FOU : un oui a A-04 ne publie rien tout seul. Ne PAS envoyer la tache de publication (le pas-a-pas Gumroad) avant que le critique ait rendu un verdict 'ok' sur livrables/gumroad/presell-logistique.md. Verdict du 23/11 : a_corriger (coherence 3/5 ligne 3, robustesse du skill 3/5) ; correction lancee. | 06/12 (hebdo) : mise en sommeil (retirée du digest) pour ne laisser que A-07 + T-08. Toujours 'pending' : un oui reste pris en compte par le bot. Garde-fou critique inchangé."
   },
   {
    "id": "A-05",
@@ -60,7 +60,8 @@
    "status": "pending",
    "created": "2026-11-23T08:30:00+01:00",
    "telegram_message_id": 19,
-   "acted_on": false
+   "acted_on": true,
+   "acted_note": " | 06/12 (hebdo) : mise en sommeil (retirée du digest) pour ne laisser que A-07 + T-08. Toujours 'pending' : un oui reste pris en compte par le bot. Fortuneo expire le 31/12 : à reposer seule dès que A-07 ou T-08 a une réponse, au plus tard le 20/12."
   },
   {
    "id": "A-06",

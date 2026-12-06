@@ -1,4 +1,8 @@
-# État de l'agence — mis à jour le 06/12/2026 07:45 (quotidien)
+# État de l'agence — mis à jour le 06/12/2026 10:40 (hebdo)
+
+> **Si Baptiste ouvre une session (chat) : lui poser A-07 en premier, en une ligne** (micro-entreprise oui/non, gratuit, 0 € si 0 vente). Puis T-08. Rien d'autre tant qu'elles sont sans réponse.
+
+**Hebdo 06/12 : une seule demande à la fois.** Ouvert pour Baptiste : A-07 + T-08 seulement. A-04 et A-05 mises en sommeil (toujours `pending`, retirées du digest) ; T-01, T-06, T-07 annulées (à reposer plus tard). A-05 Fortuneo expire le 31/12 : la reposer seule dès qu'A-07 ou T-08 a une réponse, au plus tard le 20/12. **Agent recenseur 2027** (27/45, evidenced, sans statut, ~1 500 € bruts fév.-mars) : brouillon `drafts/A-08-recenseur-brouillon.md`, à envoyer le **09/12 07:30** si A-07 est toujours muette (candidatures ferment mi-décembre).
 
 **06/12 : exp-01 clipping TUÉ à sa kill date** (0 € payé mesuré, plafond ~39 €/quinzaine), T-02 annulée. Note pour l'hebdo de 10:00 : `drafts/hebdo-2026-12-06-sollicitation.md` (une seule demande à la fois : A-07 ; le chat est son vrai canal).
 
@@ -9,7 +13,7 @@ Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque 
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
-- **Date cible 1 000 €/mois : 30/04/2027** (repoussée le 29/11 : 7 jours de blocage sur A-07). Revue chaque dimanche.
+- **Date cible 1 000 €/mois : 31/05/2027** (repoussée le 06/12 : A-07 sans réponse depuis 12 jours, exp-01 tué, aucune route récurrente en marche). Revue chaque dimanche.
 
 ## Le blocage est réel, mais il se lève pour 0 € (24/11)
 Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont fermées, la micro-entreprise est la seule porte — et elle est quasi gratuite.
@@ -19,6 +23,10 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **Micro-entreprise, vrai coût** : création gratuite (guichet INPI), **0 € de cotisations à CA nul** (déclaration « néant » obligatoire, 60,10 € par oubli), CFE exonérée 1re année puis si CA N-2 > 5 000 €, cumul CDI autorisé, paie et couverture santé inchangées, fermeture 30 jours. Baptiste n'a jamais refusé : « on la crée quand ce sera indispensable » — c'est maintenant. → **A-07**.
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
+
+## Revue hebdo 06/12
+- Pipeline : 101 pistes (+32, 14 catégories, 8 types de sources, 5 nouvelles evidenced). 25/32 nouvelles exigent la micro-entreprise. Meilleure nouvelle : fiches-produits-ia 30 (statut requis). Détail : `memory/drafts/recherche-hebdo-2026-12-06.json`.
+- Équipe inchangée : critique, rédacteur, atelier inactifs depuis le 26/11 faute de livrable débloqué (coût nul, à la demande). Heures Baptiste : 0 h livrée du 30/11 au 06/12 vs 30 h ; ouvert ~0,7 h.
 
 ## Revue hebdo 29/11
 - Pipeline : 67 pistes (+32, 12 catégories, 8 types de sources, 12 nouvelles evidenced). Fusion : `python scripts/merge_research.py <fichier>` (sans doublons, recalcule tous les totaux /45). Détail : `memory/drafts/recherche-hebdo-2026-11-29.json`.
@@ -42,17 +50,11 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | exp-05-cashback | ready (repli) | 30/12 | non envoyé |
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr **rétrogradée 29/45 le 05/12** (confiance low, ~8 €/mois, Quoty probablement fermée ; `benchmarks/shopmium-quoty-odr.md`, brouillon `drafts/exp-07-...json`). Repli faible : à re-trancher à l'hebdo 06/12 face aux autres 29-31 `scored`. Extension Chrome parquée le 29/11.
-- **Hebdo 06/12** : 2 semaines de silence Telegram → revoir la façon de solliciter Baptiste (une seule demande à la fois ?) et la date cible. Indice : il a répondu en chat le 04/12, pas sur Telegram.
 
-## En attente de Baptiste (3 approbations + 4 tâches)
-- **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, Google Business Profile, Codeur.com d'un coup.
-- **A-04** (23/11) : publier la version gratuite d'exp-03 sur Gumroad. 0 €. Pas-à-pas prêt : `memory/drafts/pas-a-pas-A-04-gumroad.md`.
-- **A-05** (23/11) : ouvrir un compte Fortuneo (FTNSEA, 250 €). Pas-à-pas prêt : `memory/drafts/pas-a-pas-A-05-fortuneo.md`.
-- **T-07** (12 min) : inventaire des romans KDP/Gumroad et du compte manga+Patreon — ils ne sont dans aucune des 35 pistes, donc invisibles.
-- T-06 (8 min) : règles Reddit + ancienneté du compte. **Secondaire** depuis qu'un canal hors Reddit existe.
-- T-01 : place de parking oui/non (1 min). (T-02 annulée 06/12.)
+## En attente de Baptiste (1 approbation + 1 tâche)
+- **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, sites vitrines, GBP, Codeur.com, fiches-produits-ia.
 - **T-08** (40 min, 30/11) : photos de 6-10 objets à vendre (exp-06).
-- Total ouvert : ~1,2 h.
+- En sommeil : A-04 (Gumroad gratuit, pas-à-pas `drafts/pas-a-pas-A-04-gumroad.md`), A-05 (Fortuneo, expire 31/12), T-06, T-07, T-01. Test TikTok « 500 abonnés » proposé en chat le 04/12, sans réponse.
 
 ## Technique
 - Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet, **sautés `skipped_idle` si `scripts/nothing_new.py` ne trouve rien depuis le 03/12**), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.

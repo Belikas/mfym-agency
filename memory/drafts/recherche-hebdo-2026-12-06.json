@@ -1,0 +1,1338 @@
+{
+ "new_leads": [
+  {
+   "id": "agent-recenseur-2027",
+   "name": "Agent recenseur (campagne de recensement 2027)",
+   "category": "emploi-salarie",
+   "description": "Les communes recrutent en ce moment des agents recenseurs pour la collecte du 21 janvier à fin février 2027 : forfait ou paiement à la feuille, formation INSEE rémunérée, horaires en soirée/week-end.",
+   "edge": "Aucun diplôme ; horaires de fin de journée compatibles avec un CDI de jour ; tournées (logique logistique) ; 0 € de démarrage.",
+   "sources": [
+    {
+     "url": "https://www.paris.fr/pages/recensement-la-ville-recrute-3015",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Page ouverte : collecte du 21/01 au 27/02/2027, temps plein 5 semaines, disponibilité en semaine fin d'après-midi/soirée et parfois samedis, 18 ans, pas besoin d'habiter Paris ; montant non publié sur la page."
+    },
+    {
+     "url": "https://www.saintprix.fr/wp-content/uploads/2026/07/Agents-recenseurs.pdf",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "PDF ouvert (Saint-Prix, 95) : forfait brut 1 500 EUR, moitié en février et moitié en mars 2027, si 90 % des 200-240 logements sont recensés ; 2 demi-journées de formation en janvier."
+    },
+    {
+     "url": "https://www.economiematin.fr/?p=243600",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Article ouvert (Montpellier) : ~80 postes, paiement à la feuille, 2 demi-journées de formation payées, horaires libres, dépôt du dossier avant le 4 décembre 2026 : les délais de candidature sont courts selon les communes."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 700,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise NON requise : agent non titulaire de la commune (vacation/contrat, salaire). Cumul avec le CDI : aucune source ouverte ne le précise ; vérifier la clause d'exclusivité du contrat et prévenir l'employeur. Revenus imposables.",
+   "first_test": "Appeler 3 mairies IDF cette semaine (près du domicile ou du lieu de travail) : candidatures déjà closes à Montpellier le 04/12 ; objectif 1 dossier déposé avant le 15/12.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "jury-titre-pro-logistique",
+   "name": "Membre de jury de titres professionnels (logistique / magasinier)",
+   "category": "emploi-salarie",
+   "description": "Professionnel habilité par la DREETS/DDETS pour évaluer des candidats aux titres pro du ministère du Travail : indemnité par session, frais de déplacement remboursés.",
+   "edge": "Expérience logistique réelle ; sessions ponctuelles ; aucun coût.",
+   "sources": [
+    {
+     "url": "https://paca.dreets.gouv.fr/La-DREETS-recrute-des-membres-de-jury-pour-la-certification-des-diplomes-d-etat",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Page ouverte : participation à un jury = indemnisation (et non rémunération), vacations + frais remboursés ; le salarié doit obtenir l'autorisation de l'employeur (refus motivé uniquement) sauf si pris sur congés ; montants non indiqués."
+    },
+    {
+     "url": "https://auvergne-rhone-alpes.dreets.gouv.fr/sites/auvergne-rhone-alpes.dreets.gouv.fr/IMG/pdf/flyer_jury_titre_pro-2.pdf",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Flyer DREETS ARA (vu dans les résultats, non ouvert) : recrutement de professionnels pour les jurys de titre pro ; montants et conditions IDF à confirmer."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 23,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise NON requise : indemnité de jury (ni salaire ni honoraire). Habilitation par la DDETS du département. Condition d'ancienneté dans le métier (3 ans dans un flyer 2018, à confirmer). Autorisation de l'employeur nécessaire si sur temps de travail.",
+   "first_test": "Écrire à la DRIEETS Île-de-France pour demander le barème des vacations et la procédure d'habilitation (1 e-mail) ; décision si barème > 100 EUR/session.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "openclassrooms-mentor",
+   "name": "Mentor OpenClassrooms (développement web)",
+   "category": "freelance-dev",
+   "description": "Séances hebdomadaires de 30-60 min avec des étudiants de parcours dev ; 25-40 EUR/h par étudiant, à distance, horaires choisis.",
+   "edge": "React/TS/Python ; seulement 2 ans d'expérience pro exigés ; revenus récurrents.",
+   "sources": [
+    {
+     "url": "https://mentors.openclassrooms.com/en/pages/what-is-mentoring-at-openclassrooms",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Page ouverte : 25 à 40 EUR/h par étudiant, 1 séance/semaine de 30-60 min, statut freelance obligatoire, 2 ans d'expérience, appariement en quelques jours à semaines."
+    },
+    {
+     "url": "https://www.blogdumoderateur.com/devenez-mentor-openclassrooms-developpement-web/",
+     "kind": "presse",
+     "financial_interest": true,
+     "finding": "Article ouvert (11/03/2021, sponsorisé par OpenClassrooms) : 30-40 EUR/h, compatible avec une activité pro, statut micro-entreprise/portage requis."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 25,
+   "est_monthly_eur": 450,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise (ou portage) REQUISE pour facturer ; aucune source indépendante ouverte : seulement des sources avec intérêt financier. Cumul avec le CDI : vérifier la clause d'exclusivité.",
+   "first_test": "Après A-07 : candidature (CV + 3 questions) ; objectif 3 étudiants en 6 semaines = ~400 EUR/mois. Avant A-07 : rien à lancer.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "n8n-affiliate-partnerstack",
+   "name": "Affiliation n8n Cloud (PartnerStack) via tutoriels FR",
+   "category": "affiliation",
+   "description": "30 % récurrents pendant 12 mois sur les abonnements n8n Cloud parrainés ; paiement PayPal dès 100 EUR ; publicité payante interdite.",
+   "edge": "Compétence n8n réelle, communauté n8n déjà visée par exp-03 ; contenus FR peu nombreux.",
+   "sources": [
+    {
+     "url": "https://getreditus.com/affiliate-programs/n8n",
+     "kind": "agregateur",
+     "financial_interest": true,
+     "finding": "Page ouverte : 30 % récurrent 12 mois sur n8n Cloud, minimum 100 EUR, PayPal obligatoire, self-hosted exclu, pubs payantes interdites ; conditions vérifiées par l'agrégateur le 08/08/2026."
+    },
+    {
+     "url": "https://www.upload-post.com/fr/affiliates",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche : autre programme (outil d'intégration n8n), ne confirme pas les conditions de n8n."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Gains d'affiliation à déclarer ; au-delà d'une activité occasionnelle un statut est requis. Conditions à confirmer sur la page officielle n8n (non ouverte).",
+   "first_test": "S'inscrire au programme (compte PartnerStack, tâche Baptiste 10 min) ; ajouter le lien dans les posts exp-03 ; seuil de décision : 3 inscriptions Cloud en 30 jours.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "livraison-repas-plateformes",
+   "name": "Livraison de repas/colis (Uber Eats, Stuart, Deliveroo)",
+   "category": "gig-local",
+   "description": "Courses payées à la tâche, horaires libres ; revenu brut horaire pendant la livraison 21-26 EUR hors temps d'attente.",
+   "edge": "Aucun ; démarrage en quelques jours ; mais temps d'attente et frais de véhicule.",
+   "sources": [
+    {
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/108564/deliveroo-uber-eats-delicity-combien-sont-payes-les-livreurs-de-repas",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Article ouvert (25/04/2026, rapport ARPE) : brut/h pendant livraison 2025 : Delicity 35,4 ; Deliveroo 25,7 ; Stuart 22,7 ; Uber Eats 21,5 EUR ; hors attente et charges ; baisse de 15 à 22 % depuis 2021 ; enquête MdM : 63 h/semaine pour ~1 480 EUR brut/mois."
+    },
+    {
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/102821/uber-eats-deliveroo-stuart-combien-gagnent-les-livreurs-independants-en-moyenne-par-heure",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Article ouvert (04/04/2025, ARPE/AFP) : Uber Eats ~20,50 EUR/h brut (chiffre société), Deliveroo 26,31 ; baisse du brut horaire de 13 à 26 % sur 4 ans."
+    }
+   ],
+   "confidence": "high",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 5,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 28,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 50,
+   "first_euro_days": 10,
+   "legal_notes": "Micro-entreprise REQUISE (statut indépendant exigé par les plateformes). Cotisations ~22 % du CA en services. Net réel estimé 8-12 EUR/h après attente et charges ; vélo/assurance à prévoir.",
+   "first_test": "Non recommandé en priorité : faible rendement horaire, 8-10 h/semaine pour ~350 EUR. Plan de repli de premier euro seulement.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "pere-noel-evenementiel",
+   "name": "Père Noël à domicile / animation d'événements (Île-de-France)",
+   "category": "services-locaux",
+   "description": "Visites à domicile ou remises de cadeaux en entreprise : 200 EUR la visite de 20 min à Paris, 320 EUR HT la remise de cadeaux ; saison jusqu'au 24 décembre.",
+   "edge": "Saisonnier, hors costume 0 € de démarrage ; aucune compétence ; Baptiste = visage (tâche humaine).",
+   "sources": [
+    {
+     "url": "https://www.funbooker.com/fr/annonce/visite-surprise-du-pere-noel-a-domicile/voir",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Page ouverte : visite de 20 min à Paris, 200 EUR, 5/5 sur 2 avis vérifiés seulement : peu de volume réel."
+    },
+    {
+     "url": "https://www.slate.fr/story/257790/profession-pere-noel-vrai-metier-costume-barbe-comediens-noel-fetes-travail-emploi",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (page non ouverte, 403) : salaire moyen d'environ 15 EUR/h dans les annonces, de 10 à 20 EUR."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 5,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 40,
+   "first_euro_days": 10,
+   "legal_notes": "Via une agence en CDD d'usage (salaire) : pas de statut. En direct à 200 EUR la visite : micro-entreprise requise. Fenêtre de 18 jours seulement.",
+   "first_test": "Probablement trop tard (6 déc, agences complètes) : ne lancer que si une agence répond sous 48 h ; sinon classer pour Noël 2027.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "parrainage-energie-ekwateur",
+   "name": "Parrainage fournisseurs d'énergie/télécom (Ekwateur, etc.)",
+   "category": "primes",
+   "description": "Codes parrain publiés sur des sites de parrainage ; le parrain touche une prime à chaque filleul.",
+   "edge": "0 € ; gain faible ; auto-parrainage interdit.",
+   "sources": [
+    {
+     "url": "https://www.1parrainage.com/liste_avis_marchand_Ekwateur.php",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Page ouverte : 279 parrains listés, 19 avis dont plusieurs confirment un paiement reçu (Wero/virement, nov. 2026), un avis sans nouvelles ; montants affichés flous (5 EUR de prime à côté d'un parrainage de 40 EUR)."
+    },
+    {
+     "url": "https://ekwateur.fr/parrainage",
+     "kind": "officiel",
+     "financial_interest": true,
+     "finding": "Page ouverte : contenu vide, aucun montant lisible ; la prime en 'kWh' selon des comparateurs n'est donc pas confirmée en euros."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Pas de statut pour un parrainage occasionnel entre particuliers ; pas de communication commerciale massive (règles du programme). Ne pas faire de faux filleuls.",
+   "first_test": "Ne pas prioriser : prime en euros non confirmée, concurrence de 279 parrains.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "vacations-correction-copies",
+   "name": "Vacations de correction / tutorat (CNED, académies)",
+   "category": "emploi-salarie",
+   "description": "Corriger des copies ou tutorer à la vacation pour le CNED ou les rectorats ; barèmes de 0,75 à 9 EUR la copie selon les arrêtés.",
+   "edge": "Diplômes/expérience en dev ou logistique ; télétravail possible ; très saisonnier.",
+   "sources": [
+    {
+     "url": "https://www.cned.fr/sites/cned.fr/files/2026-05/faq-vacations-cned.pdf",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "PDF ouvert mais illisible (texte compressé) : FAQ des vacations CNED mai 2026 ; chiffres non extraits."
+    },
+    {
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000025768094",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : arrêté de rémunération des correcteurs ; barème 2012 de 0,75 à 5 EUR la copie, relevé depuis (non confirmé)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Pas de micro-entreprise : vacataire payé en traitement (agent non titulaire). Cumul avec le CDI à vérifier ; recrutement surtout avant les examens de mai-juin.",
+   "first_test": "Hors période : à vérifier en février (calendrier de recrutement des vacataires).",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "happyscribe-transcription",
+   "name": "Transcripteur freelance Happy Scribe",
+   "category": "micro-travail",
+   "description": "Transcription/relecture à la minute d'audio ; la page de recrutement annonce ~450 EUR/mois en moyenne et jusqu'à 3 000 EUR pour les plus actifs.",
+   "edge": "Français natif ; flexible ; 0 € ; mais rémunération horaire incertaine.",
+   "sources": [
+    {
+     "url": "https://www.happyscribe.com/fr/travail-de-transcription",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (403 à l'ouverture) : ~450 EUR/mois en moyenne, jusqu'à 3 000 EUR ; poste freelance 100 % à distance."
+    },
+    {
+     "url": "https://help.happyscribe.com/en/articles/6087279-how-much-do-you-pay",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (403) : les fichiers faciles payés moins par minute mais plus rapides, 'taux horaire cohérent' ; pas de chiffre."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Statut freelance probable (à confirmer à l'inscription) ; revenus à déclarer.",
+   "first_test": "Test d'entrée de 2 h ; non prioritaire tant que l'évidence est uniquement promotionnelle.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "mercor-alignerr-ai-trainer-fr",
+   "name": "Mercor / Alignerr : AI trainer francophone",
+   "category": "micro-travail-ia",
+   "description": "Missions d'annotation et évaluation de réponses de modèles en français : tarifs affichés 21-27 USD/h (annotation de sessions), 48-52 USD/h (généraliste bilingue sécurité IA), 50 USD/h (experts linguistiques).",
+   "edge": "Bilingue FR/EN et capacité technique ; s'ajoute à outlier-fr et dataannotation-code déjà au pipeline.",
+   "sources": [
+    {
+     "url": "https://work.mercor.com/jobs/list_AAABoDpZWkKHrp2K_ZhPoZVF/ai-session-annotator-french",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (403 à l'ouverture) : annonce Mercor 'AI Session Annotator (French)' à 21-27 USD/h."
+    },
+    {
+     "url": "https://www.aigigjobs.com/blog/alignerr-vs-mercor-2026",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : comparaison Alignerr/Mercor avec médianes divergentes (70 vs 50 USD/h) ; plusieurs annonces FR affichées 'no longer accepting applications'."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Statut indépendant probable (contractor) : micro-entreprise requise pour facturer en France ; à confirmer à l'inscription.",
+   "first_test": "Postuler à 2 annonces FR actives ; décision après A-07.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "zindi-concours-data",
+   "name": "Concours de data/IA payants (Zindi, DrivenData)",
+   "category": "bounties-concours",
+   "description": "Compétitions avec dotations : Zindi 'African Trust & Safety LLM' = 5 000 USD (2 000 / 1 300 / 800 / 500 / 400), ouvert à tous ; d'autres à 500-5 000 USD.",
+   "edge": "Python/ML ; Claude pour itérer ; revenus aléatoires (gain = podium).",
+   "sources": [
+    {
+     "url": "https://zindi.world/competitions/the-african-trust-safety-llm-challenge",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Page ouverte : 5 000 USD, 5 prix, 'open to all' sauf paiement impossible en Russie ; challenge clos le 19/04/2026 (il y a ~8 mois)."
+    },
+    {
+     "url": "https://techcrunch.com/2020/02/17/african-crowdsolving-startup-zindi-scales-10000-data-scientists",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : TechCrunch 2020 : cagnotte maximale connue de 12 000 USD répartie sur le podium."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Pas de statut en soi ; gains de concours imposables (BNC non professionnel occasionnel) ; conditions de chaque concours à lire (propriété intellectuelle).",
+   "first_test": "Choisir 1 concours actif de 5-6 semaines ; seuil : top 20 % au leaderboard public à mi-parcours sinon abandon.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "promptbase-prompts",
+   "name": "Vente de prompts sur PromptBase",
+   "category": "produits-numeriques",
+   "description": "Prompts à 2-5 USD, commission de 20 % ; peu de vendeurs vivent de ça.",
+   "edge": "Claude : fabrication de prompts à volume ; mais valeur faible.",
+   "sources": [
+    {
+     "url": "https://medium.com/@xeni.cypress/promptbase-how-much-you-can-actually-earn-466ad8956dc7",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : un vendeur analysé : 335 ventes à ~2,99 USD, soit ~1 000 USD au total."
+    },
+    {
+     "url": "https://dev.to/mr_ho_5662e7842ba776/why-most-prompt-sellers-never-make-a-dollar-and-the-fix-that-actually-works-17pk",
+     "kind": "blog",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : la plupart des vendeurs ne gagnent presque rien."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 28,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Revenus à déclarer ; au-delà de l'occasionnel : micro-entreprise.",
+   "first_test": "Non prioritaire : revenu par prompt trop faible pour 1 000 EUR/mois.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "redaction-correction-web-fr",
+   "name": "Rédaction/correction d'articles web (Codeur, Textbroker, Redacteur.com)",
+   "category": "services-tpe",
+   "description": "Articles SEO, correction : 0,02-0,10 EUR/mot selon plateforme, débutants à ~35 EUR/jour moyen sur Codeur.",
+   "edge": "Claude pour accélérer ; mais prix tirés vers le bas par l'IA.",
+   "sources": [
+    {
+     "url": "https://www.codeur.com/projects/170241-correcteur-freelance-independant",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Page ouverte (2018) : correction récurrente ~30 articles/mois, budget < 500 EUR, devis moyen 150 EUR, 11 réponses dont 9 en 2 h : très concurrentiel."
+    },
+    {
+     "url": "https://digitiz.fr/tarifs-redaction-web/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 0,05-0,30 EUR/mot selon guides ; Textbroker niveau 2 ~0,013 EUR/mot."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Micro-entreprise requise pour Codeur/Malt ; Textbroker accepte des particuliers (à confirmer).",
+   "first_test": "Ne pas lancer : marché saturé, tarifs au mot.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "fiches-produits-ia",
+   "name": "Service d'enrichissement de fiches produits IA (n8n + Claude)",
+   "category": "services-tpe",
+   "description": "Rédaction/structuration de fiches e-commerce par pipeline (détourage, API, validation, injection PrestaShop) ; entrée de gamme 5-33 EUR, pipelines 500-1 000 EUR.",
+   "edge": "n8n + API Claude + notions de catalogue/logistique ; pipeline vendable en forfait.",
+   "sources": [
+    {
+     "url": "https://www.codeur.com/projects/429808-creation-de-fiches-produits-via-ia-dans-un-workflow",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Page ouverte (02/09/2024) : budget 500-1 000 EUR, 17 réponses, devis moyen 900 EUR ; workflow photo -> détourage -> fiche -> validation -> PrestaShop."
+    },
+    {
+     "url": "https://comeup.com/fr/service/536777/reecrire-et-optimiser-vos-fiches-produits-avec-l-ia-pour-un-seo-performant",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Page ouverte : concurrent à 33,06 EUR (1 jour) pour des dizaines à milliers de fiches, vendeur inscrit depuis mai 2026, 0 vente : gamme basse saturée ; options jusqu'à 110 EUR."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 30,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise pour facturer sur ComeUp/Codeur/Malt.",
+   "first_test": "Après A-07 : offre forfaitaire '50 fiches vérifiées + contrôle des unités' sur ComeUp à 120 EUR ; objectif 2 ventes en 4 semaines.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "ghostwriting-linkedin-dirigeants",
+   "name": "Ghostwriting LinkedIn pour dirigeants de TPE",
+   "category": "services-tpe",
+   "description": "350-400 EUR/jour sur Malt ; accompagnement mensuel 450-2 500 EUR selon les offres.",
+   "edge": "Claude pour la production ; faible avantage sans réseau ni portfolio.",
+   "sources": [
+    {
+     "url": "https://ligosocial.com/fr/blog/ghostwriter-linkedin",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 150-400 EUR le post, 750-2 500 EUR/mois (éditeur d'un outil concurrent)."
+    },
+    {
+     "url": "https://www.malt.fr/profile/falilathm",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : ghostwriter à 400 EUR/jour ; autres profils à 350 EUR/jour et un lancement à 450 EUR/mois."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 500,
+   "startup_cost_eur": 0,
+   "first_euro_days": 40,
+   "legal_notes": "Micro-entreprise requise.",
+   "first_test": "Non prioritaire : nécessite portfolio et clients ; à comparer au malt-ai-automation-profile.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "ugc-creator-fr",
+   "name": "Créateur UGC (vidéos publicitaires pour marques)",
+   "category": "contenu",
+   "description": "80-200 EUR par vidéo pour débutants FR ; Collabstr ~154 USD par collaboration en moyenne.",
+   "edge": "Baptiste serait à l'image (vidéos réelles) : possible mais il consomme son temps.",
+   "sources": [
+    {
+     "url": "https://takema-studio.com/createurs/combien-gagne-un-createur-ugc",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert, juin 2026) : 150-200 EUR/vidéo pour un débutant."
+    },
+    {
+     "url": "https://www.creator-hero.com/fr/blog/paid-ugc-vs-sponsored-posts",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : Collabstr 2026 : 154 USD par collaboration en moyenne."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise (factures aux marques). Droits d'usage à négocier.",
+   "first_test": "Non prioritaire : exige du temps vidéo de Baptiste ; sources 100 % promotionnelles.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "convoyage-voiture",
+   "name": "Convoyeur de véhicules indépendant (Pop Valet, Hiflow, Driiveme)",
+   "category": "gig-local",
+   "description": "Missions à 100-150 EUR/jour selon les comparateurs ; avis des convoyeurs très mitigés.",
+   "edge": "Permis, expérience logistique ; horaires de week-end possibles.",
+   "sources": [
+    {
+     "url": "https://gowork.fr/pop-valet-france",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : Pop Valet 2,1/5 sur 62 avis, frais de transport parfois non remboursés."
+    },
+    {
+     "url": "https://www.portail-autoentrepreneur.fr/academie/comparatifs/plateformes/plateforme-convoyage-voiture",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : jusqu'à 150 EUR/jour (site partenaire de Pop Valet)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Micro-entreprise REQUISE ; assurance et frais de retour à prévoir.",
+   "first_test": "Non prioritaire : temps de déplacement non payé, avis négatifs.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "conciergerie-airbnb",
+   "name": "Conciergerie de location courte durée (Paris/IDF)",
+   "category": "services-locaux",
+   "description": "Gestion de locations pour des propriétaires : commission de 18-25 % ; exemple fournisseur 460 EUR/mois sur un bien à 2 300 EUR.",
+   "edge": "Logistique ménage/linge ; mais exige des propriétaires clients ; limite des 120 nuits en résidence principale.",
+   "sources": [
+    {
+     "url": "https://www.guestready.com/fr/blog/comparaison-meilleure-conciergerie-airbnb/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : commission à partir de 20 % des loyers."
+    },
+    {
+     "url": "https://www.houst.com/blog/comparatif-tarifs-conciergerie-airbnb-paris-marseille",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 12-25 % selon prestations ; 120 nuits max en résidence principale."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 2,
+    "risk": 2
+   },
+   "total": 19,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise requise ; la gestion pour compte de tiers peut relever de la loi Hoguet (carte professionnelle) : à vérifier avant tout lancement.",
+   "first_test": "Ne pas lancer : risque juridique et besoin de propriétaires clients.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "malt-apport-affaires",
+   "name": "Programme d'apport d'affaires Malt (5 %)",
+   "category": "affiliation",
+   "description": "Un freelance Malt qui recommande un client touche 5 % du montant facturé (collaborations prolongées 12 mois).",
+   "edge": "Nécessite un compte freelance Malt ; revenu dépendant de clients tiers.",
+   "sources": [
+    {
+     "url": "https://www.malt.fr/c/freelancers/business-referral-program",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 5 % du montant facturé si le client travaille avec un freelance Malt."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 22,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Compte freelance Malt = micro-entreprise requise.",
+   "first_test": "Ne pas lancer isolément.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "traduction-post-edition",
+   "name": "Traduction / post-édition EN-FR (Translated, ProZ)",
+   "category": "services-tpe",
+   "description": "Tarifs libres ; débutants vers 0,06 GBP/mot selon des fils ProZ ; Translated paie à la fin du mois.",
+   "edge": "Anglais courant, mais faible différenciation.",
+   "sources": [
+    {
+     "url": "https://translated.com/fair-rate-policy",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : paiement mensuel, tarif fixé par le traducteur, partage des gains de la traduction automatique."
+    },
+    {
+     "url": "https://vie.proz.com/forum/getting_established/332744-how_much_should_i_charge_as_a_freelance_translator_starting_out.html",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : fil ProZ de débutants, ~0,06 GBP/mot ; rendement horaire faible pour les débutants."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise (facturation).",
+   "first_test": "Non prioritaire.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "flip-consoles-retro",
+   "name": "Revente de consoles et jeux rétro (Leboncoin/Vinted)",
+   "category": "revente",
+   "description": "Achat de packs N64/SNES à 100-200 EUR, revente 400-800 EUR selon un guide ; marge 40-80 % sur 'complet en boîte'.",
+   "edge": "Logistique de stockage/envoi ; mais capital > budget et arnaques.",
+   "sources": [
+    {
+     "url": "https://margeoapp.com/niches/revente-consoles-retro-nintendo-sega",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Page ouverte (hub générique) : 112 niches de revente, ROI moyen ; micro-BIC, URSSAF 12,3 %, DAC7 au-delà de 2 000 EUR ou 30 ventes ; contenu marketing avec dates incohérentes."
+    },
+    {
+     "url": "https://info.fr/forum/gaming/attention-aux-arnaques-sur-les-sites-de-revente-de-jeux-video/",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : fil d'arnaques de revente de jeux."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 3,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 100,
+   "first_euro_days": 21,
+   "legal_notes": "Revente régulière à but lucratif = activité commerciale : micro-entreprise au-delà de l'occasionnel ; DAC7 déclaré aux impôts au-delà de 2 000 EUR/30 ventes.",
+   "first_test": "Non prioritaire : capital 100-200 EUR par pack > budget mensuel sans approbation.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "palettes-retours-liquidation",
+   "name": "Palettes de retours/déstockage revendues par lots",
+   "category": "revente",
+   "description": "Palette de retours Amazon revendue à l'unité ; 25-60 % d'invendables selon des guides ; 4-8 h de tri par palette.",
+   "edge": "Expérience logistique (tri, stockage) ; mais capital élevé.",
+   "sources": [
+    {
+     "url": "https://margeoapp.com/blog/sourcing-palettes-amazon-retours",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 35-60 % invendables, lots douteux à éviter."
+    },
+    {
+     "url": "https://friptadium.com/blogs/actualites/palette-destockage-invendus-revendre",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : Vinted interdit la revente d'articles neufs achetés en gros (source unique)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 1,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 18,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 300,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise ; Vinted interdit certains cas (règles à lire). Capital 300 EUR+ hors budget.",
+   "first_test": "Ne pas lancer.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "cold-email-setup-service",
+   "name": "Service de mise en place d'outbound e-mail (Instantly/Smartlead)",
+   "category": "services-tpe",
+   "description": "Setup domaines, DNS, warm-up ; offres à 40-275 USD sur Upwork/Fiverr, marché très saturé.",
+   "edge": "n8n/automatisation ; mais RGPD/CNIL en B2B et réputation d'envoi.",
+   "sources": [
+    {
+     "url": "https://www.upwork.com/services/product/marketing-cold-email-outreach-account-setup-smartlead-instantly-ai-apollo-io-1732734835919241216",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : paliers 40 / 175 / 275 USD."
+    },
+    {
+     "url": "https://instantly.ai/blog/cold-email-setup-service/",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : 2-4 semaines de warm-up avant volume."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 2
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise ; prospection B2B soumise aux règles CNIL (opposition, pertinence).",
+   "first_test": "Non prioritaire : saturé, délais longs.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "formateur-logistique-vacataire",
+   "name": "Formateur vacataire logistique (titre pro magasinier, CACES)",
+   "category": "freelance-dev",
+   "description": "Organismes de formation recrutent des formateurs titre pro agent magasinier ; exigences : formateur CACES R489 ou 5 ans de cariste.",
+   "edge": "Expérience logistique réelle ; barrière : certification formateur/CACES.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/208BXTJ",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (404 à l'ouverture) : offre 'Formateur Titre Professionnel Agent Magasinier', formateur CACES R489 ou 5 ans d'expérience."
+    },
+    {
+     "url": "https://creation.superindep.fr/guides-pratiques/metiers/cariste-auto-entrepreneur/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : caristes indépendants 25-35 EUR/h."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 22,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Vacataire salarié de l'organisme ou micro-entreprise ; vérifier les titres exigés.",
+   "first_test": "À vérifier : demander à 2 organismes (AFPA/GRETA) leurs exigences de vacation ; aucune certification payante sans approbation.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "chaine-bons-plans-telegram",
+   "name": "Chaîne Telegram de bons plans automatisée (n8n + affiliation)",
+   "category": "affiliation",
+   "description": "Collecte automatique d'offres (flux) et publication Telegram avec liens affiliés ; revenus dépendent d'audience.",
+   "edge": "n8n : automatisation complète ; mais audience nulle et arnaques signalées sur ce type de groupes.",
+   "sources": [
+    {
+     "url": "https://www.signal-arnaques.com/forum/view/1952",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : signalements d'arnaques sur des groupes bons plans Telegram."
+    },
+    {
+     "url": "https://www.producthunt.com/products/e-offerte",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : outil d'automatisation de bons plans Telegram ; résultats non vérifiés."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Affiliation Amazon soumise aux conditions du programme (non lues). Revenus à déclarer.",
+   "first_test": "Non prioritaire : audience nulle, preuve absente.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "veille-marches-publics-boamp",
+   "name": "Veille IA des marchés publics pour TPE (BOAMP open data + n8n/Claude)",
+   "category": "micro-saas",
+   "description": "BOAMP publié 2 fois/jour en licence ouverte ; concurrents payants à 25-199 EUR HT/mois ; alertes BOAMP gratuites.",
+   "edge": "n8n + Claude : tri/résumé personnalisés ; données gratuites.",
+   "sources": [
+    {
+     "url": "https://www.data.gouv.fr/fr/datasets/boamp/",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Page ouverte : jeu BOAMP en Licence Ouverte, mise à jour 2 fois/jour 7j/7, API OpenDataSoft, dernière mise à jour 02/12/2026."
+    },
+    {
+     "url": "https://www.marchesonline.com/abonnement-entreprise",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : Marchés Online dès 25 EUR/mois ; TopAO 79 et 199 EUR HT ; alertes BOAMP gratuites : marché déjà équipé."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise requise pour vendre un abonnement ; données en licence ouverte (réutilisation libre).",
+   "first_test": "Prototype 1 secteur (logistique/transport) avec digest quotidien ; décision après 10 retours de TPE ; priorité faible.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "duerp-tpe-logistique",
+   "name": "Rédaction de documents uniques DUERP pour TPE/entrepôts",
+   "category": "services-tpe",
+   "description": "Obligation légale pour tout employeur ; amende pénale jusqu'à 1 500 EUR (contravention de 5e classe) ; nouvelle amende administrative (loi du 25/06/2026) pour absence de DUERP selon la presse professionnelle.",
+   "edge": "Connaissance des risques d'entrepôt ; modèle INRS gratuit ; mais prix du marché non trouvé.",
+   "sources": [
+    {
+     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : DUERP obligatoire pour tout employeur, sanctions."
+    },
+    {
+     "url": "https://www.capeb.fr/actualites/vigilance-document-unique-d-evaluation-des-risques-professionnels-duerp-hbgf4c",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : nouvelle amende administrative pour défaut de DUERP ; le défaut de mise à jour serait exclu."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Micro-entreprise requise ; mission de conseil sécurité : ne pas se présenter comme préventeur certifié.",
+   "first_test": "À vérifier : prix concurrents (aucun trouvé) avant tout test ; ne pas lancer sans grille.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "facturation-electronique-accompagnement-tpe",
+   "name": "Accompagnement TPE à la facture électronique (réception 09/2026, émission 09/2027)",
+   "category": "services-tpe",
+   "description": "Calendrier légal : réception obligatoire au 01/09/2026 pour toutes les entreprises assujetties à la TVA, émission au 01/09/2027 pour les TPE/PME ; choix d'une plateforme agréée.",
+   "edge": "n8n/automatisation des factures ; calendrier officiel ; mais experts-comptables et éditeurs occupent le terrain.",
+   "sources": [
+    {
+     "url": "https://economie.gouv.fr/actualites/facturation-electronique-entre-entreprises-coup-denvoi-de-la-reforme",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : calendrier de la réforme confirmé 2026/2027."
+    },
+    {
+     "url": "https://propulsebyca.fr/comptabilite/facture/electronique/calendrier",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : pas de tolérance annoncée ; amendement de report rejeté le 11/04/2025."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise requise ; ne pas se présenter comme plateforme agréée.",
+   "first_test": "Non prioritaire : demande TPE non mesurée ; sources non ouvertes.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "clickworker-micro-taches",
+   "name": "Micro-tâches Clickworker (FR)",
+   "category": "micro-travail",
+   "description": "Plateforme de micro-tâches avec avis mitigés : 100-400 EUR/mois selon un guide européen, taux horaire souvent bas.",
+   "edge": "0 € ; compétences peu valorisées.",
+   "sources": [
+    {
+     "url": "https://www.capterra.fr/software/175432/clickworker",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : avis flexibilité positive mais gains faibles."
+    },
+    {
+     "url": "https://www.blogdumoderateur.com/travailleurs-du-clic-260000-micro-travailleurs-france/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : ~260 000 micro-travailleurs en France (DiPLab)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Revenus à déclarer ; statut selon régularité.",
+   "first_test": "Non prioritaire : rendement horaire bas.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "newsletter-logistique-b2b",
+   "name": "Newsletter FR supply chain monétisée par sponsoring",
+   "category": "contenu",
+   "description": "Sponsoring de newsletters B2B en France : 790-3 500 EUR HT le placement chez des médias établis ; concurrence : 'Le Mardi de la Supply Chain'.",
+   "edge": "Expérience logistique + n8n/Claude pour la veille ; mais audience nulle.",
+   "sources": [
+    {
+     "url": "https://reletter.com/publications/le-mardi-de-la-supply-chain",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : newsletter FR supply chain existante, tarif sur média kit."
+    },
+    {
+     "url": "https://www.plateya.fr/blog/detail/sponsoring-newsletter-b2b-prix-roi-et-spots-2027",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : placements 790-3 500 EUR HT, tests de 150-500 EUR."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise requise pour facturer les sponsors.",
+   "first_test": "Non prioritaire : 4-6 mois pour atteindre une audience.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "rapidapi-api-niche",
+   "name": "API de niche vendue sur RapidAPI",
+   "category": "micro-saas",
+   "description": "Commission plateforme ~20 % (page ancienne) ; paiement via PayPal 6-8 semaines après encaissement selon un guide tiers.",
+   "edge": "Python/TS ; mais aucune donnée de revenus des éditeurs trouvée.",
+   "sources": [
+    {
+     "url": "https://docs.rapidapi.com/docs/payouts-and-finance",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : paiements seulement après règlement final."
+    },
+    {
+     "url": "https://geekflare.com/guides/sell-apis/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (non ouvert) : PayPal uniquement, délai 6-8 semaines, part de la plateforme augmentée."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 22,
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise requise pour des revenus réguliers.",
+   "first_test": "Non prioritaire : aucune preuve de revenus.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "cv-lettre-linkedin-rentree",
+   "name": "Rédaction de CV / lettres / profil LinkedIn (pic de janvier)",
+   "category": "services-tpe",
+   "description": "Marketplaces : lettre à ~57 USD, CV+lettre à ~51 USD, CV+lettre+LinkedIn ~28 EUR, Malt 150 EUR/jour ; marché très saturé.",
+   "edge": "Claude ; pas d'expertise RH particulière.",
+   "sources": [
+    {
+     "url": "https://comeup.com/fr/service/521829/rediger-votre-cv-professionnel-et-votre-lettre-de-motivation-pour-decrocher-votre-emploi-de-reve",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : offre de CV+lettre sur ComeUp à ~51 USD."
+    },
+    {
+     "url": "https://www.codeur.com/projects/325636-redaction-de-cv-et-lettre-de-motivation",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : projets de CV sur Codeur."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Micro-entreprise requise sur ComeUp/Malt ; données personnelles des clients (RGPD).",
+   "first_test": "Non prioritaire : prix trop bas, aucune preuve d'un pic en janvier.",
+   "status": "scored",
+   "updated": "2026-12-06"
+  }
+ ],
+ "updates_existing": [
+  {
+   "id": "malt-ai-automation-profile",
+   "new_sources": [
+    {
+     "url": "https://www.malt.fr/profile/loanbaudet",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Résultat de recherche (non ouvert) : profils assistant virtuel/automatisation à 200-300 EUR/jour (débutants), un profil Make/n8n à 700 EUR/jour en FR et 400 en EN."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Fourchette TJM débutant 250-300 EUR/jour pour l'automatisation ; confirme l'intérêt de la piste (pas de changement de score)."
+  },
+  {
+   "id": "codeur-n8n-ai-projects",
+   "new_sources": [
+    {
+     "url": "https://www.codeur.com/projects/429808-creation-de-fiches-produits-via-ia-dans-un-workflow",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Page ouverte : projet PrestaShop avec workflow IA, budget 500-1 000 EUR, 17 réponses, devis moyen 900 EUR."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Exemple de brief type pour n8n+IA : 17 concurrents, devis moyen 900 EUR."
+  },
+  {
+   "id": "outlier-fr",
+   "new_sources": [
+    {
+     "url": "https://work.mercor.com/jobs/list_AAABoDpZWkKHrp2K_ZhPoZVF/ai-session-annotator-french",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Résultat de recherche (403) : annotateur français Mercor à 21-27 USD/h ; autres rôles FR à 48-52 USD/h."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Alternative/complément Mercor ; voir la piste mercor-alignerr-ai-trainer-fr."
+  },
+  {
+   "id": "hackathons-ia-prix",
+   "new_sources": [
+    {
+     "url": "https://zindi.world/competitions/the-african-trust-safety-llm-challenge",
+     "kind": "doc-plateforme",
+     "financial_interest": true,
+     "finding": "Page ouverte : 5 000 USD de dotations, ouvert à tous, clos depuis 8 mois ; compétitions Zindi récurrentes."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Zindi ajouté comme source de concours (voir zindi-concours-data)."
+  }
+ ]
+}

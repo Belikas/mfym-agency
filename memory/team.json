@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:00:00+01:00",
+ "updated": "2026-12-06T10:40:00+01:00",
  "agents": [
   {
    "id": "directeur",
@@ -21,8 +21,8 @@
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
    "current_task": "",
-   "last_run": "2026-12-06T07:40:00+01:00",
-   "last_result": "06/12 07:30 : exp-01 clipping tué (plafond ~39 €, 0 € payé), T-02 annulée. Reste 1 test running (exp-06), 3 bloqués sur Baptiste."
+   "last_run": "2026-12-06T10:40:00+01:00",
+   "last_result": "Hebdo 06/12 : cible 1 000 €/mois → 31/05/2027 ; une seule demande à la fois (A-07 + T-08) ; pipeline 101 ; équipe inchangée ; A-08 recenseur prête pour le 09/12."
   },
   {
    "id": "chercheur",
@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-05T07:40:00+01:00",
-   "last_result": "Repli shopmium-quoty-odr vérifié : 31→29/45, confiance low, ~8 €/mois, Quoty probablement fermée. Brouillon exp-07 dans drafts.",
+   "last_run": "2026-12-06T10:30:00+01:00",
+   "last_result": "Recherche hebdo 06/12 : +32 pistes (14 catégories, 8 types de sources, 5 evidenced). Meilleure : fiches-produits-ia 30/45 ; agent-recenseur-2027 27/45, seule solide sans statut.",
    "current_task": ""
   },
   {

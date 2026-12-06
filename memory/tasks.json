@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:40:00+01:00",
+ "updated": "2026-12-06T10:20:00+01:00",
  "tasks": [
   {
    "id": "T-01",
@@ -10,13 +10,14 @@
    ],
    "est_minutes": 1,
    "deliverable": "4 réponses courtes en réponse à ce message",
-   "status": "open",
+   "status": "cancelled",
    "created": "2026-11-22T10:30:00+01:00",
    "telegram_message_id": 6,
    "blocks": [
     "exp-02-comeup-gigs"
    ],
-   "reply": "22/11 : contrat sans clause bloquante (« on peut faire tout ce qu'on veut »). 22/11 : pas de SIRET."
+   "reply": "22/11 : contrat sans clause bloquante (« on peut faire tout ce qu'on veut »). 22/11 : pas de SIRET. | 06/12 (hebdo) : mise en sommeil par le directeur, une seule demande à la fois (A-07 puis T-08). Sera reposée plus tard ; si tu y réponds quand même, c'est pris en compte.",
+   "hours_spent": 0
   },
   {
    "id": "T-02",
@@ -110,12 +111,14 @@
    ],
    "est_minutes": 8,
    "deliverable": "3 reponses courtes en reponse a ce message (dont la regle copiee-collee)",
-   "status": "open",
+   "status": "cancelled",
    "created": "2026-11-23T08:10:00+01:00",
    "telegram_message_id": 18,
    "blocks": [
     "exp-03-skills-gumroad"
-   ]
+   ],
+   "hours_spent": 0,
+   "reply": "06/12 (hebdo) : mise en sommeil par le directeur, une seule demande à la fois (A-07 puis T-08). Sera reposée plus tard ; si tu y réponds quand même, c'est pris en compte."
   },
   {
    "id": "T-07",
@@ -131,12 +134,14 @@
    ],
    "est_minutes": 12,
    "deliverable": "Les liens + 2 captures (ventes KDP 12 mois, tableau de bord Patreon) + les reponses courtes, en reponse a ce message",
-   "status": "open",
+   "status": "cancelled",
    "created": "2026-11-24T07:50:00+01:00",
    "telegram_message_id": 21,
    "blocks": [
     "pipeline-actifs-existants"
-   ]
+   ],
+   "hours_spent": 0,
+   "reply": "06/12 (hebdo) : mise en sommeil par le directeur, une seule demande à la fois (A-07 puis T-08). Sera reposée plus tard ; si tu y réponds quand même, c'est pris en compte."
   },
   {
    "id": "T-08",
