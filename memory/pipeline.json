@@ -345,9 +345,9 @@
    "startup_cost_eur": 0,
    "first_euro_days": 14,
    "legal_notes": "Micro-entreprise si régulier ; règles par campagne",
-   "first_test": "14 j de suivi : ≥15 € payés et ≥70 % clips approuvés",
-   "status": "testing",
-   "updated": "2026-11-22",
+   "first_test": "14 j de suivi : ≥15 € payés et ≥70 % clips approuvés -> tué 06/12 : plafond ~39 €/quinzaine, 0 € payé mesuré",
+   "status": "killed",
+   "updated": "2026-12-06",
    "experiment_id": "exp-01-clipping-mesure"
   },
   {

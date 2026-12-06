@@ -109,3 +109,7 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 
 ## 2026-12-05 — Session interactive (Baptiste en chat)
 - **Reel produits numériques (@digital.wealthhh, cartes de Noël numériques)** envoyé par Baptiste. Vérifié : le produit cartes est « indisponible » sur sa boutique Stan, la capture de 25 750 $ est le revenu *total* du compte, et la bio vend un PDF « Digital Blueprint » à 29 $ sur Gumroad. C'est un vendeur de méthode. Sa recette (template Canva retouché) frôle l'interdiction de revendre un modèle Canva tel quel. Ce qu'on garde : la saison française des vœux dure jusqu'à fin janvier → piste `cartes-voeux-numeriques-fr` (26/45, low). Détail : `benchmarks/produits-numeriques-cartes-noel.md`.
+
+## 2026-12-06 — Run quotidien 07:30 : exp-01 clipping tué
+- Kill date atteinte. T-02 jamais livrée, donc le seuil (≥15 € payés, ≥70 % approuvés) est invérifiable ; mesure directe : 129 clips, 42 020 vues, 0 approuvé, 0 € enregistré, plafond ~41 $ par quinzaine. Même atteint, il faudrait x30 de volume. Tué, T-02 annulée, piste `clipping-whop` passée en killed. SixShots peut continuer seul ; un euro Whop éventuel serait compté sans suivi actif.
+- Pas de nouveau test : le meilleur total `scored` (primes 31, sites vitrines 31) bute sur le même blocage (A-05 / A-07). Une demande de plus à Baptiste aggraverait le silence. Proposition pour l'hebdo : `drafts/hebdo-2026-12-06-sollicitation.md`.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:41:59+01:00",
+ "updated": "2026-12-06T07:40:00+01:00",
  "tasks": [
   {
    "id": "T-01",
@@ -28,12 +28,14 @@
    ],
    "est_minutes": 5,
    "deliverable": "une capture d'écran chaque dimanche jusqu'au 06/12",
-   "status": "open",
+   "status": "cancelled",
    "created": "2026-11-22T10:30:00+01:00",
    "telegram_message_id": 7,
    "blocks": [
     "exp-01-clipping-mesure"
-   ]
+   ],
+   "hours_spent": 0,
+   "reply": "06/12 : annulée par le directeur, exp-01 tué à sa kill date. Plus de capture Whop à faire."
   },
   {
    "id": "T-03",
