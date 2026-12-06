@@ -1,0 +1,22 @@
+{"new_leads": [{
+ "id": "cartes-voeux-numeriques-fr",
+ "name": "Cartes de vœux numériques FR (saison jusqu'à fin janvier)",
+ "category": "produits numériques",
+ "description": "Packs de cartes de vœux numériques originales en français (particuliers et TPE), vendus sur Etsy/Gumroad, fichier e-mail réutilisé pour les autres occasions.",
+ "edge": "Saison FR plus longue (vœux jusqu'au 31/01) ; designs Mage + textes FR faits par l'agence",
+ "sources": [
+  {"url": "https://www.instagram.com/reel/DgjbQL-tFSh/", "kind": "social", "financial_interest": true, "finding": "Vend un PDF à 29 $ ; produit cartes indisponible ; capture = revenu total Stan"},
+  {"url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/", "kind": "official", "financial_interest": false, "finding": "Modèles originaux vendables ; pas de revente telle quelle ; contenu Pro = lien Canva seulement"},
+  {"url": "https://www.rankhero.com/keywords/christmas-downloads", "kind": "tool", "financial_interest": true, "finding": "~879 k annonces Etsy 'christmas downloads' : très saturé en anglais"}
+ ],
+ "confidence": "low",
+ "evidenced": false,
+ "scores": {"time_to_first_euro": 2, "evidence": 2, "monthly_revenue": 2, "startup_cost": 5, "baptiste_hours": 4, "automation": 3, "risk": 4},
+ "est_monthly_eur": 50,
+ "startup_cost_eur": 0,
+ "first_euro_days": 30,
+ "legal_notes": "Ventes régulières = A-07 ; licence Canva (design original) ; pas de spam de groupes Facebook",
+ "first_test": "Compter les annonces FR 'carte de voeux numérique' sur Etsy (via Baptiste, Etsy bloque nos outils) avant de produire",
+ "status": "scored",
+ "updated": "2026-12-05"
+}]}

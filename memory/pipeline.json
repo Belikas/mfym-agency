@@ -178,64 +178,6 @@
    "updated": "2026-11-23"
   },
   {
-   "id": "shopmium-quoty-odr",
-   "name": "Offres remboursées (Shopmium, Quoty) sur courses déjà prévues",
-   "category": "primes-indemnites",
-   "description": "Apps d'offres de remboursement : économies sur courses déjà faites ; 80 % des utilisateurs économisent jusqu'à 5 €/mois (étude Quoty), cumul d'apps jusqu'à ~60 €/mois selon un guide promo.",
-   "edge": "Aucun ; effet négligeable face à l'objectif 1 000 €/mois.",
-   "sources": [
-    {
-     "url": "https://fr.custplace.com/shopmium",
-     "kind": "avis",
-     "financial_interest": false,
-     "finding": "Avis clients Shopmium (remboursement rapide)."
-    },
-    {
-     "url": "https://apps.apple.com/fr/app/shopmium-promos-cashback/id453007855",
-     "kind": "marketplace",
-     "financial_interest": false,
-     "finding": "App Store : 4,7/5 sur ~50 800 avis (chiffres publics)."
-    },
-    {
-     "url": "https://www.detective-banque.fr/cashback/shopmium-avis/",
-     "kind": "blog",
-     "financial_interest": true,
-     "finding": "Trustpilot 3,3/5 sur 424 avis ; site à liens d'affiliation."
-    },
-    {
-     "url": "https://www.dealabs.com/discussions/fermeture-quoty-3194607",
-     "kind": "forum",
-     "financial_interest": false,
-     "finding": "Fil du 2025-11-20 : fermeture de Quoty annoncée via réseaux sociaux, non confirmée officiellement."
-    },
-    {
-     "url": "https://bonsplansmania.fr/article/offres-de-remboursement-odr-applis-gratuites-2026",
-     "kind": "blog",
-     "financial_interest": true,
-     "finding": "1 appli = 5-15 EUR/mois ; 2-3 applis = 15-40 EUR/mois (affilié)."
-    }
-   ],
-   "confidence": "low",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 4,
-    "evidence": 2,
-    "monthly_revenue": 1,
-    "startup_cost": 5,
-    "baptiste_hours": 4,
-    "automation": 2,
-    "risk": 5
-   },
-   "total": 29,
-   "est_monthly_eur": 8,
-   "startup_cost_eur": 0,
-   "first_euro_days": 14,
-   "legal_notes": "Statut fiscal non confirmé par source officielle : remboursement d'achat personnel = réduction de prix (raisonnement), primes de parrainage négligeables.",
-   "first_test": "Installer 2 apps sur les courses habituelles ; suivre les € remboursés sur 4 semaines.",
-   "status": "scored",
-   "updated": "2026-12-05"
-  },
-  {
    "id": "site-vitrine-artisans",
    "name": "Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress)",
    "category": "services-tpe",
@@ -407,6 +349,64 @@
    "status": "testing",
    "updated": "2026-11-22",
    "experiment_id": "exp-01-clipping-mesure"
+  },
+  {
+   "id": "shopmium-quoty-odr",
+   "name": "Offres remboursées (Shopmium, Quoty) sur courses déjà prévues",
+   "category": "primes-indemnites",
+   "description": "Apps d'offres de remboursement : économies sur courses déjà faites ; 80 % des utilisateurs économisent jusqu'à 5 €/mois (étude Quoty), cumul d'apps jusqu'à ~60 €/mois selon un guide promo.",
+   "edge": "Aucun ; effet négligeable face à l'objectif 1 000 €/mois.",
+   "sources": [
+    {
+     "url": "https://fr.custplace.com/shopmium",
+     "kind": "avis",
+     "financial_interest": false,
+     "finding": "Avis clients Shopmium (remboursement rapide)."
+    },
+    {
+     "url": "https://apps.apple.com/fr/app/shopmium-promos-cashback/id453007855",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "App Store : 4,7/5 sur ~50 800 avis (chiffres publics)."
+    },
+    {
+     "url": "https://www.detective-banque.fr/cashback/shopmium-avis/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Trustpilot 3,3/5 sur 424 avis ; site à liens d'affiliation."
+    },
+    {
+     "url": "https://www.dealabs.com/discussions/fermeture-quoty-3194607",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Fil du 2025-11-20 : fermeture de Quoty annoncée via réseaux sociaux, non confirmée officiellement."
+    },
+    {
+     "url": "https://bonsplansmania.fr/article/offres-de-remboursement-odr-applis-gratuites-2026",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "1 appli = 5-15 EUR/mois ; 2-3 applis = 15-40 EUR/mois (affilié)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 2,
+    "risk": 5
+   },
+   "total": 29,
+   "est_monthly_eur": 8,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Statut fiscal non confirmé par source officielle : remboursement d'achat personnel = réduction de prix (raisonnement), primes de parrainage négligeables.",
+   "first_test": "Installer 2 apps sur les courses habituelles ; suivre les € remboursés sur 4 semaines.",
+   "status": "scored",
+   "updated": "2026-12-05"
   },
   {
    "id": "comeup-n8n-gigs",
@@ -1427,6 +1427,52 @@
    "first_test": "Publier 1 Actor gratuit sur une niche FR précise, vérifier runs/utilisateurs publics du Store avant de passer en payant (kill à 4 semaines si < 20 utilisateurs).",
    "status": "scored",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "cartes-voeux-numeriques-fr",
+   "name": "Cartes de vœux numériques FR (saison jusqu'à fin janvier)",
+   "category": "produits numériques",
+   "description": "Packs de cartes de vœux numériques originales en français (particuliers et TPE), vendus sur Etsy/Gumroad, fichier e-mail réutilisé pour les autres occasions.",
+   "edge": "Saison FR plus longue (vœux jusqu'au 31/01) ; designs Mage + textes FR faits par l'agence",
+   "sources": [
+    {
+     "url": "https://www.instagram.com/reel/DgjbQL-tFSh/",
+     "kind": "social",
+     "financial_interest": true,
+     "finding": "Vend un PDF à 29 $ ; produit cartes indisponible ; capture = revenu total Stan"
+    },
+    {
+     "url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/",
+     "kind": "official",
+     "financial_interest": false,
+     "finding": "Modèles originaux vendables ; pas de revente telle quelle ; contenu Pro = lien Canva seulement"
+    },
+    {
+     "url": "https://www.rankhero.com/keywords/christmas-downloads",
+     "kind": "tool",
+     "financial_interest": true,
+     "finding": "~879 k annonces Etsy 'christmas downloads' : très saturé en anglais"
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 3,
+    "risk": 4
+   },
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Ventes régulières = A-07 ; licence Canva (design original) ; pas de spam de groupes Facebook",
+   "first_test": "Compter les annonces FR 'carte de voeux numérique' sur Etsy (via Baptiste, Etsy bloque nos outils) avant de produire",
+   "status": "scored",
+   "updated": "2026-12-05",
+   "total": 26
   },
   {
    "id": "etsy-sheets-fr",
