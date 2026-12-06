@@ -4,3 +4,9 @@ Question : Je te propose de candidater comme agent recenseur dans ta commune ou 
 
 Reason : seule piste solide du pipeline qui rapporte ~1 000 € sans statut (Saint-Prix 95 : forfait 1 500 € bruts ; Paris : collecte 21/01-27/02). C'est un emploi de vacataire municipal, cumulable avec un CDI si le total reste ≤ 48 h/semaine. Les candidatures ferment tôt (Montpellier le 04/12) : il faut agir avant mi-décembre. À vérifier avant envoi : la commune de Baptiste (inconnue), si la mission accepte un rythme soirée/samedi (Paris annonce « temps plein 5 semaines » : à éviter), et la date limite de dépôt.
 Source : memory/drafts/recherche-hebdo-2026-12-06.json, piste agent-recenseur-2027 (27/45, evidenced).
+
+## Vérifs du 06/12 (hebdo, résultats de recherche non ouverts : confiance low)
+- Les dates limites varient selon la commune : Rennes le 23/11, Montpellier le 04/12, Sartrouville (78) le 31/12 (emploi-collectivites.fr). La fenêtre n'est donc pas fermée partout en IDF.
+- Offres IDF repérées : Bobigny (93, choisirleservicepublic.gouv.fr réf. O093260915001455), Étampes (91, rdvemploipublic.fr, payé à l'adresse), Sartrouville (78), Paris (temps plein : exclu).
+- Rémunération libre par commune : forfait (Saint-Prix 1 500 € bruts) ou à la feuille (Épinay-sur-Orge 2025 : 0,60 €/feuille, ce qui ferait moins). Annoncer à Baptiste une fourchette basse (~600-1 500 €), pas 1 500 €.
+- Pour l'envoi : remplacer « ta commune » par une étape concrète : chercher « agent recenseur » sur choisirleservicepublic.gouv.fr + le site de sa mairie, me dire la commune et la date limite ; je rédige la lettre.
