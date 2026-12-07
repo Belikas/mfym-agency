@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-06T10:30:00+01:00",
-   "last_result": "Recherche hebdo 06/12 : +32 pistes (14 catégories, 8 types de sources, 5 evidenced). Meilleure : fiches-produits-ia 30/45 ; agent-recenseur-2027 27/45, seule solide sans statut.",
+   "last_run": "2026-12-07T07:45:00+01:00",
+   "last_result": "Offres agent recenseur 2027 IDF ouvertes : 2 confirmées (Sartrouville 31/12, Pringy 22/01), 3 à appeler, cumul CDI ≤48 h/sem (benchmarks/agent-recenseur-2027-idf.md)",
    "current_task": ""
   },
   {

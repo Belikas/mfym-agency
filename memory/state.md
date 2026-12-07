@@ -1,8 +1,8 @@
-# État de l'agence — mis à jour le 06/12/2026 10:40 (hebdo)
+# État de l'agence — mis à jour le 07/12/2026 07:50
 
 > **Si Baptiste ouvre une session (chat) : lui poser A-07 en premier, en une ligne** (micro-entreprise oui/non, gratuit, 0 € si 0 vente). Puis T-08. Rien d'autre tant qu'elles sont sans réponse.
 
-**Hebdo 06/12 : une seule demande à la fois.** Ouvert pour Baptiste : A-07 + T-08 seulement. A-04 et A-05 mises en sommeil (toujours `pending`, retirées du digest) ; T-01, T-06, T-07 annulées (à reposer plus tard). A-05 Fortuneo expire le 31/12 : la reposer seule dès qu'A-07 ou T-08 a une réponse, au plus tard le 20/12. **Agent recenseur 2027** (27/45, evidenced, sans statut, ~1 500 € bruts fév.-mars) : brouillon `drafts/A-08-recenseur-brouillon.md`, à envoyer le **09/12 07:30** si A-07 est toujours muette (candidatures ferment mi-décembre).
+**Hebdo 06/12 : une seule demande à la fois.** Ouvert pour Baptiste : A-07 + T-08 seulement. A-04 et A-05 mises en sommeil (toujours `pending`, retirées du digest) ; T-01, T-06, T-07 annulées (à reposer plus tard). A-05 Fortuneo expire le 31/12 : la reposer seule dès qu'A-07 ou T-08 a une réponse, au plus tard le 20/12. **Agent recenseur 2027** (27/45, evidenced, sans statut, ~1 500 € bruts fév.-mars) : brouillon `drafts/A-08-recenseur-brouillon.md`, à envoyer le **09/12 07:30** si A-07 est toujours muette (candidatures ferment mi-décembre). **07/12 : offres ouvertes vérifiées** — Sartrouville (78) jusqu'au 31/12, soirs + samedis ; la plupart des autres communes IDF ont clos ; cumul CDI ≤48 h/sem (`benchmarks/agent-recenseur-2027-idf.md`).
 
 **06/12 : exp-01 clipping TUÉ à sa kill date** (0 € payé mesuré, plafond ~39 €/quinzaine), T-02 annulée. Note pour l'hebdo de 10:00 : `drafts/hebdo-2026-12-06-sollicitation.md` (une seule demande à la fois : A-07 ; le chat est son vrai canal).
 

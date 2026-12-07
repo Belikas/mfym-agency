@@ -10,3 +10,9 @@ Source : memory/drafts/recherche-hebdo-2026-12-06.json, piste agent-recenseur-20
 - Offres IDF repérées : Bobigny (93, choisirleservicepublic.gouv.fr réf. O093260915001455), Étampes (91, rdvemploipublic.fr, payé à l'adresse), Sartrouville (78), Paris (temps plein : exclu).
 - Rémunération libre par commune : forfait (Saint-Prix 1 500 € bruts) ou à la feuille (Épinay-sur-Orge 2025 : 0,60 €/feuille, ce qui ferait moins). Annoncer à Baptiste une fourchette basse (~600-1 500 €), pas 1 500 €.
 - Pour l'envoi : remplacer « ta commune » par une étape concrète : chercher « agent recenseur » sur choisirleservicepublic.gouv.fr + le site de sa mairie, me dire la commune et la date limite ; je rédige la lettre.
+
+## Vérifs du 07/12 (pages ouvertes, `benchmarks/agent-recenseur-2027-idf.md`)
+- Ouvertes, confiance high : **Sartrouville (78) limite 31/12, soirs + samedis demandés** (CV + lettre PDF) ; Pringy (77) limite 22/01 mais 20-25 h/sem + véhicule → exclu (dépasse 48 h avec un CDI 35 h).
+- À appeler : Saint-Prix (95, forfait 1 500 € bruts), Le Plessis-Bouchard (95), Paris par arrondissement. Closes : Bobigny, Étampes, Viarmes, Andilly, Saint-Cyr, Paris 9e/19e.
+- Cumul CDI : autorisé si ≤ 48 h/sem et 10 h/jour tous emplois confondus (service-public F1945). Risque réel : une collecte de ~15 h/sem + CDI 35 h = 50 h. Le dire dans la question.
+- Fenêtre en train de se fermer : la plupart des communes ont clos fin nov./début déc. Si A-07 reste muette, envoyer A-08 le 09/12 comme prévu, avec l'étape « cherche ta mairie + Sartrouville si voisine ».
