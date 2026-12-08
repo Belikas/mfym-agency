@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:40:00+01:00",
+ "updated": "2026-12-08T08:00:00+01:00",
  "agents": [
   {
    "id": "directeur",
@@ -21,8 +21,8 @@
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
    "current_task": "",
-   "last_run": "2026-12-06T10:40:00+01:00",
-   "last_result": "Hebdo 06/12 : cible 1 000 €/mois → 31/05/2027 ; une seule demande à la fois (A-07 + T-08) ; pipeline 101 ; équipe inchangée ; A-08 recenseur prête pour le 09/12."
+   "last_run": "2026-12-08T07:30:00+01:00",
+   "last_result": "Quotidien 08/12 : lettre recenseur prête (4/5 partout), A-08 complétée pour envoi le 09/12."
   },
   {
    "id": "chercheur",
@@ -41,9 +41,9 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-07T07:45:00+01:00",
-   "last_result": "Offres agent recenseur 2027 IDF ouvertes : 2 confirmées (Sartrouville 31/12, Pringy 22/01), 3 à appeler, cumul CDI ≤48 h/sem (benchmarks/agent-recenseur-2027-idf.md)",
-   "current_task": ""
+   "last_run": "2026-12-08T07:36:00+01:00",
+   "last_result": "08/12 : recenseur 92/93/94/95 : Saint-Brice (95) ouverte 18/12 mais temps complet ; Alfortville (94) sans date (med) ; rien dans 92/93.",
+   "current_task": "aucune (disponible)"
   },
   {
    "id": "critique",
@@ -64,8 +64,8 @@
    "hired": "2026-11-22",
    "file": ".claude/agents/critique.md",
    "current_task": "aucune (disponible)",
-   "last_run": "2026-11-26T07:55:00+01:00",
-   "last_result": "Passe 5 ComeUp : S1 et S2 à 4/5 partout. Avec S3 (passe 4), les 3 fiches sont publiables."
+   "last_run": "2026-12-08T07:52:00+01:00",
+   "last_result": "08/12 : lettre recenseur passe 1 4/3/4/4/3 (honnêteté, preuve), passe 2 4/4/4/4/4."
   },
   {
    "id": "redacteur",
@@ -85,8 +85,8 @@
    "hired": "2026-11-22",
    "file": ".claude/agents/redacteur.md",
    "current_task": "aucune (disponible)",
-   "last_run": "2026-11-24T13:00:00+01:00",
-   "last_result": "24/11 13:00 passe 3 (derniere autorisee) : pitch reduit a 1 lien + 1 phrase, question rendue concrete (Execute Command vs Code node/sous-workflow), citation francaise traduite et reliee a la limite 'French-only interface'. Critique passe 3 (finale) en cours."
+   "last_run": "2026-12-08T07:36:00+01:00",
+   "last_result": "08/12 : lettre de candidature agent recenseur 2027 (modèle IDF), 2 passes ; critique 4/4/4/4/4 en passe 2."
   },
   {
    "id": "atelier",

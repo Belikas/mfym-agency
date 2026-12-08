@@ -1,8 +1,8 @@
-# État de l'agence — mis à jour le 07/12/2026 07:50
+# État de l'agence — mis à jour le 08/12/2026 08:00
 
 > **Si Baptiste ouvre une session (chat) : lui poser A-07 en premier, en une ligne** (micro-entreprise oui/non, gratuit, 0 € si 0 vente). Puis T-08. Rien d'autre tant qu'elles sont sans réponse.
 
-**Hebdo 06/12 : une seule demande à la fois.** Ouvert pour Baptiste : A-07 + T-08 seulement. A-04 et A-05 mises en sommeil (toujours `pending`, retirées du digest) ; T-01, T-06, T-07 annulées (à reposer plus tard). A-05 Fortuneo expire le 31/12 : la reposer seule dès qu'A-07 ou T-08 a une réponse, au plus tard le 20/12. **Agent recenseur 2027** (27/45, evidenced, sans statut, ~1 500 € bruts fév.-mars) : brouillon `drafts/A-08-recenseur-brouillon.md`, à envoyer le **09/12 07:30** si A-07 est toujours muette (candidatures ferment mi-décembre). **07/12 : offres ouvertes vérifiées** — Sartrouville (78) jusqu'au 31/12, soirs + samedis ; la plupart des autres communes IDF ont clos ; cumul CDI ≤48 h/sem (`benchmarks/agent-recenseur-2027-idf.md`).
+**Hebdo 06/12 : une seule demande à la fois.** Ouvert pour Baptiste : A-07 + T-08 seulement. A-04 et A-05 mises en sommeil (toujours `pending`, retirées du digest) ; T-01, T-06, T-07 annulées (à reposer plus tard). A-05 Fortuneo expire le 31/12 : la reposer seule dès qu'A-07 ou T-08 a une réponse, au plus tard le 20/12. **Agent recenseur 2027** (27/45, evidenced, sans statut, ~1 500 € bruts fév.-mars) : brouillon `drafts/A-08-recenseur-brouillon.md`, à envoyer le **09/12 07:30** si A-07 est toujours muette (candidatures ferment mi-décembre). **07/12 : offres ouvertes vérifiées** — Sartrouville (78) jusqu'au 31/12, soirs + samedis ; la plupart des autres communes IDF ont clos ; cumul CDI ≤48 h/sem (`benchmarks/agent-recenseur-2027-idf.md`). **08/12 : lettre de candidature prête** (`drafts/lettre-agent-recenseur-2027.md`, critique 4/5 partout) ; Alfortville (94) sans date limite à appeler ; Saint-Brice (95) ouverte au 18/12 mais temps complet (exclue) ; rien dans le 92/93.
 
 **06/12 : exp-01 clipping TUÉ à sa kill date** (0 € payé mesuré, plafond ~39 €/quinzaine), T-02 annulée. Note pour l'hebdo de 10:00 : `drafts/hebdo-2026-12-06-sollicitation.md` (une seule demande à la fois : A-07 ; le chat est son vrai canal).
 
@@ -43,7 +43,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | id | statut | kill date | bloqué par |
 |---|---|---|---|
 | exp-01-clipping-mesure | **killed 06/12** | — | — |
-| exp-06-vente-affaires | running (lancé 30/11) | 21/12 | T-08 (photos des objets) |
+| exp-06-vente-affaires | running (lancé 30/11), J+8 sans photos | 21/12 | T-08 (photos des objets) |
 | exp-02-comeup-gigs | blocked (prêt à publier) | 20/12 | A-07 |
 | exp-03-skills-gumroad | blocked (prêt à publier) | 20/12 | A-04 + compte community.n8n.io |
 | exp-04-primes-bancaires | blocked | 31/01 | A-05 |

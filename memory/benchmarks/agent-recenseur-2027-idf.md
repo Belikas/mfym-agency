@@ -39,6 +39,20 @@ Plessis-Bouchard PDF : https://ville-le-plessis-bouchard.fr/sites/le-plessis-bou
 | Paris 9e | limite 30/10 |
 | Souppes-sur-Loing (77), Viry-Châtillon (91) | annonce non retrouvée / non ouverte, non vérifié |
 
+### D. Ajout 08/12 : 92/93/94/95
+
+Recherche du 08/12/2026 (WebSearch + ouverture des pages). Résultat : 1 offre à date limite affichée >= 14/12 (95), 1 sans date limite (94), rien d'ouvert vérifié dans le 92 et le 93.
+
+| Commune | Dép. | Date limite | Rémunération | Rythme | Pièces | Candidature | Confiance |
+|---|---|---|---|---|---|---|---|
+| Saint-Brice-sous-Forêt | 95 | 18/12/2026 | non indiquée (contractuel cat. C, 2 mois, 2 postes, début 04/01/2027) | temps complet ; disponibilité sur toute la collecte (4-27/02/2027), "notamment samedis et fin de journée" ; 2 jours de formation | CV + lettre au maire | recrutement@saintbrice95.fr ou lien Flatchr de l'annonce | high (page lue) |
+| Alfortville | 94 | aucune affichée (page en ligne, publication non datée) | à l'imprimé collecté + prime, sans montant | non précisé ; collecte 21/01-27/02/2027, 2 séances de formation ; >= 18 ans | CV | courrier au Maire, service Recensement de la Population, Place François Mitterrand, BP 75, 94142 Alfortville Cedex | med (appeler avant) |
+
+Saint-Brice : https://www.emploi-territorial.fr/offre/o095261019000906-agent-recenseur
+Alfortville : https://www.alfortville.fr/agents-recenseurs-h-f-recensement-2026
+
+Écartées (vérifiées closes ou retirées) : Bagneux (92), limite 30/11 (page lue ; mercredis et samedis obligatoires), https://www.bagneux92.fr/48-195/ma-mairie/la-mairie-recrute/fiche/agent-recenseur-h-f.htm ; Montreuil (93) "chargé de mission recensement" O093261006000309, dépubliée (et poste de coordination) ; Viarmes (95) expirée 04/12 ; Saint-Prix et Bobigny closes (cf. C) ; Courbevoie (92) "référent élections et recensement" = poste permanent, hors sujet ; rdvemploipublic O095260820000643 : 410.
+
 ## Cumul avec un CDI (source officielle)
 
 - Salarié du privé, cumul de plusieurs emplois : autorisé si (1) durées maximales respectées toutes activités confondues : 10 h/jour, 48 h/semaine (ou 44 h en moyenne sur 12 semaines), quel que soit le nombre d'employeurs ; (2) obligation de loyauté (pas d'activité concurrente) ; (3) pas de clause d'exclusivité dans le contrat. Amende jusqu'à 1 500 EUR en cas de dépassement. Source : https://www.service-public.gouv.fr/particuliers/vosdroits/F1945 (vérifié 21/06/2023).
@@ -49,4 +63,4 @@ Plessis-Bouchard PDF : https://ville-le-plessis-bouchard.fr/sites/le-plessis-bou
 ## Limites
 
 - Recherche web seule : les portails (choisirleservicepublic, emploi-territorial, emploi-collectivites) n'ont pas de recherche accessible sans navigateur ; liste IDF probablement incomplète.
-- Aucune offre vérifiée dans le 92 et le 94.
+- 92 : aucune offre ouverte trouvée au 08/12 (Bagneux close le 30/11). 93 : aucune ouverte (Bobigny, Montreuil closes/dépubliées). 94 : seule Alfortville, sans date limite (med). 95 : Saint-Brice-sous-Forêt ouverte jusqu'au 18/12 (high). Les sites de mairies non indexés par la recherche peuvent cacher d'autres offres.

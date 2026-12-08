@@ -16,3 +16,8 @@ Source : memory/drafts/recherche-hebdo-2026-12-06.json, piste agent-recenseur-20
 - À appeler : Saint-Prix (95, forfait 1 500 € bruts), Le Plessis-Bouchard (95), Paris par arrondissement. Closes : Bobigny, Étampes, Viarmes, Andilly, Saint-Cyr, Paris 9e/19e.
 - Cumul CDI : autorisé si ≤ 48 h/sem et 10 h/jour tous emplois confondus (service-public F1945). Risque réel : une collecte de ~15 h/sem + CDI 35 h = 50 h. Le dire dans la question.
 - Fenêtre en train de se fermer : la plupart des communes ont clos fin nov./début déc. Si A-07 reste muette, envoyer A-08 le 09/12 comme prévu, avec l'étape « cherche ta mairie + Sartrouville si voisine ».
+
+## Prêt au 08/12
+- **Lettre modèle écrite et critiquée** : `memory/drafts/lettre-agent-recenseur-2027.md` (critique 4/4/4/4/4 en passe 2, retouches mineures passe 3). Baptiste n'a qu'à remplir nom/adresse + 2 faits réels (≈10 min avec le CV).
+- Ajout chercheur 08/12 : Alfortville (94) en ligne sans date limite (med, appeler avant) ; Saint-Brice (95) ouverte au 18/12 mais temps complet → exclue ; rien d'ouvert dans le 92 et le 93.
+- Envoi 09/12 : est_minutes ~25 (recherche mairie 5 min + lettre/CV 10 min + dépôt 10 min). Mentionner la règle CDI + mission ≤ 48 h/sem et la vérif du contrat (exclusivité).
