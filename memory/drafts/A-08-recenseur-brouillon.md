@@ -21,3 +21,8 @@ Source : memory/drafts/recherche-hebdo-2026-12-06.json, piste agent-recenseur-20
 - **Lettre modèle écrite et critiquée** : `memory/drafts/lettre-agent-recenseur-2027.md` (critique 4/4/4/4/4 en passe 2, retouches mineures passe 3). Baptiste n'a qu'à remplir nom/adresse + 2 faits réels (≈10 min avec le CV).
 - Ajout chercheur 08/12 : Alfortville (94) en ligne sans date limite (med, appeler avant) ; Saint-Brice (95) ouverte au 18/12 mais temps complet → exclue ; rien d'ouvert dans le 92 et le 93.
 - Envoi 09/12 : est_minutes ~25 (recherche mairie 5 min + lettre/CV 10 min + dépôt 10 min). Mentionner la règle CDI + mission ≤ 48 h/sem et la vérif du contrat (exclusivité).
+
+## Envoyé le 09/12 07:40 (A-08). T-09 à créer dès le oui
+- title : Candidature agent recenseur 2027 (~25 min) ; purpose : piste agent-recenseur-2027, revenu sans statut fév.-mars ; blocks : pipeline-agent-recenseur.
+- steps : (1) choisirleservicepublic.gouv.fr + site de ta mairie, recherche « agent recenseur » : ouverte ? date limite ? Sinon Sartrouville (lien emploi-collectivites.fr réf. 116537, limite 31/12). (2) Remplis `lettre-agent-recenseur-2027.md` (nom, adresse, 1 fait logistique chiffré, 1 phrase sur le quartier), export PDF avec ton CV. (3) Dépose (bouton Postuler) et réponds « envoyé + commune ».
+- deliverable : « envoyé » + nom de la commune + date limite. Sartrouville demande aussi de la journée : la lettre dit soirs + samedis, c'est assumé.

@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 08/12/2026 08:00
+# État de l'agence — mis à jour le 09/12/2026 07:45
+
+**09/12 : A-08 (agent recenseur 2027) envoyée** (msg 41, priorité du digest à la place d'A-07, qui reste pending). Sur oui → T-09 (~25 min, brouillon complet dans `drafts/A-08-recenseur-brouillon.md`, nuance : Sartrouville veut aussi de la journée).
 
 > **Si Baptiste ouvre une session (chat) : lui poser A-07 en premier, en une ligne** (micro-entreprise oui/non, gratuit, 0 € si 0 vente). Puis T-08. Rien d'autre tant qu'elles sont sans réponse.
 
@@ -51,7 +53,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr **rétrogradée 29/45 le 05/12** (confiance low, ~8 €/mois, Quoty probablement fermée ; `benchmarks/shopmium-quoty-odr.md`, brouillon `drafts/exp-07-...json`). Repli faible : à re-trancher à l'hebdo 06/12 face aux autres 29-31 `scored`. Extension Chrome parquée le 29/11.
 
-## En attente de Baptiste (1 approbation + 1 tâche)
+## En attente de Baptiste (2 approbations + 1 tâche)
+- **A-08** (09/12) : candidater agent recenseur 2027, limite Sartrouville 31/12.
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, sites vitrines, GBP, Codeur.com, fiches-produits-ia.
 - **T-08** (40 min, 30/11) : photos de 6-10 objets à vendre (exp-06).
 - En sommeil : A-04 (Gumroad gratuit, pas-à-pas `drafts/pas-a-pas-A-04-gumroad.md`), A-05 (Fortuneo, expire 31/12), T-06, T-07, T-01. Test TikTok « 500 abonnés » proposé en chat le 04/12, sans réponse.

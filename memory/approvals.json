@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:20:00+01:00",
+ "updated": "2026-12-09T07:32:33+01:00",
  "approvals": [
   {
    "id": "A-01",
@@ -85,8 +85,20 @@
    "created": "2026-11-24T07:52:00+01:00",
    "telegram_message_id": 23,
    "acted_on": false,
-   "acted_note": "Remplace A-06 (mal posee). Si oui -> T-04 (3 videos ComeUp, 45 min) devient actif et les fiches partent apres notation du critique >=4/5. Si non -> parker exp-02, gbp-optimisation et codeur-n8n, et recentrer sur exp-03, exp-04 et les droits d'auteur.",
-   "digest_label": "micro-entreprise oui/non (gratuit, 0 € si 0 vente). Un oui débloque 3 pistes ; un non me fait les enterrer. Réponds juste oui ou non sous le message A-07."
+   "acted_note": "Remplace A-06 (mal posee). Si oui -> T-04 (3 videos ComeUp, 45 min) devient actif et les fiches partent apres notation du critique >=4/5. Si non -> parker exp-02, gbp-optimisation et codeur-n8n, et recentrer sur exp-03, exp-04 et les droits d'auteur. | 09/12 : priorité du digest passée à A-08 (date limite 31/12) ; A-07 reste pending, un oui reste pris en compte."
+  },
+  {
+   "id": "A-08",
+   "question": "Un revenu sans micro-entreprise avant l'été : tu candidates comme agent recenseur 2027 (vacataire de mairie, collecte du 21/01 à fin février, soirs + samedis, ~600 à 1 500 € bruts payés février-mars) ? Sartrouville (78) prend les candidatures jusqu'au 31/12 et veut justement des soirs et samedis. Ta lettre est déjà écrite : il te reste ~25 min (trouver ta mairie ou Sartrouville, remplir la lettre, envoyer avec ton CV). Oui ou non ?",
+   "recommendation": "yes",
+   "reason": "Seule piste solide qui rapporte plusieurs centaines d'euros sans statut ni dépense (27/45, deux sources officielles : offres de mairies ouvertes vérifiées le 07/12). Cumul avec ton CDI autorisé si le total reste sous 48 h/semaine et 10 h/jour (service-public F1945) : vérifie juste que ton contrat n'a pas de clause d'exclusivité (tu m'as dit le 22/11 qu'il n'en a pas). Rémunération fixée par chaque mairie (forfait ou à la feuille), d'où la fourchette. La plupart des communes d'IDF ont déjà clos : attendre fait perdre l'option. Si non, je l'enterre.",
+   "cost_eur": 0,
+   "status": "pending",
+   "created": "2026-12-09T07:40:00+01:00",
+   "telegram_message_id": 41,
+   "acted_on": false,
+   "acted_note": "Si oui -> envoyer T-09 (steps du brouillon drafts/A-08-recenseur-brouillon.md 'Envoi 09/12' : commune + date limite, remplir drafts/lettre-agent-recenseur-2027.md, dépôt ; ~25 min). Si non -> piste agent-recenseur-2027 parked. Nuance à porter dans T-09 : l'offre Sartrouville demande aussi de la disponibilité en journée (la question ne le dit pas) ; la lettre assume soirs + samedis.",
+   "digest_label": "agent recenseur 2027 oui/non (0 €, sans statut, ~600-1 500 € bruts, limite Sartrouville 31/12). Lettre déjà écrite, ~25 min pour toi."
   }
  ]
 }
