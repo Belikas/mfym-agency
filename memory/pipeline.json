@@ -178,52 +178,6 @@
    "updated": "2026-11-23"
   },
   {
-   "id": "site-vitrine-artisans",
-   "name": "Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress)",
-   "category": "services-tpe",
-   "description": "Vendre des sites 5 pages : médiane 3 800 € (2 000 à 8 000 €) selon baromètre ; freelances entrée de gamme 800 à 3 000 €.",
-   "edge": "Dev front ; Claude Code accélère la production ; peut cibler la logistique/transport.",
-   "sources": [
-    {
-     "url": "https://www.lafabriquedunet.fr/creation-site-vitrine/",
-     "kind": "blog",
-     "financial_interest": true,
-     "finding": "Baromètre juillet 2026 : médiane 3 800 € pour un vitrine."
-    },
-    {
-     "url": "https://www.codeur.com/projects/481321-creation-d-un-site-vitrine-moderne-pour-activite-locale-artisan-ind",
-     "kind": "marketplace",
-     "financial_interest": false,
-     "finding": "Appel d'offres réel d'un artisan (budget public)."
-    },
-    {
-     "url": "https://comeup.com/fr/experts/creation-site-vitrine-freelance",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "Offre ComeUp concurrente : nombreux vendeurs, prix bas."
-    }
-   ],
-   "confidence": "med",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 2,
-    "evidence": 4,
-    "monthly_revenue": 4,
-    "startup_cost": 5,
-    "baptiste_hours": 3,
-    "automation": 3,
-    "risk": 4
-   },
-   "total": 31,
-   "est_monthly_eur": 600,
-   "startup_cost_eur": 0,
-   "first_euro_days": 30,
-   "legal_notes": "Micro-entreprise requise (prestation de service). Vérifier clause de non-concurrence du CDI.",
-   "first_test": "Après immatriculation : 5 réponses à appels d'offres Codeur de sites artisans ; objectif 1 devis signé en 4 semaines.",
-   "status": "scored",
-   "updated": "2026-11-29"
-  },
-  {
    "id": "gbp-optimisation",
    "name": "Optimisation fiche Google Business (artisans)",
    "category": "services-tpe",
@@ -1025,6 +979,58 @@
    "first_test": "Non recommandé en priorité : faible rendement horaire, 8-10 h/semaine pour ~350 EUR. Plan de repli de premier euro seulement.",
    "status": "scored",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "site-vitrine-artisans",
+   "name": "Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress)",
+   "category": "services-tpe",
+   "description": "Vendre des sites 5 pages : médiane 3 800 € (2 000 à 8 000 €) selon baromètre ; freelances entrée de gamme 800 à 3 000 €.",
+   "edge": "Dev front ; Claude Code accélère la production ; peut cibler la logistique/transport.",
+   "sources": [
+    {
+     "url": "https://www.lafabriquedunet.fr/creation-site-vitrine/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Baromètre juillet 2026 : médiane 3 800 € pour un vitrine."
+    },
+    {
+     "url": "https://www.codeur.com/projects/481321-creation-d-un-site-vitrine-moderne-pour-activite-locale-artisan-ind",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Appel d'offres réel d'un artisan (budget public)."
+    },
+    {
+     "url": "https://comeup.com/fr/experts/creation-site-vitrine-freelance",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Offre ComeUp concurrente : nombreux vendeurs, prix bas."
+    },
+    {
+     "url": "memory/benchmarks/site-vitrine-artisans.md",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "10/12 : 5 briefs Codeur (budgets 500-600 EUR, 70-225 réponses chacun) + 6 offres ComeUp (médiane ~330 EUR, leaders 186-421 avis). Saturé à l'entrée de gamme."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 4,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Micro-entreprise requise (prestation de service). Vérifier clause de non-concurrence du CDI.",
+   "first_test": "exp-08 (brouillon memory/drafts/exp-08-site-vitrine-artisans.json) : 3 sites démo + 20 contacts directs + 10 briefs Codeur, seuil 1 devis >=400 EUR en 28 j. Conditionné à A-07.",
+   "status": "scored",
+   "updated": "2026-12-10"
   },
   {
    "id": "superprof-code",

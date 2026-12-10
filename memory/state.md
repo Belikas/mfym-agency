@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 09/12/2026 07:45
+# État de l'agence — mis à jour le 10/12/2026 07:45
+
+**10/12 : rien de Baptiste.** site-vitrine-artisans benchmarkée (`benchmarks/site-vitrine-artisans.md`) : saturée (ComeUp médiane ~330 €, 70-225 réponses par brief Codeur) → **31 → 27/45** ; exp-08 en brouillon (`drafts/exp-08-...json`), part seulement sur oui à A-07. Les pistes à 30 (gbp, fiches-produits-ia) exigent aussi A-07 : pas de nouvelle demande.
 
 **09/12 : A-08 (agent recenseur 2027) envoyée** (msg 41, priorité du digest à la place d'A-07, qui reste pending). Sur oui → T-09 (~25 min, brouillon complet dans `drafts/A-08-recenseur-brouillon.md`, nuance : Sartrouville veut aussi de la journée).
 

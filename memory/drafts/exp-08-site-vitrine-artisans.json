@@ -1,0 +1,19 @@
+{
+ "id": "exp-08-site-vitrine-artisans",
+ "lead_id": "site-vitrine-artisans",
+ "title": "Sites vitrines 5 pages pour artisans : 3 démos puis démarchage direct et briefs Codeur",
+ "hypothesis": "Avec 3 sites démo artisans en ligne et 20 contacts directs (artisans locaux sans site ou avec un site daté) plus 10 réponses à des briefs Codeur artisans <=1000 EUR, au moins 1 devis de 400 EUR ou plus est signé en 4 semaines, pour ~25 h de Baptiste et 0 EUR.",
+ "metric": "Devis signés (acompte reçu) ; nombre de réponses positives ; prix moyen signé",
+ "threshold": ">=1 devis signé >=400 EUR en 4 semaines = scaler (et proposer l'abonnement 15-30 EUR/mois) ; 0 réponse positive sur 30 contacts = tuer",
+ "cost_eur": 0,
+ "hours_budget": 25,
+ "kill_date": "J+28 après lancement (conditionné à A-07 micro-entreprise acceptée)",
+ "status": "draft",
+ "results": [
+  {
+   "date": "2026-12-10",
+   "note": "Brouillon. Marché réel mais saturé à l'entrée : briefs Codeur artisans à 500-600 EUR avec 70-225 devis chacun, ComeUp 5 pages médian ~330 EUR (UpWeb 239 ventes à 292 EUR, Caroline 552 ventes). Clients veulent WordPress/édition autonome, handicap pour React. Aucune offre concurrente n'inclut de maintenance/hébergement mensuel (espace vide, demande non prouvée). Les plateformes seules ne suffisent pas : démarchage direct en plus. Note proposée 26-27 au lieu de 31. Voir memory/benchmarks/site-vitrine-artisans.md."
+  }
+ ],
+ "owner_agent": "chercheur"
+}
