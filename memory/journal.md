@@ -126,3 +126,6 @@ Prolific passe de 27 à 24 après vérification : liste d'attente, France non li
 
 ## 10/12/2026 — site-vitrine-artisans re-notée 31 → 27
 Benchmark (pages ouvertes) : ComeUp médiane ~330 € (leaders 186-421 avis), briefs Codeur 500-600 € avec 70-225 réponses chacun. Saturé à l'entrée de gamme ; 1 000 €/mois demanderait 3-4 sites/mois. exp-08 gardé en brouillon (démarchage direct + 3 démos), conditionné à A-07. Leçon : la note initiale reposait sur un baromètre d'agence (3 800 €) à intérêt financier.
+
+## 2026-12-11
+- Piste respondent-experts-b2b rétrogradée 27 → 25/45 (confiance low) après benchmark (`benchmarks/entretiens-experts-b2b.md`) : volume FR non prouvé, paiement surtout en cartes cadeaux, GLG exige l'accord écrit de l'employeur. Non lancée : aucune nouvelle demande à Baptiste tant que A-07/A-08/T-08 sont muettes.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-11T07:50:00+01:00",
  "scoring": "total = 2×délai + 2×preuve + revenu + coût + heures + automatisation + risque (max 45)",
  "leads": [
   {
@@ -1176,27 +1176,33 @@
      "kind": "doc-plateforme",
      "financial_interest": true,
      "finding": "Incitations de 5 à 1 000 $."
+    },
+    {
+     "url": "memory/benchmarks/entretiens-experts-b2b.md",
+     "kind": "benchmark",
+     "financial_interest": false,
+     "finding": "11/12 : 1 seule étude FR trouvée (35 $/30 min), Trustpilot FR 1 étoile, paiement surtout cartes cadeaux, GLG exige accord écrit de l'employeur. 27 -> 25/45."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": false,
    "scores": {
     "time_to_first_euro": 3,
-    "evidence": 3,
+    "evidence": 2,
     "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 4,
     "automation": 1,
     "risk": 3
    },
-   "total": 27,
-   "est_monthly_eur": 200,
+   "total": 25,
+   "est_monthly_eur": 100,
    "startup_cost_eur": 0,
    "first_euro_days": 21,
-   "legal_notes": "Micro-entreprise : revenus non commerciaux étrangers, requise si récurrent (à confirmer). Risque employeur : ne pas divulguer de données internes, vérifier la clause de confidentialité.",
+   "legal_notes": "Micro-entreprise : revenus non commerciaux étrangers, requise si récurrent (à confirmer). Risque employeur : ne pas divulguer de données internes, vérifier la clause de confidentialité. | 11/12 : GLG exige l'accord écrit de l'employeur pour un salarié hors direction ; statut requis probable si appels réguliers (confiance basse).",
    "first_test": "Profil sur 2 plateformes (logistique, dev) ; objectif 1 étude payée en 4 semaines.",
    "status": "scored",
-   "updated": "2026-11-29"
+   "updated": "2026-12-11"
   },
   {
    "id": "framer-templates",

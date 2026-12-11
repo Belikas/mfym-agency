@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 10/12/2026 07:45
+# État de l'agence — mis à jour le 11/12/2026 07:55
+
+**11/12 : rien de Baptiste.** Piste entretiens d'experts B2B (Respondent, GLG, Dialectica) vérifiée : **27 → 25/45**, confiance basse (1 seule étude FR trouvée, cartes cadeaux, GLG exige l'accord écrit de l'employeur) ; `benchmarks/entretiens-experts-b2b.md`, non lancée. exp-06 : fenêtre « payé avant Noël » perdue.
 
 **10/12 : rien de Baptiste.** site-vitrine-artisans benchmarkée (`benchmarks/site-vitrine-artisans.md`) : saturée (ComeUp médiane ~330 €, 70-225 réponses par brief Codeur) → **31 → 27/45** ; exp-08 en brouillon (`drafts/exp-08-...json`), part seulement sur oui à A-07. Les pistes à 30 (gbp, fiches-produits-ia) exigent aussi A-07 : pas de nouvelle demande.
 

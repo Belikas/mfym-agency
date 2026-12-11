@@ -41,9 +41,9 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-10T07:40:00+01:00",
-   "last_result": "10/12 : benchmark sites vitrines artisans : saturé, note 31 -> 27, exp-08 brouillon.",
-   "current_task": "aucune (disponible)"
+   "last_run": "2026-12-11T07:50:00+01:00",
+   "last_result": "Benchmark entretiens-experts-b2b : 27 -> 25/45, confiance basse (memory/benchmarks/entretiens-experts-b2b.md)",
+   "current_task": ""
   },
   {
    "id": "critique",
