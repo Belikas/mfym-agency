@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:50:00+01:00",
+ "updated": "2026-12-12T07:50:00+01:00",
  "scoring": "total = 2×délai + 2×preuve + revenu + coût + heures + automatisation + risque (max 45)",
  "leads": [
   {
@@ -1050,27 +1050,33 @@
      "kind": "marketplace",
      "financial_interest": true,
      "finding": "27-35 €/h par arrondissement"
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Soutien scolaire à domicile éligible au crédit d'impôt SAP ; visio exclue (réponse ministérielle 17/11/2022)."
     }
    ],
    "confidence": "med",
    "evidenced": true,
    "scores": {
-    "time_to_first_euro": 3,
+    "time_to_first_euro": 2,
     "evidence": 3,
-    "monthly_revenue": 3,
+    "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 1,
     "automation": 1,
-    "risk": 5
+    "risk": 4
    },
-   "total": 27,
-   "est_monthly_eur": 350,
+   "total": 23,
+   "est_monthly_eur": 250,
    "startup_cost_eur": 0,
-   "first_euro_days": 14,
-   "legal_notes": "Micro-entreprise BNC",
-   "first_test": "Annonce 40 €/h ; seuil ≥2 élèves en 3 sem",
+   "first_euro_days": 45,
+   "legal_notes": "12/12 : faisable SANS micro-entreprise en salarié (agence Acadomia/Anacours/Complétude, CDD temps partiel 16,5-19 EUR net/h) ou CESU (sources commerciales seulement, med). Visio exclue du crédit d'impôt (rép. ministérielle 17/11/2022). Aucune offre salariée en informatique trouvée : maths/NSI lycée. Cumul CDI ≤48 h à vérifier. Détail : benchmarks/cours-particuliers-sans-statut.md",
+   "first_test": "3 candidatures agences avant le 19/12 (maths lycée/NSI) ; seuil : 1 entretien avant 31/12 et 1 élève ≥17 EUR net/h avant 31/01.",
    "status": "scored",
-   "updated": "2026-11-22"
+   "updated": "2026-12-12"
   },
   {
    "id": "n8n-productized-service",

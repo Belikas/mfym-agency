@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-11T07:50:00+01:00",
-   "last_result": "Benchmark entretiens-experts-b2b : 27 -> 25/45, confiance basse (memory/benchmarks/entretiens-experts-b2b.md)",
+   "last_run": "2026-12-12T07:48:00+01:00",
+   "last_result": "superprof-code vérifiée : faisable sans statut (agence salariante/CESU) mais 27 -> 23/45 ; benchmarks/cours-particuliers-sans-statut.md",
    "current_task": ""
   },
   {
