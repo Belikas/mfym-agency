@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 13/12/2026 07:50
+# État de l'agence — mis à jour le 13/12/2026 10:40
+
+**Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial en vérification (`benchmarks/portage-salarial-cdi.md`) : seule route possible vers 1 000 €/mois sans A-07.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 
@@ -21,7 +23,8 @@ Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque 
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
-- **Date cible 1 000 €/mois : 31/05/2027** (repoussée le 06/12 : A-07 sans réponse depuis 12 jours, exp-01 tué, aucune route récurrente en marche). Revue chaque dimanche.
+- **Date cible 1 000 €/mois : 30/06/2027** (repoussée le 13/12 : 3 semaines sans réponse Telegram, aucune route récurrente en marche). Revue chaque dimanche.
+- Premier euro avant le 22/12 : improbable (exp-06 sans photos à J+13).
 
 ## Le blocage est réel, mais il se lève pour 0 € (24/11)
 Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont fermées, la micro-entreprise est la seule porte — et elle est quasi gratuite.
@@ -32,15 +35,9 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
-## Revue hebdo 06/12
-- Pipeline : 101 pistes (+32, 14 catégories, 8 types de sources, 5 nouvelles evidenced). 25/32 nouvelles exigent la micro-entreprise. Meilleure nouvelle : fiches-produits-ia 30 (statut requis). Détail : `memory/drafts/recherche-hebdo-2026-12-06.json`.
-- Équipe inchangée : critique, rédacteur, atelier inactifs depuis le 26/11 faute de livrable débloqué (coût nul, à la demande). Heures Baptiste : 0 h livrée du 30/11 au 06/12 vs 30 h ; ouvert ~0,7 h.
-
-## Revue hebdo 29/11
-- Pipeline : 67 pistes (+32, 12 catégories, 8 types de sources, 12 nouvelles evidenced). Fusion : `python scripts/merge_research.py <fichier>` (sans doublons, recalcule tous les totaux /45). Détail : `memory/drafts/recherche-hebdo-2026-11-29.json`.
-- Constat : les pistes à revenu réel (missions React/TS Free-Work ~800 €, dashboards Power BI logistique ~700 €, sites vitrines artisans ~600 €) exigent toutes la micro-entreprise → A-07 reste LA décision. Les pistes sans statut sont petites ou one-off.
-- Candidat « premier euro » sans A-07 : vente d'affaires personnelles (34, ~150 € une fois, med). À proposer seulement quand Baptiste répond. Écartés pour l'instant : essais cliniques (29, santé + jours d'absence au CDI), figuration (28, jours de semaine), chambre meublée/Getaround/Vast.ai (dépendent de son logement, voiture, GPU — inconnus).
-- Équipe : inchangée (4 agents, tous productifs ; le goulot est l'attente de Baptiste). Heures Baptiste : 0 h livrée du 23 au 29/11 vs 30 h.
+## Revue hebdo 13/12
+- Pipeline : 131 pistes (+30, 14 catégories, 9 types de sources). Top sans statut : primes-bancaires 33, vente-affaires 34 (test), babysitting-cesu 30, inventoriste-soir 29. Détail : `memory/drafts/recherche-hebdo-2026-12-13.json`. Fusion : `python scripts/merge_research.py <fichier>`.
+- Équipe inchangée (chercheur très actif ; rédacteur/critique 1 livrable ; atelier en attente d'A-07). Heures Baptiste : 0 h livrée du 07 au 13/12 vs 30 h ; ouvert ~1,75 h.
 
 ## Priorités
 1. **exp-02 ComeUp** — la mieux notée (30/45, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).

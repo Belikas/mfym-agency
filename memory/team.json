@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:45:00+01:00",
+ "updated": "2026-12-13T10:15:00+01:00",
  "agents": [
   {
    "id": "directeur",
@@ -20,7 +20,7 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
-   "current_task": "",
+   "current_task": "Revue hebdo 13/12",
    "last_run": "2026-12-10T07:45:00+01:00",
    "last_result": "site-vitrine-artisans re-notée 27/45 ; aucune nouvelle demande à Baptiste (A-07, A-08, T-08 en attente)."
   },
@@ -41,9 +41,9 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-13T07:44:00+01:00",
-   "last_result": "Primes bancaires revérifiées : Fortuneo 250 € (demande avant 20/12), BoursoBank 180 € sans date ; A-09 envoyée.",
-   "current_task": ""
+   "last_run": "2026-12-13T10:20:00+01:00",
+   "last_result": "Recherche hebdo 13/12 : 31 pistes (24 sans statut, 14 catégories, 9 types de sources), 5 evidenced ; 30 fusionnées.",
+   "current_task": "Vérification portage salarial + CDI (benchmarks/portage-salarial-cdi.md)"
   },
   {
    "id": "critique",
@@ -65,7 +65,8 @@
    "file": ".claude/agents/critique.md",
    "current_task": "aucune (disponible)",
    "last_run": "2026-12-08T07:52:00+01:00",
-   "last_result": "08/12 : lettre recenseur passe 1 4/3/4/4/3 (honnêteté, preuve), passe 2 4/4/4/4/4."
+   "last_result": "08/12 : lettre recenseur passe 1 4/3/4/4/3 (honnêteté, preuve), passe 2 4/4/4/4/4.",
+   "review_2026_12_13": "Revue 13/12 : 1 mission en 7 jours (lettre recenseur, 2 passes, 4/5 partout). Gardé : à la demande, coût nul à l'arrêt."
   },
   {
    "id": "redacteur",
@@ -86,7 +87,8 @@
    "file": ".claude/agents/redacteur.md",
    "current_task": "aucune (disponible)",
    "last_run": "2026-12-08T07:36:00+01:00",
-   "last_result": "08/12 : lettre de candidature agent recenseur 2027 (modèle IDF), 2 passes ; critique 4/4/4/4/4 en passe 2."
+   "last_result": "08/12 : lettre de candidature agent recenseur 2027 (modèle IDF), 2 passes ; critique 4/4/4/4/4 en passe 2.",
+   "review_2026_12_13": "Revue 13/12 : 1 livrable en 7 jours (lettre recenseur, 4/5 critique). Gardé : à la demande, coût nul."
   },
   {
    "id": "atelier",
@@ -107,7 +109,8 @@
    "file": ".claude/agents/atelier.md",
    "current_task": "aucune (disponible)",
    "last_run": "2026-11-26T07:55:00+01:00",
-   "last_result": "S1 : 4 colis réattribués au script de référence. S2 : réponse hors périmètre sans e-mail ni délai, S2-2 et S2.mp4 (42,8 s) régénérés."
+   "last_result": "S1 : 4 colis réattribués au script de référence. S2 : réponse hors périmètre sans e-mail ni délai, S2-2 et S2.mp4 (42,8 s) régénérés.",
+   "review_2026_12_13": "Revue 13/12 : 0 activité depuis le 26/11 (fiches ComeUp + vidéos prêtes, bloquées par A-07). Gardé : seul agent code, nécessaire dès qu'exp-02/03 se débloque ; coût nul."
   }
  ]
 }

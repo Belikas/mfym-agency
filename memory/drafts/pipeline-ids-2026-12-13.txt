@@ -1,0 +1,101 @@
+parking-idf | Location place de parking (si possédée) | location-actifs | 34 | parked
+vente-affaires-personnelles | Désencombrement : vente d'affaires personnelles (Vinted, Leboncoin) | revente | 34 | testing
+primes-bancaires | Primes de bienvenue bancaires (one-off) | primes | 31 | scored
+gbp-optimisation | Optimisation fiche Google Business (artisans) | services-tpe | 30 | scored
+side-weekend-logistics | Intérim week-end préparation de commandes | gig-local | 30 | parked
+clipping-whop | Clipping payé à la vue (Whop Content Rewards) | contenu | 30 | killed
+fiches-produits-ia | Service d'enrichissement de fiches produits IA (n8n + Claude) | services-tpe | 30 | scored
+shopmium-quoty-odr | Offres remboursées (Shopmium, Quoty) sur courses déjà prévues | primes-indemnites | 29 | scored
+comeup-n8n-gigs | Gigs n8n/IA sur ComeUp | freelance-dev-ia | 29 | testing
+codeur-n8n-ai-projects | Appels d'offres Codeur.com (n8n, chatbot, agent IA) | freelance-dev-ia | 29 | parked
+essais-cliniques-volontaire-sain | Essais cliniques rémunérés (volontaire sain) | primes-indemnites | 29 | scored
+chambre-meublee-residence | Louer une chambre meublée dans sa résidence principale | location-actifs | 29 | scored
+claude-skills-bundle | Bundles skills/agents Claude Code (Gumroad) | produits-numeriques | 28 | testing
+figuration-cinema | Figuration / silhouette cinéma et TV (Île-de-France) | emploi-salarie | 28 | scored
+vast-ai-gpu | Location du GPU du PC (Vast.ai) | location-actifs | 28 | scored
+free-work-react-missions | Missions courtes dev React/TypeScript (Free-Work, Malt, hors IA) | freelance-dev | 28 | scored
+getaround-voiture | Location de sa voiture entre particuliers (Getaround) | location-actifs | 28 | scored
+wordpress-maintenance-abo | Abonnements maintenance WordPress/sites TPE | services-tpe | 28 | scored
+promptbase-prompts | Vente de prompts sur PromptBase | produits-numeriques | 28 | scored
+livraison-repas-plateformes | Livraison de repas/colis (Uber Eats, Stuart, Deliveroo) | gig-local | 28 | scored
+site-vitrine-artisans | Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress) | services-tpe | 27 | scored
+superprof-code | Cours programmation/IA (Superprof) | gig-local | 23 | scored
+n8n-productized-service | Automatisation n8n/Claude productisée (template + installation) | services-tpe | 27 | scored
+honeygain-bande-passante | Partage de bande passante (Honeygain/Pawns) | revenu-passif | 27 | scored
+respondent-experts-b2b | Entretiens d'experts B2B payés (Respondent, User Interviews) | micro-travail | 25 | scored
+framer-templates | Templates payants Framer Marketplace | produits-numeriques | 27 | scored
+sondages-toluna-isay | Sondages rémunérés (Toluna, Ipsos iSay) | micro-travail | 27 | scored
+freelance-powerbi-logistique | Dashboards Excel/Power BI/VBA pour PME logistiques (freelance) | freelance-dev | 27 | scored
+agent-recenseur-2027 | Agent recenseur (campagne de recensement 2027) | emploi-salarie | 27 | scored
+n8n-affiliate-partnerstack | Affiliation n8n Cloud (PartnerStack) via tutoriels FR | affiliation | 27 | scored
+redaction-correction-web-fr | Rédaction/correction d'articles web (Codeur, Textbroker, Redacteur.com) | services-tpe | 27 | scored
+cashback | Cashback sur achats prévus | primes | 26 | scored
+n8n-creator-hub | Templates payants n8n Creator Hub | produits-numeriques | 26 | scored
+kdp-low-content | Livres low-content IA sur KDP | edition | 26 | parked
+tests-ux | Tests utilisateurs rémunérés | micro-travail-ia | 26 | scored
+apify-actors | Actors Apify monétisés (scrapers à la demande) | micro-saas | 26 | scored
+cartes-voeux-numeriques-fr | Cartes de vœux numériques FR (saison jusqu'à fin janvier) | produits numériques | 26 | scored
+parrainage-energie-ekwateur | Parrainage fournisseurs d'énergie/télécom (Ekwateur, etc.) | primes | 26 | scored
+etsy-sheets-fr | Tableurs Excel/Sheets sur Etsy FR | produits-numeriques | 26 | scored
+ai-receptionist-tpe-idf | Assistant IA (appels manqués/WhatsApp) pour artisans IdF | services-tpe | 26 | scored
+malt-ai-automation-profile | Profil Malt agents IA / automatisation | freelance-dev-ia | 25 | scored
+lego-eol | LEGO fin de vie : achat promo, revente | revente | 25 | scored
+udemy-cours-fr | Cours vidéo FR sur Udemy (Claude Code / n8n) | produits-numeriques | 25 | scored
+focus-groups-etudes | Focus groups et entretiens d'études de marché rémunérés (Paris) | micro-travail | 25 | scored
+openclassrooms-mentor | Mentor OpenClassrooms (développement web) | freelance-dev | 25 | scored
+mercor-alignerr-ai-trainer-fr | Mercor / Alignerr : AI trainer francophone | micro-travail-ia | 25 | scored
+cold-email-setup-service | Service de mise en place d'outbound e-mail (Instantly/Smartlead) | services-tpe | 25 | scored
+veille-marches-publics-boamp | Veille IA des marchés publics pour TPE (BOAMP open data + n8n/Claude) | micro-saas | 25 | scored
+facturation-electronique-accompagnement-tpe | Accompagnement TPE à la facture électronique (réception 09/2026, émission 09/2027) | services-tpe | 25 | scored
+cv-lettre-linkedin-rentree | Rédaction de CV / lettres / profil LinkedIn (pic de janvier) | services-tpe | 25 | scored
+pere-noel-evenementiel | Père Noël à domicile / animation d'événements (Île-de-France) | services-locaux | 25 | scored
+prolific | Prolific — études rémunérées | micro-travail-ia | 24 | scored
+algora-bounties | Bounties open source Algora | bounties | 24 | scored
+adobe-stock-ia | Contributeur Adobe Stock (images/vecteurs IA retouchés) | produits-numeriques | 24 | scored
+insee-enqueteur | Enquêteur terrain INSEE (contrat public à temps partiel) | emploi-salarie | 24 | scored
+utest-testio-qa | Crowdtesting QA payé au bug (uTest, Test IO) | micro-travail | 24 | scored
+medium-partner-fr | Medium Partner Program (articles tech) | contenu | 24 | scored
+shopify-freelance-fr | Dev Shopify (Liquid) freelance pour boutiques FR | freelance-dev | 24 | scored
+tiktok-shop-affilie-carrousels | TikTok Shop affilié : carrousels bons plans | affiliation | 24 | scored
+ghostwriting-linkedin-dirigeants | Ghostwriting LinkedIn pour dirigeants de TPE | services-tpe | 24 | scored
+ugc-creator-fr | Créateur UGC (vidéos publicitaires pour marques) | contenu | 24 | scored
+traduction-post-edition | Traduction / post-édition EN-FR (Translated, ProZ) | services-tpe | 24 | scored
+duerp-tpe-logistique | Rédaction de documents uniques DUERP pour TPE/entrepôts | services-tpe | 24 | scored
+clickworker-micro-taches | Micro-tâches Clickworker (FR) | micro-travail | 24 | scored
+newsletter-logistique-b2b | Newsletter FR supply chain monétisée par sponsoring | contenu | 24 | scored
+notion-templates-fr | Templates Notion/Excel niche FR | produits-numeriques | 23 | scored
+faceless-youtube-fr | Chaîne YouTube sans visage FR | contenu | 23 | parked
+pokemon-tcg | Cartes Pokémon : lots et revente | revente | 23 | scored
+book-flip | Arbitrage livres d'occasion | revente | 23 | scored
+lbc-vinted-alerts | Arbitrage LBC/Vinted (alertes natives seulement) | revente | 23 | parked
+client-mystere | Client mystère | services-locaux | 23 | scored
+parrainage-bancaire | Parrainage bancaire à grande échelle | primes | 23 | scored
+zilok-location-materiel | Location de matériel entre particuliers (Zilok) | location-actifs | 23 | scored
+redbubble-pod | Print-on-demand (Redbubble, TeePublic) avec visuels IA | produits-numeriques | 23 | scored
+jury-titre-pro-logistique | Membre de jury de titres professionnels (logistique / magasinier) | emploi-salarie | 23 | scored
+convoyage-voiture | Convoyeur de véhicules indépendant (Pop Valet, Hiflow, Driiveme) | gig-local | 23 | scored
+chaine-bons-plans-telegram | Chaîne Telegram de bons plans automatisée (n8n + affiliation) | affiliation | 23 | scored
+chrome-extension-niche | Extension Chrome IA de niche (freemium) | micro-saas | 23 | parked
+micro-saas-logistique | Micro-SaaS logistique pour PME | micro-saas | 23 | scored
+rank-and-rent-local | Sites locaux rank and rent (serrurier, dépannage) | services-tpe | 23 | scored
+affiliation-amazon | Site affilié niche FR | affiliation | 23 | scored
+outlier-fr | Outlier — entraîneur IA francophone | micro-travail-ia | 22 | scored
+dataannotation-code | DataAnnotation (tâches code) | micro-travail-ia | 22 | scored
+yeswehack | Bug bounty YesWeHack | bounties | 22 | parked
+yoojo | Montage de meubles (Yoojo) | services-locaux | 22 | scored
+codecanyon-plugins-wp | Plugins WordPress premium sur CodeCanyon/Envato | micro-saas | 22 | scored
+malt-apport-affaires | Programme d'apport d'affaires Malt (5 %) | affiliation | 22 | scored
+formateur-logistique-vacataire | Formateur vacataire logistique (titre pro magasinier, CACES) | freelance-dev | 22 | scored
+rapidapi-api-niche | API de niche vendue sur RapidAPI | micro-saas | 22 | scored
+rover | Garde d'animaux (Rover) | services-locaux | 21 | scored
+hackathons-ia-prix | Hackathons IA en ligne à prix (Devpost, lablab.ai) | bounties-concours | 21 | scored
+cults3d-stl | Fichiers 3D à imprimer (Cults3D) | produits-numeriques | 21 | scored
+lemon-io-toptal | Plateformes de dev freelance sélectif (Lemon.io, Toptal) | freelance-dev | 21 | scored
+vacations-correction-copies | Vacations de correction / tutorat (CNED, académies) | emploi-salarie | 21 | scored
+happyscribe-transcription | Transcripteur freelance Happy Scribe | micro-travail | 21 | scored
+zindi-concours-data | Concours de data/IA payants (Zindi, DrivenData) | bounties-concours | 21 | scored
+flip-consoles-retro | Revente de consoles et jeux rétro (Leboncoin/Vinted) | revente | 21 | scored
+skool-communaute-fr | Communauté payante francophone (Skool) | contenu | 20 | scored
+domain-flipping | Revente de noms de domaine (.fr/.com) | revente | 20 | scored
+conciergerie-airbnb | Conciergerie de location courte durée (Paris/IDF) | services-locaux | 19 | scored
+palettes-retours-liquidation | Palettes de retours/déstockage revendues par lots | revente | 18 | scored

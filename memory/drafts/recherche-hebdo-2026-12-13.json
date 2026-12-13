@@ -1,0 +1,1382 @@
+{
+ "new_leads": [
+  {
+   "id": "portage-salarial-missions-dev-ia",
+   "name": "Portage salarial pour missions dev/IA/n8n (facturer sans micro-entreprise)",
+   "category": "salariat-plateforme",
+   "description": "Une société de portage signe le contrat avec le client, facture et salarie Baptiste (fiche de paie, cotisations, chômage). Permet des missions freelance (React, Python, n8n, Claude API, WMS) sans créer de micro-entreprise.",
+   "edge": "Profil dev + logistique rare, TJM 400-600 EUR; le portage évite la création de statut; mais ne sert que si une mission réelle est trouvée (Malt, Free-Work, réseau).",
+   "sources": [
+    {
+     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31620?profil=societe",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: salarié porté = Bac+2 ou 3 ans d'expérience, autonomie pour trouver ses clients; salaire brut mensuel minimum 2 517,13 EUR (junior/senior/forfait jours), réserve 10 % en CDI, mission max 36 mois; frais de gestion détaillés sur le compte d'activité."
+    },
+    {
+     "url": "https://www.justice.fr/fiche/portage-salarial",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fiche officielle confirmant le cadre légal (convention collective IDCC 3219, contrat CDD/CDI avec la société de portage)."
+    },
+    {
+     "url": "https://www.regie-portage.fr/portage-salarial/salaire-minimum/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Seuil exprimé en % du PMSS (70-85 %), indemnité d'apport d'affaires 5 %."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 4,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 29,
+   "est_monthly_eur": 1000,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT NON REQUIS. Le salarié porté est salarié de la société de portage (service-public F31620). Points à vérifier avant tout engagement: (1) le salaire minimum 2 517 EUR s'entend temps plein, la proratisation pour une activité à temps partiel n'est pas documentée par la source ouverte; (2) clause d'exclusivité / autorisation de cumul dans le CDI de Baptiste et plafond de 48 h hebdomadaires; (3) frais de gestion 5-10 % typiques mais non vérifiés. Ne rien signer sans approbation de Baptiste.",
+   "first_test": "Demander 3 devis/simulations de portage (calcul net pour une mission fictive à 450 EUR/j, 8 j/mois) et vérifier la clause de cumul du CDI; ne lancer qu'avec une mission identifiée.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "cae-entrepreneur-salarie",
+   "name": "Coopérative d'activités et d'emploi (Coopaname, Oxalis, etc.) : entrepreneur-salarié",
+   "category": "salariat-plateforme",
+   "description": "Baptiste adhère à une CAE, vend ses prestations sous le numéro SIRET de la coopérative et se verse un salaire sur son chiffre d'affaires; pas de micro-entreprise propre.",
+   "edge": "Alternative au portage pour tester des services (n8n, sites) avec accompagnement, en gardant un cadre salarié. Peu d'heures de gestion.",
+   "sources": [
+    {
+     "url": "https://bpifrance-creation.fr/encyclopedie/differentes-facons-dentreprendre/entreprendre-autrement/cooperatives-dactivites",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "L'entrepreneur-salarié signe un contrat écrit avec la coopérative (activité minimale attendue), bénéficie d'un accompagnement et de services mutualisés; la coopérative répond des engagements envers les tiers."
+    },
+    {
+     "url": "https://erudit.org/fr/revue/recma/2011/v/n319/1020808ar.pdf",
+     "kind": "revue académique",
+     "financial_interest": false,
+     "finding": "Présente le modèle CAE comme alternative à l'auto-entreprenariat et au portage; Coopaname créée en IDF en 2004."
+    },
+    {
+     "url": "https://coopatheque.coopaname.coop/files/original/16b32425a14ec0543c9d2cf1c0a29bd606b39da4.pdf",
+     "kind": "document de la coopérative",
+     "financial_interest": true,
+     "finding": "L'entrepreneur-salarié exerce juridiquement et socialement comme salarié de la coopérative."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 500,
+   "startup_cost_eur": 50,
+   "first_euro_days": 75,
+   "legal_notes": "STATUT NON REQUIS. Contrat d'entrepreneur-salarié avec la coopérative. Non vérifié: frais de contribution (souvent ~10 % du CA), compatibilité avec le CDI (cumul), obligation de CA minimal. Le cumul CDI + contrat CAE doit être validé auprès de la CAE (non couvert par les sources ouvertes). | Directeur 13/12 : déjà écartée le 24/11 (le CAPE exclut les salariés à temps plein, benchmarks/facturer-sans-statut.md).",
+   "first_test": "Contacter Coopaname et Oxalis IDF pour: contribution %, cumul avec CDI, CA minimal; décision seulement après réponse écrite.",
+   "status": "parked",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "vacataire-enseignement-superieur-cev",
+   "name": "Chargé d'enseignement vacataire (IUT, université, école) : TD/TP de dev web au S2 2027",
+   "category": "emploi-salarie",
+   "description": "Les universités recrutent des professionnels en activité (salarié 900 h/an minimum) pour des vacations de TD/TP. Payé à l'heure équivalent TD (43,50 EUR brut) après service fait.",
+   "edge": "CDI de dev/logistique = condition d'éligibilité remplie par définition (activité principale salariée); cours du soir ou fin de journée possibles en BUT/licence pro/Cnam.",
+   "sources": [
+    {
+     "url": "https://ged.univ-lille.fr/nuxeo/nxfile/default/33afa4a5-290b-43ae-bee9-693cf81979e8/blobholder:0/Conditions réglementaires VacPro_RH_P05_A02_I2_V04.pdf",
+     "kind": "document université",
+     "financial_interest": false,
+     "finding": "Conditions réglementaires des vacataires professionnels (décret 87-889): activité principale hors enseignement."
+    },
+    {
+     "url": "https://www.univ-lorraine.fr/travailler-a-l-ul/wp-content/uploads/sites/13/2026/06/quelques-rappels-reglementaires.pdf",
+     "kind": "document université",
+     "financial_interest": false,
+     "finding": "Rappels juin 2026: TD 43,50 EUR brut, TP 29 EUR, CM 65,22 EUR; paiement après service fait; 1 CM = 1,5 TD."
+    },
+    {
+     "url": "https://umontpellier.fr/wp-content/uploads/2024/06/GUIDE-GLOBAL-VACATAIRE-DENSEIGNEMENT-UM.pdf",
+     "kind": "document université",
+     "financial_interest": false,
+     "finding": "Guide vacataire: salarié 900 h/an, ou dirigeant, ou non salarié."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 290,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "STATUT NON REQUIS. Vacation = contrat de droit public, pas de statut indépendant. Condition: activité principale salariée d'au moins 900 h/an (le CDI temps plein suffit). Le cumul d'activité accessoire dans le privé doit être vérifié dans le contrat de travail (clause d'exclusivité) et l'employeur informé. Diplôme ou expérience en lien avec l'enseignement exigés selon l'établissement.",
+   "first_test": "Envoyer CV + proposition de module (React/Python/n8n) aux responsables de 5 BUT Informatique / licences pro d'IDF pour le S2 2027 (début janvier-février).",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "pige-presse-tech-ia",
+   "name": "Pigiste tech/IA pour médias en ligne (statut de journaliste salarié à la pige)",
+   "category": "emploi-salarie",
+   "description": "La pige est rémunérée en salaire (présomption de salariat des journalistes), sans création d'entreprise. Proposer des sujets IA/dev/automatisation à des médias tech (Next.ink, etc.).",
+   "edge": "Écrit déjà (romans) et pratique Claude/n8n; angle pratique 'IA appliquée' rare. Heures flexibles.",
+   "sources": [
+    {
+     "url": "https://next.ink/5889/108633-et-si-vous-ecriviez-pour-next-inpact-ou-inpact-hardware/",
+     "kind": "média",
+     "financial_interest": true,
+     "finding": "Ouvert: appel à piges (juillet 2020), 'payées en salaire, avec le statut de journaliste', tarif au cas par cas, contact piges@. Ancien: à reconfirmer."
+    },
+    {
+     "url": "https://www.legisocial.fr/paie-remuneration/bulletin-paie-salaire/remuneration-journaliste-pigiste.html",
+     "kind": "site spécialisé",
+     "financial_interest": false,
+     "finding": "La pige est une rémunération à l'acte qui préserve le statut de journaliste; tout travail commandé est rémunéré même non publié."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "STATUT NON REQUIS. Les articles commandés sont payés en salaire par l'éditeur (ou droits d'auteur selon le média). Aucune immatriculation. Vérifier au cas par cas le mode de paiement (fiche de paie vs facture): si le média demande une facture, le statut redevient nécessaire.",
+   "first_test": "Envoyer 3 propositions de sujets (une page chacune) à 5 rédactions tech FR; mesurer taux de réponse et tarif/feuillet.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "inventoriste-soir-rgis",
+   "name": "Inventoriste en CDD à temps partiel (RGIS et concurrents), soirs et week-ends",
+   "category": "emploi-salarie",
+   "description": "CDD de 2 à 6 mois à 15-20 h/semaine, inventaires de magasin de 4 à 6 h en horaires décalés (soir, parfois week-end), payé au SMIC.",
+   "edge": "Expérience logistique/stocks = profil recherché; embauche continue.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/212BNYL",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Offre inventoristes citée par France Travail (page en 404 à l'ouverture directe; contenu vu dans les résultats)."
+    },
+    {
+     "url": "https://www.wizbii.com/company/rgis/job/inventoriste-auditeur-en-inventaire-h-f-91",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "RGIS: CDD 2 à 6 mois, 15-20 h/sem, 12,31 EUR brut/h, 3 inventaires minimum par semaine, paie tous les 15 jours; week-end divergent selon offres."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 4,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 29,
+   "est_monthly_eur": 600,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "STATUT NON REQUIS. Salarié en CDD à temps partiel. Le cumul avec le CDI exige de vérifier la clause d'exclusivité et le plafond de 48 h hebdomadaires / 10 h par jour / repos de 11 h. Fatigue élevée (soir/nuit après journée de travail): faisabilité à tester réellement.",
+   "first_test": "Postuler à 3 agences IDF (RGIS, Reflex inventaires, intérim) en précisant disponibilité soirs + samedis; faire 1 inventaire pour mesurer net/heure.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "reserve-operationnelle-armees-cyber",
+   "name": "Réserve opérationnelle (armées, réserve cyber/numérique) : solde exonérée d'impôt",
+   "category": "salariat-public",
+   "description": "Engagement à servir dans la réserve (5 à 120 jours/an); solde au barème militaire exonérée d'impôt sur le revenu; le contrat de travail est suspendu pendant l'activité. La réserve numérique/cyber cherche des profils dev.",
+   "edge": "Dev Python/API; activités possibles le week-end; aucune heure de gestion en dehors des périodes.",
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1294",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: solde selon l'indice du grade, exonérée d'IR; 5 à 120 jours/an; au-delà de 10 jours sur temps de travail, accord de l'employeur requis; contrat de travail suspendu, licenciement interdit; prime de fidélité 250 EUR/an."
+    },
+    {
+     "url": "https://www.justice.fr/fiche/reserve-operationnelle-armees",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fiche officielle confirmant le régime."
+    },
+    {
+     "url": "https://www.defense.gouv.fr/cnd/nous-rejoindre/nos-statuts-au-commissariat-au-numerique-defense/reserviste-expert-du-numerique-du-ministere",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Statut de réserviste expert du numérique (page vide à l'ouverture, titre vu en résultats; employeur tenu de libérer jusqu'à 10 j/an)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "STATUT NON REQUIS. Revenu = solde (non imposable), pas de statut indépendant. Sélection, visite médicale, enquête de sécurité: délai de plusieurs mois. Montant journalier non vérifié (dépend du grade). Engagement de plusieurs années: à approuver explicitement par Baptiste (engagement contractuel et identité).",
+   "first_test": "Question à Baptiste: souhaite-t-il s'engager? Si oui, envoyer une candidature en ligne à la réserve numérique du ministère des Armées.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "prime-cooptation-employeur-et-plateformes",
+   "name": "Primes de cooptation (programme de son employeur + plateformes de recommandation)",
+   "category": "primes",
+   "description": "Recommander des candidats: prime payée en salaire par l'employeur (moyenne 774 EUR, startups 1 392 EUR, conseil jusqu'à 3 300 EUR) ou via des plateformes de cooptation (MyJobCompany jusqu'à 1 500 EUR, Coop-Time 700 EUR).",
+   "edge": "Réseau pro dev/logistique; zéro heure si le réseau fournit des candidats.",
+   "sources": [
+    {
+     "url": "https://www.edenred.fr/magazine/votre-quotidien/ressources-humaines/prime-de-cooptation-levier-efficace-pour-stimuler-vos-collaborateurs",
+     "kind": "éditeur RH",
+     "financial_interest": true,
+     "finding": "Moyenne 774 EUR (Into The Minds), 1 392 EUR en startups, jusqu'à 3 300 EUR en conseil."
+    },
+    {
+     "url": "https://www.frenchweb.fr/coop-time-numerise-le-recrutement-par-cooptation/232513",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Coop-Time: prime de 700 EUR au coopteur, commission de 12 % côté entreprise."
+    },
+    {
+     "url": "https://payfit.com/fr/fiches-pratiques/prime-cooptation/",
+     "kind": "éditeur RH",
+     "financial_interest": true,
+     "finding": "Montant libre, souvent versé en deux fois (embauche, fin de période d'essai); soumise à cotisations."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 29,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT NON REQUIS. Chez son employeur: prime de cooptation = élément de salaire, pas de statut. Via plateforme externe: le paiement à un particulier peut être qualifié de revenu non salarié (régime non vérifié, plateformes parfois fermées: Cooptatio 'cessée'). Vérifier avant inscription.",
+   "first_test": "Vérifier si l'employeur a une prime de cooptation (RH ou intranet) et recommander 1 profil réel; ne pas s'inscrire sur plateforme sans approbation.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "enqueteur-telephonique-vacations-instituts",
+   "name": "Télé-enquêteur en CDD d'usage (instituts d'études : Ipsos, Ifop, etc.)",
+   "category": "emploi-salarie",
+   "description": "Vacations d'enquête téléphonique ou terrain en CDD d'usage, payées 12,3-14,2 EUR brut/h, avec des créneaux flexibles.",
+   "edge": "Aisance orale/outils; compatible avec des créneaux de fin de journée selon l'institut.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/191ZFBL",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Enquêteurs téléphoniques Paris 12e (annonce France Travail citée en résultats)."
+    },
+    {
+     "url": "https://fr.indeed.com/cmp/Ipsos/salaries",
+     "kind": "agrégateur",
+     "financial_interest": true,
+     "finding": "Salaires horaires moyens Ipsos enquêteur: 13,62 à 14,16 EUR/h."
+    },
+    {
+     "url": "https://www.soc-etudes.cgt.fr/download/609/etudes/9302/etude-de-levolution-economique-et-organisationnelle-des-metiers-des-enqueteurs-et-des-personnels-lies-a-lenquete-synthese.pdf",
+     "kind": "étude syndicale",
+     "financial_interest": false,
+     "finding": "Étude du métier d'enquêteur: contrats intermittents/vacataires."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 450,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "STATUT NON REQUIS. Salarié en CDD d'usage (convention Syntec). Aucune offre confirmant explicitement les soirs en France; vérifier les plages horaires et la compatibilité avec le CDI.",
+   "first_test": "Postuler à 3 instituts avec disponibilité 18h-21h + samedi; noter les plages réellement proposées.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "experiences-labo-economie-psychologie",
+   "name": "Expériences de laboratoire rémunérées (économie expérimentale, psychologie : LEEP, GATE, CNRS)",
+   "category": "primes-indemnites",
+   "description": "Inscription aux listes de participants (ORSEE) de laboratoires; sessions de 1 à 4 h payées selon les décisions, 10-20 EUR/h.",
+   "edge": "Aucune compétence requise; très peu de gestion; sessions en journée donc limitées.",
+   "sources": [
+    {
+     "url": "https://vl-media.fr/sortie-bon-plan-les-experiences-economiques-payees-au-laboratoire-leep/",
+     "kind": "média",
+     "financial_interest": false,
+     "finding": "LEEP (Paris 13e): au moins 10 EUR/h, jusqu'à 20; gains de 5 à 45 EUR; 70 % d'étudiants."
+    },
+    {
+     "url": "https://orsee.unice.fr/public/participant_create.php?s=2",
+     "kind": "laboratoire (Nice)",
+     "financial_interest": false,
+     "finding": "Système d'inscription ORSEE; 1 à 4 h, 10-15 EUR/h, indemnité fixe 5 EUR."
+    },
+    {
+     "url": "https://lpp.cnrs.fr/wp-content/uploads/Tutorial-CNRS-compensating-subjects.pdf",
+     "kind": "document CNRS",
+     "financial_interest": false,
+     "finding": "Cadre de la rémunération des sujets de recherche."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 27,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "STATUT NON REQUIS. Indemnités de participation à la recherche; régime fiscal/social exact non vérifié (déclaration éventuelle selon plafond). Quasi aucun risque.",
+   "first_test": "S'inscrire à 3 listes (LEEP, LIEPP, Sorbonne) et noter le nombre de sessions proposées/mois et les horaires.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "sapeur-pompier-volontaire-indemnites",
+   "name": "Sapeur-pompier volontaire (indemnités horaires non imposables)",
+   "category": "primes-indemnites",
+   "description": "Engagement volontaire: 8,71 à 13,11 EUR/h d'indemnité selon le grade, exonérée d'impôt, avec formation initiale et astreintes.",
+   "edge": "Peu pertinent pour ses compétences; légal sans statut.",
+   "sources": [
+    {
+     "url": "https://www.justice.fr/fiche/sapeur-pompier-volontaire-spv",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: indemnités 8,71 (sapeur), 9,35, 10,55, 13,11 EUR/h; exonérées d'IR; autorisation d'absence de l'employeur, non rémunérée."
+    },
+    {
+     "url": "https://www.banquedesterritoires.fr/sapeurs-pompiers-volontaires-de-nouveaux-montants-dindemnites-horaires",
+     "kind": "presse institutionnelle",
+     "financial_interest": false,
+     "finding": "Revalorisation de l'indemnité horaire de base (arrêté du 17/11/2025)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "STATUT NON REQUIS. Indemnités non imposables, ce n'est pas un salaire. Barème 2026 à reconfirmer (arrêté du 29/09/2026 non lu). Engagement de plusieurs années: approbation de Baptiste nécessaire.",
+   "first_test": "Ne pas tester sans accord explicite de Baptiste; piste de faible priorité (revenu horaire inférieur au SMIC).",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "salons-evenementiel-hote-cdd-usage",
+   "name": "Hôte/hôtesse d'accueil ou stadier en CDD d'usage (salons et événements IDF)",
+   "category": "emploi-salarie",
+   "description": "Missions ponctuelles (Salon de l'Agriculture février-mars 2027, salons Viparis, matchs): CDD d'usage payés 11,9-14,4 EUR brut/h plus primes.",
+   "edge": "Disponible week-ends/vacances; aucune compétence particulière.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/5708444",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Hôte/hôtesse d'accueil Paris, CDD, 11,88 EUR brut/h + prime."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/191SNXH",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Accueil Paris 1er: 14,36 EUR/h."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "STATUT NON REQUIS. CDD d'usage: salarié. Aucune offre événementielle précise trouvée pour 2027: reste à confirmer sur les sites d'agences (Viparis, agences d'hôtesses).",
+   "first_test": "S'inscrire dans 3 agences d'événementiel IDF pour janvier-mars 2027 et noter les missions réellement proposées.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "expert-evaluateur-horizon-europe",
+   "name": "Expert évaluateur de projets européens (Horizon Europe, 450 EUR/jour)",
+   "category": "bounties-concours",
+   "description": "Inscription à la base d'experts de la Commission; évaluation de propositions à distance, 450 EUR/jour maximum à titre personnel.",
+   "edge": "Profil IA/logistique/numérique; anglais; missions de quelques jours.",
+   "sources": [
+    {
+     "url": "https://www.horizon-europe.gouv.fr/devenez-expert-evaluateur-aupres-de-la-commission-europeenne-24364",
+     "kind": "site officiel FR",
+     "financial_interest": false,
+     "finding": "Appel à manifestation d'intérêt pour experts 2021-2027."
+    },
+    {
+     "url": "https://univ-paris8.fr/+Horizon-Europe-Recherche-d-experts+",
+     "kind": "université",
+     "financial_interest": false,
+     "finding": "Coût unitaire journalier de 450 EUR pour experts nommés à titre personnel; inscription valable jusqu'en 2027."
+    },
+    {
+     "url": "https://cinea.ec.europa.eu/about-us/key-documents/experts_fi",
+     "kind": "agence UE",
+     "financial_interest": false,
+     "finding": "Rémunération maximale 450 EUR/jour (page en 403 à l'ouverture; extrait vu en résultats)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 4,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "STATUT NON REQUIS. Contrat d'expert à titre personnel avec la Commission; fiscalité des revenus à déclarer. Sélection aléatoire: aucune garantie. Vérifier la compatibilité avec le CDI (absence, conflit d'intérêts).",
+   "first_test": "Créer le profil sur le portail de la Commission (compte EU Login + CV) et noter les appels correspondant à l'IA/numérique.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "nlnet-subventions-open-source",
+   "name": "Subventions NLnet / NGI pour projets open source (5 000 à 50 000 EUR)",
+   "category": "bounties-concours",
+   "description": "NLnet finance des projets open source (individus compris selon son règlement d'éligibilité); le Commons Fund est clos (dernier appel 1er juin 2026) mais d'autres programmes NLnet restent ouverts.",
+   "edge": "Développeur capable d'écrire un projet open source utile (outil logistique, connecteurs).",
+   "sources": [
+    {
+     "url": "https://www.nlnet.nl/commonsfund",
+     "kind": "fondation",
+     "financial_interest": false,
+     "finding": "Ouvert: propositions de 5 000 à 50 000 EUR; 'No more new applications are sought for this fund'; autres programmes (Restack, CodeSupply) ouverts; résultats sous licence libre."
+    },
+    {
+     "url": "https://nlnet.nl/news/2026/20260612-NGIZero-stocktaking.html",
+     "kind": "fondation",
+     "financial_interest": false,
+     "finding": "Pause des appels ouverts généraux en cours de revue (juin 2026)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 800,
+   "startup_cost_eur": 0,
+   "first_euro_days": 150,
+   "legal_notes": "STATUT NON REQUIS. Subvention versée sur jalons à un individu ou une entité; la fiscalité d'une subvention reçue à titre habituel peut requérir une immatriculation (non vérifié). Fonds principal clos: piste à surveiller, pas à lancer.",
+   "first_test": "Vérifier la page des appels NLnet début 2027; ne rédiger une proposition que si un programme ouvert correspond.",
+   "status": "parked",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "gsoc-2027-contributeur",
+   "name": "Google Summer of Code 2027 (contributeur open source rémunéré)",
+   "category": "bounties-concours",
+   "description": "Bourse versée à des contributeurs étudiants ou débutants en open source: projets de 90 à 350 h, 750 à 6 600 USD selon taille et pays, en deux versements.",
+   "edge": "Dev capable de livrer un module; il faut être débutant open source (moins de 10 PR).",
+   "sources": [
+    {
+     "url": "https://developers.google.com/open-source/gsoc/faq",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: 18+ ans, étudiant ou débutant open source, autorisé à travailler dans son pays, formulaires fiscaux et justificatif de résidence."
+    },
+    {
+     "url": "https://developers.google.com/open-source/gsoc/help/student-stipends",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Tarifs 2026: petit 750-1 650 USD, moyen 1 500-3 300, grand 3 000-6 600; 45 % à mi-parcours, 55 % à la fin."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 4,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 500,
+   "startup_cost_eur": 0,
+   "first_euro_days": 220,
+   "legal_notes": "STATUT NON REQUIS. Bourse versée à un individu avec formulaire fiscal; revenu à déclarer en France (catégorie à confirmer). Calendrier 2027 non publié (2026: paiements juillet-septembre): le premier euro est tardif.",
+   "first_test": "Repérer 3 organisations FR/EU dont la stack est React/Python en février-mars 2027 et contribuer une PR avant la période de candidature.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "babysitting-cesu-soirs-weekends",
+   "name": "Baby-sitting en emploi direct (CESU) soirs et week-ends",
+   "category": "services-locaux",
+   "description": "Garde ponctuelle en emploi direct déclarée au CESU/Pajemploi: salaire horaire net 9,85 EUR minimum conventionnel, 10,61 EUR net en moyenne (Yoopies 2025), plus le soir/week-end.",
+   "edge": "Aucun atout particulier; seule piste vraiment sans statut avec démarrage immédiat; peu de gestion.",
+   "sources": [
+    {
+     "url": "https://www.paris.fr/pages/la-garde-d-enfant-a-domicile-219",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert (maj 17/07/2026): baby-sitter 12,61 EUR brut/h (9,85 net) minimum; CESU déclaratif ou Pajemploi; contrat écrit obligatoire."
+    },
+    {
+     "url": "https://www.businessornot.fr/creation-entreprise/babysitting-en-2026-le-tarif-reel-apres-credit-dimpot-et-aides-caf",
+     "kind": "média",
+     "financial_interest": false,
+     "finding": "Tarif réel 2026 après crédit d'impôt 50 % et aides CAF."
+    },
+    {
+     "url": "https://www.wizbii.com/company/yoopala/job/garde-d-enfants-babysitting-h-f-36017",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Yoopala: garde d'enfants en CDD, 12,31-14 EUR/h à Paris."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 30,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "STATUT NON REQUIS. Baptiste est salarié du particulier employeur (le parent déclare au CESU). Aucune immatriculation. Revenu net des cotisations; le revenu salarial est imposable. Horaires du soir compatibles avec le CDI.",
+   "first_test": "Créer un profil Yoopies/Bsit (gratuit côté candidat) et accepter 2 gardes en janvier pour mesurer le net/h.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "assistance-informatique-domicile-cesu",
+   "name": "Assistance informatique à domicile (seniors, particuliers) salarié ou en CESU",
+   "category": "services-locaux",
+   "description": "Dépannage, installation et formation informatique chez des particuliers: facturé 25-50 EUR/h aux clients; réduction/crédit d'impôt de 50 % pour eux; employeur = structure agréée ou client en CESU.",
+   "edge": "Dev/IT: compétences largement au-dessus du besoin; demande senior forte.",
+   "sources": [
+    {
+     "url": "https://www.capretraite.fr/blog/vos-droits/8-services-que-vous-pouvez-payer-en-toute-simplicite-avec-le-cesu/",
+     "kind": "site spécialisé",
+     "financial_interest": false,
+     "finding": "L'assistance informatique figure parmi les services payables au CESU."
+    },
+    {
+     "url": "https://www.paruvendu.fr/edito/combien-coute-un-service-a-domicile-prix-credit-d-impot-et-cout-reel-en-2026-i51338",
+     "kind": "média",
+     "financial_interest": false,
+     "finding": "Assistance informatique à domicile: 25 à 50 EUR/h en 2026."
+    },
+    {
+     "url": "https://ac-franchise.com/article/lassistance-informatique-une-prestation-appreciee-au-sein-du-reseau-de-services-a-la-personne",
+     "kind": "réseau de franchise",
+     "financial_interest": true,
+     "finding": "Prestation appréciée dans les réseaux de services à la personne."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 24,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "STATUT NON REQUIS. En CESU direct, Baptiste est salarié du client; pas d'immatriculation. Si Baptiste facture lui-même un tarif horaire hors CESU, le statut redevient nécessaire. Aucune offre salarié recensée en direct.",
+   "first_test": "Contacter 3 réseaux de services à la personne IDF (franchisés informatique) pour postes d'intervenant salarié à temps partiel.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "audiolivre-virtual-voice-romans",
+   "name": "Audiolivres de ses romans via voix virtuelles (KDP / Audible)",
+   "category": "edition",
+   "description": "KDP propose en bêta des audiolivres avec voix virtuelle (voix françaises disponibles) à partir d'ebooks éligibles; droits d'auteur sur les ventes.",
+   "edge": "Catalogue de romans existants: production sans effort. Mais ses romans n'ont pas encore généré de revenus: diagnostic obligatoire avant d'investir du temps.",
+   "sources": [
+    {
+     "url": "https://kdp.amazon.com/fr_FR/help/topic/GFAQU3LUEHCRB8KD",
+     "kind": "plateforme",
+     "financial_interest": true,
+     "finding": "Aide KDP: bêta sur invitation, ebooks éligibles, langues dont le français."
+    },
+    {
+     "url": "https://kdp.amazon.com/fr_FR/help/topic/GMPQGZAZJH6FF456",
+     "kind": "plateforme",
+     "financial_interest": true,
+     "finding": "Prix catalogue 3,99 à 14,99 USD; bêta pour distribution sur le site de vente américain."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 15,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT NON REQUIS. Droits d'auteur d'une œuvre déjà publiée: régime d'auteur (précompte/ affiliation éventuelle selon montants), pas de micro-entreprise nécessaire à ce stade. Conditions réelles non vérifiées (bêta US, invitation).",
+   "first_test": "Vérifier dans le tableau de bord KDP de Baptiste si l'option 'Audible virtual voice' est proposée pour un roman; sinon abandonner.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "concours-ecriture-dotes-appels-a-textes",
+   "name": "Concours de nouvelles dotés et appels à textes rémunérés (romans/SF)",
+   "category": "edition",
+   "description": "Concours de nouvelles avec dotation ou publication, appels à textes de revues SF; revenu de droits d'auteur ponctuel.",
+   "edge": "Plume de romancier; textes déjà écrits réutilisables.",
+   "sources": [
+    {
+     "url": "https://www.edithetnous.com/blog/appels-a-textes-le-reacteur",
+     "kind": "plateforme d'édition",
+     "financial_interest": true,
+     "finding": "Le Réacteur: lauréats reçoivent souvent prix, gratification, contrat ou résidence."
+    },
+    {
+     "url": "https://www.utopiales.org/app/uploads/2025/06/Utopiales2025-ReglementCCNouvelles-V3.pdf",
+     "kind": "règlement de concours",
+     "financial_interest": false,
+     "finding": "Concours SF réservé aux 8-18 ans: non éligible, illustre que beaucoup de concours sont fermés aux adultes."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 22,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "STATUT NON REQUIS. Dotation de concours: à déclarer (prix); aucun statut. Ne pas dépenser en frais d'inscription (risque d'arnaque à l'édition).",
+   "first_test": "Lister 5 concours adultes avec dotation en espèces et délai avant mars 2027.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "droits-salarie-non-reclames-fmd-pee",
+   "name": "Droits de salarié non réclamés (forfait mobilités durables, abondement PEE, remboursement Navigo, chèques)",
+   "category": "primes-indemnites",
+   "description": "Récupérer ce que l'employeur doit ou peut verser: forfait mobilités durables (jusqu'à 800 EUR/an exonérés), 50 % de l'abonnement transport, abondement épargne salariale, participation.",
+   "edge": "Quelques emails à son employeur; gain faible mais certain.",
+   "sources": [
+    {
+     "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/le-forfait-mobilites-durables",
+     "kind": "chambre consulaire",
+     "financial_interest": false,
+     "finding": "Forfait mobilités durables, plafond 800 EUR/an (700 sans abonnement)."
+    },
+    {
+     "url": "https://www.info.gouv.fr/actualite/le-forfait-mobilite-durable-encore-plus-encourage",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Forfait mobilité durable encouragé; exonérations fiscales et sociales."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 29,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "STATUT NON REQUIS. Avantages de salarié; en partie facultatifs pour l'employeur (FMD). Ne crée pas de nouveau revenu au sens +1000 EUR/mois.",
+   "first_test": "Demander aux RH la liste des primes/avantages disponibles et si le FMD est mis en place.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "location-lieu-tournage-shooting",
+   "name": "Location de son logement pour shootings/tournages (Giggster et équivalents)",
+   "category": "location-actifs",
+   "description": "Louer son appartement à l'heure pour shootings, podcasts, tournages: annonces à 57-195 EUR/h à Paris.",
+   "edge": "Dépend du bien (loft, appartement haussmannien, lumière); aucune compétence.",
+   "sources": [
+    {
+     "url": "https://giggster.com/fr/find/paris--fr/photo-studio",
+     "kind": "plateforme",
+     "financial_interest": true,
+     "finding": "Annonces Paris: 57 EUR/h pour 20 m2, 60 EUR/h haussmannien, moyenne affichée 195 EUR/h."
+    },
+    {
+     "url": "https://giggster.com/fr/listing/appartement-parisien-minimaliste-25-m-shooting-to",
+     "kind": "plateforme",
+     "financial_interest": true,
+     "finding": "Appartement habité, règles de maison par annonce."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 28,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "STATUT À VÉRIFIER. Une mise à disposition répétée de local peut relever de la location meublée (immatriculation) ou d'un revenu à déclarer; autorisation du bailleur/copropriété et assurance nécessaires. Dépend d'un bien dont on ne sait pas si Baptiste le possède.",
+   "first_test": "Ne rien lancer sans confirmation que Baptiste dispose d'un lieu photogénique; sinon classer.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "livre-technique-editeur-droits-auteur",
+   "name": "Livre technique FR chez un éditeur (Eyrolles, Dunod, ENI) en droits d'auteur",
+   "category": "edition",
+   "description": "Proposer un projet de livre IA/n8n/React à un éditeur informatique; revenu sous forme de droits d'auteur (pourcentage du prix HT).",
+   "edge": "Expertise Claude/n8n/React; mais délai long (6 mois de réponse).",
+   "sources": [
+    {
+     "url": "https://publiersonlivre.fr/publier-livre/publier-un-livre-chez-dunod/",
+     "kind": "guide",
+     "financial_interest": true,
+     "finding": "Dunod: descriptif, table des matières, chapitre témoin; 6 mois pour étudier."
+    },
+    {
+     "url": "https://www.d-booker.fr/GALERIE/public/doc-auteurs/FAQ.pdf",
+     "kind": "éditeur numérique",
+     "financial_interest": true,
+     "finding": "Droits d'auteur = pourcentage du prix de vente HT."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 20,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 365,
+   "legal_notes": "STATUT NON REQUIS. Droits d'auteur: régime des artistes-auteurs (précompte par l'éditeur). Taux non vérifiés.",
+   "first_test": "Envoyer un synopsis d'une page à 3 éditeurs (Eyrolles, Dunod, ENI) avec le thème 'IA et automatisation pour TPE'.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "animateur-atelier-numerique-enfants",
+   "name": "Animateur d'ateliers code/numérique pour enfants (CDD d'usage, mercredis et week-ends)",
+   "category": "emploi-salarie",
+   "description": "Ateliers pédagogiques en CDD d'usage (15 EUR brut/h à Paris) ou contrat d'engagement éducatif.",
+   "edge": "Dev capable d'animer Scratch/Python; ateliers du mercredi et du week-end.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/192BSDN",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Animateur d'ateliers pédagogiques Paris, CDD d'usage, 15 EUR brut/h."
+    },
+    {
+     "url": "https://www.associatheque.fr/fr/association-employeur/associations-animation.html",
+     "kind": "site spécialisé associations",
+     "financial_interest": false,
+     "finding": "Cadre de l'association employeur."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "STATUT NON REQUIS. Salarié de l'association/structure; BAFA pas toujours exigé pour ateliers pédagogiques; vérifier. Mercredis incompatibles avec CDI temps plein: viser week-ends.",
+   "first_test": "Postuler à 5 structures d'ateliers code (Magic Makers, associations) pour le S2 2027.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "arbitre-amateur-indemnites",
+   "name": "Arbitre amateur (football/handball) : indemnités de match et de déplacement",
+   "category": "primes-indemnites",
+   "description": "Désignations le week-end par le district; indemnité de match et de déplacement (48,50 EUR de déplacement cité en IDF).",
+   "edge": "Disponible week-ends; formation de base nécessaire.",
+   "sources": [
+    {
+     "url": "https://paris-idf.fff.fr/wp-content/uploads/sites/19/bsk-pdf-manager/e1bbcaa5fbb4684579bfc28db41eff61.pdf",
+     "kind": "fédération",
+     "financial_interest": false,
+     "finding": "Ligue Paris-IDF: indemnité de déplacement 48,50 EUR (saison 2024/2025); formation de base DTA obligatoire."
+    },
+    {
+     "url": "https://districtvaldemarne.fff.fr/wp-content/uploads/sites/99/2024/09/2024-2025-ANNEXE-FINANCIER-definitif.pdf",
+     "kind": "fédération",
+     "financial_interest": false,
+     "finding": "Annexe financière du district Val-de-Marne 2024/2025."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 23,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "STATUT NON REQUIS. Indemnités fédérales; régime social/fiscal non vérifié (tolérance d'exonération des indemnités sportives au-delà de seuils). Barème par match non lu.",
+   "first_test": "Consulter le barème d'indemnité du district d'IDF et le calendrier de la prochaine formation d'arbitre.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "wms-reflex-consultant-logistique",
+   "name": "Consultant WMS (Reflex/Hardis, SAP EWM) freelance pour entrepôts IDF",
+   "category": "freelance-logistique",
+   "description": "Missions de support et paramétrage WMS en entrepôt de distribution IDF; mission Reflex à Tremblay-en-France publiée le 07/08/2026, 6 mois renouvelables.",
+   "edge": "Expérience logistique + profil technique API; très rare chez les devs.",
+   "sources": [
+    {
+     "url": "https://www.free-work.com/en-gb/tech-it/job-mission/assistant-project-manager/consultant-chef-de-projet-reflex",
+     "kind": "job board freelance",
+     "financial_interest": true,
+     "finding": "Consultant Reflex WMS, Tremblay-en-France, 6 mois renouvelables, présence sur site, TJM selon profil."
+    },
+    {
+     "url": "https://www.freelancermap.de/projekt/warehouse-management-consultant-m-f-03515",
+     "kind": "job board freelance",
+     "financial_interest": true,
+     "finding": "Missions warehouse management/SAP EWM nombreuses en Europe."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 5,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 24,
+   "est_monthly_eur": 2500,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Facturation à une entreprise: micro-entreprise, société ou portage (voir piste portage). Les missions à temps plein sur site sont incompatibles avec un CDI: à n'envisager qu'après changement de situation.",
+   "first_test": "Ne pas lancer: incompatible avec le CDI; garder comme repère de TJM pour le portage.",
+   "status": "parked",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "formateur-ia-generative-entreprise-opco",
+   "name": "Formateur IA générative en sous-traitance d'organismes Qualiopi (financement OPCO)",
+   "category": "formation",
+   "description": "Animer des journées de formation IA/n8n financées par les OPCO pour le compte d'un organisme certifié (intra 1 500-3 500 EUR HT/jour côté client).",
+   "edge": "Dev + usage Claude; marché porteur; Baptiste n'a pas de Qualiopi, donc sous-traitance.",
+   "sources": [
+    {
+     "url": "https://www.the-intelligence-academy.com/formations/tarif-formation-ia-entreprise",
+     "kind": "organisme de formation",
+     "financial_interest": true,
+     "finding": "Journée IA en intra entre 1 500 et 3 500 EUR HT."
+    },
+    {
+     "url": "https://comparateur-ia.com/ai-training/",
+     "kind": "comparateur",
+     "financial_interest": true,
+     "finding": "Tarifs inter 600-1 200 EUR/personne pour 1-3 jours (juin 2026)."
+    },
+    {
+     "url": "https://www.codeur.com/formateur/tarif",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "TJM moyen formateur: 175 EUR (août 2026)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 4,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 1000,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Facturer un organisme = micro-entreprise ou portage; l'organisme client porte Qualiopi. Journée en semaine incompatible avec le CDI.",
+   "first_test": "Envoyer une proposition de module à 5 organismes IDF pour des sessions un samedi.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "audit-accessibilite-rgaa-eaa",
+   "name": "Audits d'accessibilité numérique RGAA / EAA pour sites e-commerce et TPE",
+   "category": "services-tpe",
+   "description": "Audit manuel selon 106 critères RGAA: 2 000 à 5 000 EUR HT, ou 350 EUR/jour affiché sur Malt; demande poussée par l'EAA (28 juin 2025).",
+   "edge": "Dev front React: aptitude à corriger en plus d'auditer.",
+   "sources": [
+    {
+     "url": "https://sk-web.fr/article/prix-audit-rgaa-2026",
+     "kind": "consultant",
+     "financial_interest": true,
+     "finding": "Fourchette 2 000-5 000 EUR HT; deux devis pour le même site varient du simple au triple."
+    },
+    {
+     "url": "https://lefreelance.fr/articles/accessibilite-numerique-freelance-rgaa/",
+     "kind": "guide",
+     "financial_interest": true,
+     "finding": "Opportunité sérieuse mais risque de promettre plus que l'audit ne démontre."
+    },
+    {
+     "url": "https://www.codeur.com/projects/493113-audit-rgaa-d-un-site-web",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Demandes d'audit RGAA publiées sur Codeur."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 26,
+   "est_monthly_eur": 700,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Prestation facturée: micro-entreprise requise. Non vérifié: calendrier des sanctions EAA.",
+   "first_test": "Documenter 10 sites FR pour leur conformité (checklist rapide) et proposer un audit flash.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "uefn-roblox-createur-jeu",
+   "name": "Créateur de jeu UEFN (Fortnite) / Roblox : paiements à l'engagement",
+   "category": "contenu",
+   "description": "Epic a payé plus de 1 milliard USD aux créateurs UEFN depuis 2023; Roblox: 1 à 1,5 milliard USD de paiements en 2025. Gains très concentrés.",
+   "edge": "Dev capable de Verse/Lua; peu d'heures après la sortie.",
+   "sources": [
+    {
+     "url": "https://www.tubefilter.com/2026/06/17/epic-games-unreal-editor-for-fortnite-creator-payouts/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Epic a payé plus de 1 milliard USD aux créateurs."
+    },
+    {
+     "url": "https://80.lv/articles/epic-games-has-paid-out-over-usd1-billion-to-indie-creators-through-unreal-editor-for-fortnite/",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Paiements depuis le lancement; ventes in-island depuis janvier 2026."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 2
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Revenus de plateforme récurrents: déclaration et immatriculation dès régularité; aucune donnée sur les gains individuels typiques en Europe.",
+   "first_test": "Ne pas lancer avant d'avoir trouvé la distribution des gains par créateur (médiane).",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "shopify-app-store-app-niche",
+   "name": "Application Shopify de niche publiée sur l'App Store (revenu récurrent)",
+   "category": "micro-saas",
+   "description": "L'App Store applique 0 % de partage sur le premier million USD de revenus cumulés, puis 15 %.",
+   "edge": "React/TS + Shopify CLI; niche logistique (étiquettes, suivi colis).",
+   "sources": [
+    {
+     "url": "https://shopify.dev/docs/apps/launch/distribution/revenue-share",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "0 % sur le premier million USD, puis 15 %, calculé sur le revenu brut cumulé."
+    },
+    {
+     "url": "https://www.businessinsider.nl/shopify-rolled-back-a-lifeline-it-extended-to-app-developers-during-the-pandemic",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Ancien régime annuel durci par Shopify."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 400,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Revenus récurrents de publication d'application: immatriculation dès régularité.",
+   "first_test": "Lister 10 apps logistiques de l'App Store avec avis/prix pour évaluer la saturation.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "formateur-bootcamp-dev-soirs-weekends",
+   "name": "Formateur/teaching assistant en bootcamp dev (Le Wagon, Wild Code School), formats soirs et week-ends",
+   "category": "formation",
+   "description": "Bootcamps recrutent des formateurs freelance: Le Wagon AI Product Builder à 300 EUR/jour, Wild Code School 350-400 EUR/jour.",
+   "edge": "Dev React/Python + pédagogie; formats temps partiel du soir existent.",
+   "sources": [
+    {
+     "url": "https://www.collective.work/jobs/fr/ai-product-builder-specialist-teacher-an0q",
+     "kind": "job board freelance",
+     "financial_interest": true,
+     "finding": "Le Wagon: AI Product Builder specialist teacher, taux journalier 300."
+    },
+    {
+     "url": "https://lewagon.teamtailor.com/departments/teaching-teaching-assistants",
+     "kind": "employeur",
+     "financial_interest": true,
+     "finding": "Département teaching assistants."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Facturation freelance (le Wagon: 'Freelance'): statut requis.",
+   "first_test": "Postuler pour 1 cohorte temps partiel (soir) au S2 2027.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "conseil-logistique-ecommerce-3pl",
+   "name": "Conseil logistique e-commerce (choix de prestataire 3PL, cahier des charges, audit de flux)",
+   "category": "freelance-logistique",
+   "description": "Aide aux e-commerçants à choisir un logisticien et rédiger un cahier des charges; TJM affiché 520 EUR/jour sur Malt.",
+   "edge": "Expérience logistique réelle + outils d'automatisation.",
+   "sources": [
+    {
+     "url": "https://www.malt.fr/profile/davidagez",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Consultant supply chain e-commerce 520 EUR/jour."
+    },
+    {
+     "url": "https://www.bigblue.co/fr/blog/choisir-prestataire-logistique-ecommerce",
+     "kind": "éditeur 3PL",
+     "financial_interest": true,
+     "finding": "Critères de choix d'un prestataire logistique e-commerce 2026."
+    },
+    {
+     "url": "https://hackceleration.com/fr/labs/comment/externaliser-sa-logistique",
+     "kind": "média",
+     "financial_interest": false,
+     "finding": "Méthode d'externalisation logistique."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 800,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "STATUT REQUIS (micro-entreprise ou portage). Prestation de conseil: micro-entreprise requise (ou portage).",
+   "first_test": "Publier un audit-type de 1 page et le proposer à 10 boutiques Shopify FR.",
+   "status": "scored",
+   "updated": "2026-12-13"
+  }
+ ],
+ "updates_existing": [
+  {
+   "id": "zindi-concours-data",
+   "new_sources": [
+    {
+     "url": "https://arcprize.org/competitions/2026",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: ARC Prize 2026 terminé (prix listés ~850 500 USD, hébergé Kaggle); les appels 2027 sont à surveiller."
+    }
+   ],
+   "suggested_scores": {
+    "time_to_first_euro": 1
+   },
+   "note": "Les gros concours IA (ARC Prize 2026) sont clos; rester sur veille. Pas de nouvelle piste séparée (variante)."
+  },
+  {
+   "id": "essais-cliniques-volontaire-sain",
+   "new_sources": [
+    {
+     "url": "https://www.paris-friendly.fr/Gagnez-argent-test-produits-beaute-Cosmetest.html",
+     "kind": "site de bons plans",
+     "financial_interest": false,
+     "finding": "Cosmetest (Paris 2e): indemnités de 15 à 150 EUR par étude, non imposables selon le site."
+    },
+    {
+     "url": "https://www.sante.fr/node/7561111",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Indemnités d'essai clinique plafonnées à 6 000 EUR par période de 12 mois."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Tests cosmétiques indemnisés (Cosmetest, Intertek Paris 13e) = même régime; à traiter dans cette piste."
+  },
+  {
+   "id": "formateur-logistique-vacataire",
+   "new_sources": [
+    {
+     "url": "https://www.univ-lorraine.fr/travailler-a-l-ul/wp-content/uploads/sites/13/2026/06/quelques-rappels-reglementaires.pdf",
+     "kind": "document université",
+     "financial_interest": false,
+     "finding": "Taux vacataire 2026: TD 43,50 EUR brut, TP 29 EUR, CM 65,22 EUR."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Taux de référence des vacations universitaires; voir aussi la nouvelle piste vacataire-enseignement-superieur-cev."
+  },
+  {
+   "id": "insee-enqueteur",
+   "new_sources": [
+    {
+     "url": "https://fr.indeed.com/cmp/Ipsos/salaries",
+     "kind": "agrégateur",
+     "financial_interest": true,
+     "finding": "Enquêteurs privés (Ipsos): 12,60-14,16 EUR/h en CDD d'usage, week-ends possibles."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Voir nouvelle piste enqueteur-telephonique-vacations-instituts (instituts privés)."
+  },
+  {
+   "id": "side-weekend-logistics",
+   "new_sources": [
+    {
+     "url": "https://www.wizbii.com/company/rgis/job/inventoriste-auditeur-en-inventaire-h-f-91",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Inventoriste RGIS en CDD temps partiel, 12,31 EUR/h, soirs."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Alternative salariée aux soirs: voir inventoriste-soir-rgis."
+  },
+  {
+   "id": "superprof-code",
+   "new_sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/4585161",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Complétude, Épinay-sur-Seine: cours informatique/programmation adulte 31,69-40,09 EUR brut/h, CDD."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/6212527",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Complétude, Orléans: niveau supérieur 27,42 EUR brut/h."
+    },
+    {
+     "url": "https://fr.indeed.com/cmp/Anacours/salaries",
+     "kind": "agrégateur",
+     "financial_interest": true,
+     "finding": "Anacours: 1 700 à 3 978 EUR/mois selon poste."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Fusion directeur 13/12 : doublon de la voie salariée d'agence déjà benchmarkée le 12/12 (aucune offre salariée en informatique) ; score inchangé."
+  }
+ ]
+}
