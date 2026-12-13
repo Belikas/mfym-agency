@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-12T07:48:00+01:00",
-   "last_result": "superprof-code vérifiée : faisable sans statut (agence salariante/CESU) mais 27 -> 23/45 ; benchmarks/cours-particuliers-sans-statut.md",
+   "last_run": "2026-12-13T07:44:00+01:00",
+   "last_result": "Primes bancaires revérifiées : Fortuneo 250 € (demande avant 20/12), BoursoBank 180 € sans date ; A-09 envoyée.",
    "current_task": ""
   },
   {

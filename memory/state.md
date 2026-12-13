@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 12/12/2026 07:55
+# État de l'agence — mis à jour le 13/12/2026 07:50
+
+**13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 
 **12/12 : rien de Baptiste.** superprof-code revérifiée : faisable **sans micro-entreprise** (salarié d'agence Acadomia/Anacours/Complétude 16,5-19 € net/h, ou CESU), mais visio sans crédit d'impôt, aucune offre salariée en informatique (maths/NSI seulement), ~250 €/mois → **27 → 23/45**, non lancée (`benchmarks/cours-particuliers-sans-statut.md`). Pas de nouvelle demande : une seule à la fois.
 
@@ -43,7 +45,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 ## Priorités
 1. **exp-02 ComeUp** — la mieux notée (30/45, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).
 2. **exp-03 Gumroad logistique** — publiable techniquement depuis le 23/11 (FR + EN, critique `publiable=true`). Diffusion prête : post pour community.n8n.io (« Help me Build my Workflow ») validé par le critique en 3 passes le 24/11 (`memory/drafts/post-n8n-community-exp03.md`). Bloque sur **A-04** et la création par Baptiste d'un compte community.n8n.io (gratuit). T-06 (règles Reddit) devenu secondaire. Plan de mesure : le seuil (≥30 inscrits) n'est pas mesurable sans une capture hebdo du tableau de bord Gumroad → à greffer sur T-02 le jour de la publication.
-3. **exp-04 primes bancaires** — bloqué sur A-05. One-off qui finance le budget, pas une route vers l'objectif.
+3. **exp-04 primes bancaires** — bloqué sur A-09 (13/12). One-off qui finance le budget, pas une route vers l'objectif.
 
 ## Tests (1 running, 3 bloqués, 1 prêt, 1 tué) — au 06/12
 | id | statut | kill date | bloqué par |
@@ -52,16 +54,17 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | exp-06-vente-affaires | running (lancé 30/11), J+8 sans photos | 21/12 | T-08 (photos des objets) |
 | exp-02-comeup-gigs | blocked (prêt à publier) | 20/12 | A-07 |
 | exp-03-skills-gumroad | blocked (prêt à publier) | 20/12 | A-04 + compte community.n8n.io |
-| exp-04-primes-bancaires | blocked | 31/01 | A-05 |
+| exp-04-primes-bancaires | blocked | 31/01 | A-09 |
 | exp-05-cashback | ready (repli) | 30/12 | non envoyé |
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr **rétrogradée 29/45 le 05/12** (confiance low, ~8 €/mois, Quoty probablement fermée ; `benchmarks/shopmium-quoty-odr.md`, brouillon `drafts/exp-07-...json`). Repli faible : à re-trancher à l'hebdo 06/12 face aux autres 29-31 `scored`. Extension Chrome parquée le 29/11.
 
-## En attente de Baptiste (2 approbations + 1 tâche)
+## En attente de Baptiste (3 approbations + 1 tâche)
+- **A-09** (13/12) : ouvrir Fortuneo avant le 20/12, sinon BoursoBank. 0 €.
 - **A-08** (09/12) : candidater agent recenseur 2027, limite Sartrouville 31/12.
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, sites vitrines, GBP, Codeur.com, fiches-produits-ia.
 - **T-08** (40 min, 30/11) : photos de 6-10 objets à vendre (exp-06).
-- En sommeil : A-04 (Gumroad gratuit, pas-à-pas `drafts/pas-a-pas-A-04-gumroad.md`), A-05 (Fortuneo, expire 31/12), T-06, T-07, T-01. Test TikTok « 500 abonnés » proposé en chat le 04/12, sans réponse.
+- En sommeil : A-04 (Gumroad gratuit, pas-à-pas `drafts/pas-a-pas-A-04-gumroad.md`), A-05 (remplacée par A-09), T-06, T-07, T-01. Test TikTok « 500 abonnés » proposé en chat le 04/12, sans réponse.
 
 ## Technique
 - Runs : MFYM-quotidien 07:30 (opus) / 13:00 / 19:00 (sonnet, **sautés `skipped_idle` si `scripts/nothing_new.py` ne trouve rien depuis le 03/12**), hebdo dim. 10:00, digest 20:30, backup 03:00, heartbeat 5 min. Tâches en S4U.

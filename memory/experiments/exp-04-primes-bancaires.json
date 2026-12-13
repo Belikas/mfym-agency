@@ -11,12 +11,16 @@
  "kill_date": "2027-01-31",
  "status": "blocked",
  "blocked_on": [
-  "A-05 : ouverture du compte (engagement contractuel au nom de Baptiste)"
+  "A-09 : ouverture du compte (Fortuneo avant 20/12, sinon BoursoBank)"
  ],
  "results": [
   {
    "date": "2026-11-23",
    "note": "Lance sur la base de memory/benchmarks/primes-bancaires.md (verification en source primaire, pages officielles reellement ouvertes). Fortuneo retenu plutot que les montants plus eleves : BforBank 330 EUR ferme le 09/12 avec une clause de reprise du compte courant non documentee, et Hello bank! 330 EUR est invérifiable (403 sur tout le domaine) avec 200 EUR en bon d'achat plutot qu'en cash. BoursoBank (180 EUR) garde en 2e et cumulable. Offres mortes retirees du radar : Orange Bank (licence retiree 15/12/2025), N26 (aucune offre FR en 2026), Ma French Bank (absorbee 07/2025), Helios (pas de prime, compte payant). CADRAGE HONNETE : c'est un one-off d'environ 250 EUR, pas un revenu recurrent -- ca ne rapproche pas de l'objectif de 1 000 EUR/mois, ca finance le budget et ca prouve que l'agence produit de l'argent. Zone grise assumee : la clause de reprise en cas de cloture anticipee n'est pas documentee sur les pages Fortuneo lues ; la pratique du secteur est 12 mois, donc on part du principe qu'il faut garder le compte un an. Fiscalite : imposable au bareme au-dela d'un abattement de 305 EUR de gains divers (abattement converge sur plusieurs sources mais non retrouve mot pour mot au BOFIP) -- a verifier avant declaration."
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Revérifié (chercheur) : FTNSEA 250 € toujours en ligne jusqu'au 31/12, ouverture ~15 j ouvrés -> demande avant le 20/12 ; reprise si compte/carte gardés <1 an. BoursoBank BBKOPE180 180 € actif sans date de fin, reprise si clôture <24 mois. Hello bank! et BforBank expirés. A-05 remplacée par A-09 (repli BoursoBank)."
   }
  ],
  "owner_agent": "directeur"

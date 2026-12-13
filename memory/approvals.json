@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:32:33+01:00",
+ "updated": "2026-12-13T07:33:31+01:00",
  "approvals": [
   {
    "id": "A-01",
@@ -61,7 +61,7 @@
    "created": "2026-11-23T08:30:00+01:00",
    "telegram_message_id": 19,
    "acted_on": true,
-   "acted_note": " | 06/12 (hebdo) : mise en sommeil (retirée du digest) pour ne laisser que A-07 + T-08. Toujours 'pending' : un oui reste pris en compte par le bot. Fortuneo expire le 31/12 : à reposer seule dès que A-07 ou T-08 a une réponse, au plus tard le 20/12."
+   "acted_note": " | 06/12 (hebdo) : mise en sommeil (retirée du digest) pour ne laisser que A-07 + T-08. Toujours 'pending' : un oui reste pris en compte par le bot. Fortuneo expire le 31/12 : à reposer seule dès que A-07 ou T-08 a une réponse, au plus tard le 20/12. | 13/12 : remplacée par A-09 (offre revérifiée, délai Fortuneo trop court pour attendre le 20/12, repli BoursoBank sans date)."
   },
   {
    "id": "A-06",
@@ -99,6 +99,16 @@
    "acted_on": false,
    "acted_note": "Si oui -> envoyer T-09 (steps du brouillon drafts/A-08-recenseur-brouillon.md 'Envoi 09/12' : commune + date limite, remplir drafts/lettre-agent-recenseur-2027.md, dépôt ; ~25 min). Si non -> piste agent-recenseur-2027 parked. Nuance à porter dans T-09 : l'offre Sartrouville demande aussi de la disponibilité en journée (la question ne le dit pas) ; la lettre assume soirs + samedis.",
    "digest_label": "agent recenseur 2027 oui/non (0 €, sans statut, ~600-1 500 € bruts, limite Sartrouville 31/12). Lettre déjà écrite, ~25 min pour toi."
+  },
+  {
+   "id": "A-09",
+   "question": "Prime bancaire 0 € : tu ouvres un compte en ligne cette semaine ? Fortuneo 250 € si demande faite avant le 20/12 (code FTNSEA), sinon BoursoBank 180 € (code BBKOPE180, sans date limite). Oui = je t'envoie le pas-à-pas (~40 min).",
+   "recommendation": "yes",
+   "reason": "Revérifié le 13/12 sur les pages officielles : Fortuneo FTNSEA toujours en ligne (160 € après 5 paiements carte Gold sous 90 j + 90 € mobilité, fin 31/12, ouverture ~15 jours ouvrés donc demande avant le 20/12). BoursoBank 180 € confirmé, sans date de fin. Comptes et cartes gratuits, pas besoin de déplacer ton salaire. À garder 1 an (Fortuneo) / 2 ans (BoursoBank) sinon la prime est reprise. One-off qui finance le budget, pas une route vers 1 000 €/mois. Remplace A-05. Détail : memory/benchmarks/primes-bancaires.md.",
+   "cost_eur": 0,
+   "status": "pending",
+   "created": "2026-12-13T07:45:00+01:00",
+   "telegram_message_id": 46
   }
  ]
 }

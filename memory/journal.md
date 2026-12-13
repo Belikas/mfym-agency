@@ -129,3 +129,6 @@ Benchmark (pages ouvertes) : ComeUp médiane ~330 € (leaders 186-421 avis), br
 
 ## 2026-12-11
 - Piste respondent-experts-b2b rétrogradée 27 → 25/45 (confiance low) après benchmark (`benchmarks/entretiens-experts-b2b.md`) : volume FR non prouvé, paiement surtout en cartes cadeaux, GLG exige l'accord écrit de l'employeur. Non lancée : aucune nouvelle demande à Baptiste tant que A-07/A-08/T-08 sont muettes.
+
+## 13/12/2026 — A-05 remplacée par A-09, envoyée maintenant
+Revérification : Fortuneo demande ~15 jours ouvrés pour ouvrir un compte, donc attendre le 20/12 pour reposer la question (plan de l'hebdo du 06/12) aurait fait rater l'offre. Exception assumée à la règle « une seule demande à la fois » : l'offre est datée, ne coûte rien et ne demande aucun statut. Repli BoursoBank 180 € (sans date) dans la même question, pour qu'un oui tardif serve encore.
