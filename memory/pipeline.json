@@ -1292,53 +1292,6 @@
    "updated": "2026-12-06"
   },
   {
-   "id": "portage-salarial-missions-dev-ia",
-   "name": "Portage salarial pour missions dev/IA/n8n (facturer sans micro-entreprise)",
-   "category": "salariat-plateforme",
-   "description": "Une société de portage signe le contrat avec le client, facture et salarie Baptiste (fiche de paie, cotisations, chômage). Permet des missions freelance (React, Python, n8n, Claude API, WMS) sans créer de micro-entreprise.",
-   "edge": "Profil dev + logistique rare, TJM 400-600 EUR; le portage évite la création de statut; mais ne sert que si une mission réelle est trouvée (Malt, Free-Work, réseau).",
-   "sources": [
-    {
-     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31620?profil=societe",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "Ouvert: salarié porté = Bac+2 ou 3 ans d'expérience, autonomie pour trouver ses clients; salaire brut mensuel minimum 2 517,13 EUR (junior/senior/forfait jours), réserve 10 % en CDI, mission max 36 mois; frais de gestion détaillés sur le compte d'activité."
-    },
-    {
-     "url": "https://www.justice.fr/fiche/portage-salarial",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "Fiche officielle confirmant le cadre légal (convention collective IDCC 3219, contrat CDD/CDI avec la société de portage)."
-    },
-    {
-     "url": "https://www.regie-portage.fr/portage-salarial/salaire-minimum/",
-     "kind": "éditeur du service",
-     "financial_interest": true,
-     "finding": "Seuil exprimé en % du PMSS (70-85 %), indemnité d'apport d'affaires 5 %."
-    }
-   ],
-   "confidence": "low",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 3,
-    "monthly_revenue": 4,
-    "startup_cost": 4,
-    "baptiste_hours": 2,
-    "automation": 2,
-    "risk": 3
-   },
-   "total": 27,
-   "est_monthly_eur": 1000,
-   "startup_cost_eur": 0,
-   "first_euro_days": 60,
-   "legal_notes": "STATUT NON REQUIS. Le salarié porté est salarié de la société de portage (service-public F31620). Points à vérifier avant tout engagement: (1) le salaire minimum 2 517 EUR s'entend temps plein, la proratisation pour une activité à temps partiel n'est pas documentée par la source ouverte; (2) clause d'exclusivité / autorisation de cumul dans le CDI de Baptiste et plafond de 48 h hebdomadaires; (3) frais de gestion 5-10 % typiques mais non vérifiés. Ne rien signer sans approbation de Baptiste.",
-   "first_test": "Demander 3 devis/simulations de portage (calcul net pour une mission fictive à 450 EUR/j, 8 j/mois) et vérifier la clause de cumul du CDI; ne lancer qu'avec une mission identifiée.",
-   "status": "scored",
-   "updated": "2026-12-13",
-   "rescore_note": "Hebdo 13/12 : 29 → 27 (contredit le constat du 24/11 (minimum conventionnel ~2 800-3 400 €/mois) ; proratisation pour un salarié à temps plein non documentée)."
-  },
-  {
    "id": "site-vitrine-artisans",
    "name": "Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress)",
    "category": "services-tpe",
@@ -3098,6 +3051,53 @@
    "first_test": "Postuler pour 1 cohorte temps partiel (soir) au S2 2027.",
    "status": "scored",
    "updated": "2026-12-13"
+  },
+  {
+   "id": "portage-salarial-missions-dev-ia",
+   "name": "Portage salarial pour missions dev/IA/n8n (facturer sans micro-entreprise)",
+   "category": "salariat-plateforme",
+   "description": "Une société de portage signe le contrat avec le client, facture et salarie Baptiste (fiche de paie, cotisations, chômage). Permet des missions freelance (React, Python, n8n, Claude API, WMS) sans créer de micro-entreprise.",
+   "edge": "Profil dev + logistique rare, TJM 400-600 EUR; le portage évite la création de statut; mais ne sert que si une mission réelle est trouvée (Malt, Free-Work, réseau).",
+   "sources": [
+    {
+     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31620?profil=societe",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ouvert: salarié porté = Bac+2 ou 3 ans d'expérience, autonomie pour trouver ses clients; salaire brut mensuel minimum 2 517,13 EUR (junior/senior/forfait jours), réserve 10 % en CDI, mission max 36 mois; frais de gestion détaillés sur le compte d'activité."
+    },
+    {
+     "url": "https://www.justice.fr/fiche/portage-salarial",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fiche officielle confirmant le cadre légal (convention collective IDCC 3219, contrat CDD/CDI avec la société de portage)."
+    },
+    {
+     "url": "https://www.regie-portage.fr/portage-salarial/salaire-minimum/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Seuil exprimé en % du PMSS (70-85 %), indemnité d'apport d'affaires 5 %."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 4,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 1000,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "STATUT NON REQUIS. Le salarié porté est salarié de la société de portage (service-public F31620). Points à vérifier avant tout engagement: (1) le salaire minimum 2 517 EUR s'entend temps plein, la proratisation pour une activité à temps partiel n'est pas documentée par la source ouverte; (2) clause d'exclusivité / autorisation de cumul dans le CDI de Baptiste et plafond de 48 h hebdomadaires; (3) frais de gestion 5-10 % typiques mais non vérifiés. Ne rien signer sans approbation de Baptiste.",
+   "first_test": "Demander 3 devis/simulations de portage (calcul net pour une mission fictive à 450 EUR/j, 8 j/mois) et vérifier la clause de cumul du CDI; ne lancer qu'avec une mission identifiée.",
+   "status": "scored",
+   "updated": "2026-12-13",
+   "rescore_note": "Hebdo 13/12 : 29 → 24. benchmarks/portage-salarial-cdi.md : plancher proratisé au jour (l'écart du 24/11 était faux), cumul CDI licite sans clause d'exclusivité, mais net ~45-55 % du CA (vs ~75 % en micro-entreprise), aucune mission soir/week-end prouvée. Moins bon que la micro-entreprise : ne remplace pas A-07."
   },
   {
    "id": "cartes-voeux-numeriques-fr",

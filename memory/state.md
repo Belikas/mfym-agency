@@ -1,6 +1,6 @@
-# État de l'agence — mis à jour le 13/12/2026 10:40
+# État de l'agence — mis à jour le 13/12/2026 10:25
 
-**Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial en vérification (`benchmarks/portage-salarial-cdi.md`) : seule route possible vers 1 000 €/mois sans A-07.
+**Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 
@@ -30,7 +30,7 @@ Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque 
 Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont fermées, la micro-entreprise est la seule porte — et elle est quasi gratuite.
 - **Aucune exonération pour vente occasionnelle** : pas de seuil chiffré, critère qualitatif (« profession habituelle », C. com. L121-1). Les chiffres qui circulent sont d'une autre nature : 305 € = seuil d'imposition, 2 000 €/30 transactions = dispense de *reporting* de la plateforme. Défaut d'immatriculation au RNE = délit, 7 500 € (L123-38-1), requalifiable en travail dissimulé (3 ans / 45 000 €, redressement +35 %).
 - **ComeUp autorise un vendeur particulier sans statut** (CGU art. 7.12.1, FAQ « aucun statut n'est imposé ») et édite le document de vente à sa place. Mais c'est la barrière de la **plateforme**, pas celle de la loi — ne pas reconfondre les deux.
-- **Codeur.com** : CGU exigent un statut → parkée. **CAE** (Coopaname, Oxalis, Smart) : fermée, le CAPE exclut les salariés à temps plein. **Portage salarial** : minimum conventionnel ~2 800-3 400 €/mois → inutilisable.
+- **Codeur.com** : CGU exigent un statut → parkée. **CAE** (Coopaname, Oxalis, Smart) : fermée, le CAPE exclut les salariés à temps plein. **Portage salarial** : légal en cumul (plancher proratisé au jour, revu le 13/12) mais net ~50 % du CA → moins bon que la micro.
 - **Micro-entreprise, vrai coût** : création gratuite (guichet INPI), **0 € de cotisations à CA nul** (déclaration « néant » obligatoire, 60,10 € par oubli), CFE exonérée 1re année puis si CA N-2 > 5 000 €, cumul CDI autorisé, paie et couverture santé inchangées, fermeture 30 jours. Baptiste n'a jamais refusé : « on la crée quand ce sera indispensable » — c'est maintenant. → **A-07**.
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
