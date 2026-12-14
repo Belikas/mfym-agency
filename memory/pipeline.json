@@ -377,25 +377,25 @@
      "finding": "Yoopala: garde d'enfants en CDD, 12,31-14 EUR/h à Paris."
     }
    ],
-   "confidence": "med",
-   "evidenced": true,
+   "confidence": "low",
+   "evidenced": false,
    "scores": {
-    "time_to_first_euro": 4,
-    "evidence": 4,
+    "time_to_first_euro": 3,
+    "evidence": 3,
     "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 1,
     "automation": 1,
-    "risk": 5
+    "risk": 4
    },
-   "total": 30,
-   "est_monthly_eur": 350,
+   "total": 25,
+   "est_monthly_eur": 150,
    "startup_cost_eur": 0,
-   "first_euro_days": 14,
-   "legal_notes": "STATUT NON REQUIS. Baptiste est salarié du particulier employeur (le parent déclare au CESU). Aucune immatriculation. Revenu net des cotisations; le revenu salarial est imposable. Horaires du soir compatibles avec le CDI.",
+   "first_euro_days": 28,
+   "legal_notes": "STATUT NON REQUIS. Baptiste est salarié du particulier employeur (le parent déclare au CESU). Aucune immatriculation. Revenu net des cotisations; le revenu salarial est imposable. Horaires du soir compatibles avec le CDI. | 14/12 revérifié : benchmarks/babysitting-cesu-idf.md",
    "first_test": "Créer un profil Yoopies/Bsit (gratuit côté candidat) et accepter 2 gardes en janvier pour mesurer le net/h.",
    "status": "scored",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "id": "shopmium-quoty-odr",
@@ -616,25 +616,25 @@
      "finding": "Cosmetest (Paris 2e): indemnités de 15 à 150 EUR par étude, non imposables selon le site."
     }
    ],
-   "confidence": "med",
-   "evidenced": true,
+   "confidence": "low",
+   "evidenced": false,
    "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 4,
-    "monthly_revenue": 3,
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 3,
     "automation": 1,
-    "risk": 3
+    "risk": 2
    },
-   "total": 29,
-   "est_monthly_eur": 400,
+   "total": 21,
+   "est_monthly_eur": 200,
    "startup_cost_eur": 0,
-   "first_euro_days": 30,
-   "legal_notes": "Micro-entreprise NON requise : indemnité de participation (ni salaire ni honoraire) plafonnée à 6 000 €/12 mois ; traitement fiscal exact à confirmer (non vérifié sur page officielle). Compatible CDI mais séjours de 2 à 10 jours : à poser en congés.",
+   "first_euro_days": 60,
+   "legal_notes": "Micro-entreprise NON requise : indemnité de participation (ni salaire ni honoraire) plafonnée à 6 000 €/12 mois ; traitement fiscal exact à confirmer (non vérifié sur page officielle). Compatible CDI mais séjours de 2 à 10 jours : à poser en congés. | 14/12 revérifié : benchmarks/essais-cliniques-volontaire-sain-idf.md (fiscalité inconnue, aucune étude IDF lue)",
    "first_test": "Inscription sur 2 sites de recrutement de centres ; objectif : 1 pré-sélection en 3 semaines. Risque santé : lire le consentement, refuser les essais invasifs.",
    "status": "scored",
-   "updated": "2026-11-29"
+   "updated": "2026-12-14"
   },
   {
    "id": "chambre-meublee-residence",
@@ -702,25 +702,25 @@
      "finding": "RGIS: CDD 2 à 6 mois, 15-20 h/sem, 12,31 EUR brut/h, 3 inventaires minimum par semaine, paie tous les 15 jours; week-end divergent selon offres."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": false,
    "scores": {
-    "time_to_first_euro": 4,
-    "evidence": 4,
-    "monthly_revenue": 3,
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 1,
     "automation": 1,
-    "risk": 3
+    "risk": 2
    },
-   "total": 29,
-   "est_monthly_eur": 600,
+   "total": 23,
+   "est_monthly_eur": 450,
    "startup_cost_eur": 0,
-   "first_euro_days": 21,
-   "legal_notes": "STATUT NON REQUIS. Salarié en CDD à temps partiel. Le cumul avec le CDI exige de vérifier la clause d'exclusivité et le plafond de 48 h hebdomadaires / 10 h par jour / repos de 11 h. Fatigue élevée (soir/nuit après journée de travail): faisabilité à tester réellement.",
+   "first_euro_days": 35,
+   "legal_notes": "STATUT NON REQUIS. Salarié en CDD à temps partiel. Le cumul avec le CDI exige de vérifier la clause d'exclusivité et le plafond de 48 h hebdomadaires / 10 h par jour / repos de 11 h. Fatigue élevée (soir/nuit après journée de travail): faisabilité à tester réellement. | 14/12 revérifié : benchmarks/inventoriste-soir-idf.md",
    "first_test": "Postuler à 3 agences IDF (RGIS, Reflex inventaires, intérim) en précisant disponibilité soirs + samedis; faire 1 inventaire pour mesurer net/heure.",
    "status": "scored",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "id": "prime-cooptation-employeur-et-plateformes",

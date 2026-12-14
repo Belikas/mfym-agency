@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 13/12/2026 10:25
+# État de l'agence — mis à jour le 14/12/2026 08:05
+
+**14/12 : rien de Baptiste.** Revérifié les 3 meilleures `scored` sans statut (règle des 7 j) : babysitting-cesu 30→25, inventoriste-soir 29→23, essais-cliniques 29→21 (benchmarks du jour). Aucun exp-09, aucune nouvelle demande. Prochaines kill dates : exp-02/03 le 20/12, exp-06 le 21/12. Fortuneo (A-09) : demande avant le 20/12.
 
 **Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
@@ -36,7 +38,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
 ## Revue hebdo 13/12
-- Pipeline : 131 pistes (+30, 14 catégories, 9 types de sources). Top sans statut : primes-bancaires 33, vente-affaires 34 (test), babysitting-cesu 30, inventoriste-soir 29. Détail : `memory/drafts/recherche-hebdo-2026-12-13.json`. Fusion : `python scripts/merge_research.py <fichier>`.
+- Pipeline : 131 pistes (+30, 14 catégories, 9 types de sources). Top sans statut : primes-bancaires 33, vente-affaires 34 (test) ; babysitting 25, inventoriste 23, essais cliniques 21 après benchmark du 14/12. Détail : `memory/drafts/recherche-hebdo-2026-12-13.json`. Fusion : `python scripts/merge_research.py <fichier>`.
 - Équipe inchangée (chercheur très actif ; rédacteur/critique 1 livrable ; atelier en attente d'A-07). Heures Baptiste : 0 h livrée du 07 au 13/12 vs 30 h ; ouvert ~1,75 h.
 
 ## Priorités
