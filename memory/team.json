@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-14T08:05:00+01:00",
-   "last_result": "14/12 : 3 benchmarks (babysitting 30→25, inventoriste 29→23, essais cliniques 29→21), tous écrits",
+   "last_run": "2026-12-15T07:40:00+01:00",
+   "last_result": "15/12 : chambre-meublee-residence et droits-salarie revérifiées, 29/45 chacune (logement inconnu ; vérification fiche de paie 0-45 EUR one-off). Benchmarks écrits.",
    "current_task": ""
   },
   {

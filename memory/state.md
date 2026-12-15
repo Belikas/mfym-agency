@@ -1,12 +1,12 @@
-# État de l'agence — mis à jour le 14/12/2026 08:05
+# État de l'agence — mis à jour le 15/12/2026 07:45
+
+**15/12 : rien de Baptiste.** Revérifiées (règle des 7 j) : chambre-meublee-residence 29/45 (exonération IdF 215 €/m²/an mais **fin au 31/12/2026**, marché 550-760 €/mois en petite couronne = LMNP micro-BIC ~400 €/mois ; bloquée sur le logement de Baptiste, inconnu) et droits-salarie 29/45 (0-45 €/mois one-off, simple vérif fiche de paie). Aucune nouvelle demande (une seule à la fois). À poser en chat seulement : « as-tu une chambre libre (propriétaire ou bail autorisant la sous-location) ? ». Benchmarks : `chambre-meublee-residence.md`, `droits-salarie-non-reclames.md`.
 
 **14/12 : rien de Baptiste.** Revérifié les 3 meilleures `scored` sans statut (règle des 7 j) : babysitting-cesu 30→25, inventoriste-soir 29→23, essais-cliniques 29→21 (benchmarks du jour). Aucun exp-09, aucune nouvelle demande. Prochaines kill dates : exp-02/03 le 20/12, exp-06 le 21/12. Fortuneo (A-09) : demande avant le 20/12.
 
 **Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
-
-**12/12 : rien de Baptiste.** superprof-code revérifiée : faisable **sans micro-entreprise** (salarié d'agence Acadomia/Anacours/Complétude 16,5-19 € net/h, ou CESU), mais visio sans crédit d'impôt, aucune offre salariée en informatique (maths/NSI seulement), ~250 €/mois → **27 → 23/45**, non lancée (`benchmarks/cours-particuliers-sans-statut.md`). Pas de nouvelle demande : une seule à la fois.
 
 **10-11/12 : rien de Baptiste.** Entretiens d'experts B2B 27 → 25/45 (`benchmarks/entretiens-experts-b2b.md`) ; site-vitrine-artisans saturée 31 → 27/45, exp-08 en brouillon, part seulement sur oui à A-07. exp-06 : fenêtre « payé avant Noël » perdue.
 

@@ -640,26 +640,32 @@
    "id": "chambre-meublee-residence",
    "name": "Louer une chambre meublée dans sa résidence principale",
    "category": "location-actifs",
-   "description": "Louer une chambre : revenus exonérés d'impôt si le loyer reste sous le plafond au m² (IdF ~213 €/m²/an en 2025, soit ~213 €/mois pour 12 m²) ; dispositif signalé comme s'éteignant fin 2026.",
-   "edge": "Dépend de la situation de logement de Baptiste (propriétaire ou bail autorisant) : à vérifier avant tout.",
+   "description": "Louer une chambre dans sa résidence principale : exonéré d'impôt si loyer <= 215 €/m²/an en IdF en 2026 (~215 €/mois pour 12 m²), dispositif annoncé jusqu'au 31/12/2026 ; au loyer de marché (550-760 € petite couronne) = LMNP micro-BIC, net ~400 €/mois.",
+   "edge": "Dépend du logement de Baptiste (propriétaire, ou bail autorisant par écrit) : bloquant. Voir memory/benchmarks/chambre-meublee-residence.md",
    "sources": [
     {
-     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744?lang=fr",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744",
      "kind": "officiel",
      "financial_interest": false,
-     "finding": "Fiche officielle sur l'impôt des revenus d'une location meublée (non ouverte, vue en résultat de recherche)."
-    },
-    {
-     "url": "https://www.pap.fr/bailleur/location-vide-meuble/quand-la-location-meublee-est-elle-exoneree-d-impot/a12159",
-     "kind": "presse",
-     "financial_interest": true,
-     "finding": "Exonération sous plafond de loyer (213 €/m² IdF 2025) ; page 403 à l'ouverture, contenu vu via résumé de recherche."
+     "finding": "Plafond 215 EUR/m2/an IdF en 2026 (213 en 2025) ; pièce = résidence principale du locataire ; dispositif ouvert jusqu'au 31/12/2026."
     },
     {
      "url": "https://www.legifiscal.fr/placements/immobilier/investissements-locatifs/locations-en-meuble-champ-dapplication-et-exonerations.html",
      "kind": "blog",
      "financial_interest": false,
-     "finding": "Plafonds BOFiP 206 €/m² (2024) et 199 € (2023) en IdF ; dépassement = tout imposable."
+     "finding": "Plafond dépassé = tout le loyer imposable."
+    },
+    {
+     "url": "https://www.locservice.fr/paris-75/location-chambre-paris-20/2518395",
+     "kind": "plateforme",
+     "financial_interest": true,
+     "finding": "Chambres chez l'habitant Paris 650-1100 EUR/mois cc ; petite couronne 550-760 EUR (Antony, Kremlin-Bicêtre, Meudon)."
+    },
+    {
+     "url": "https://www.moneyvox.fr/impot/actualites/107074/location-meublee-pourquoi-vous-devez-absolument-immatriculer-votre-activite-en-2026",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "LMNP : immatriculation INPI/SIRET exigée en 2026 ; cas chambre exonérée non tranché."
     }
    ],
    "confidence": "med",
@@ -667,20 +673,20 @@
    "scores": {
     "time_to_first_euro": 3,
     "evidence": 3,
-    "monthly_revenue": 2,
+    "monthly_revenue": 3,
     "startup_cost": 5,
     "baptiste_hours": 4,
-    "automation": 3,
+    "automation": 2,
     "risk": 3
    },
    "total": 29,
-   "est_monthly_eur": 200,
+   "est_monthly_eur": 400,
    "startup_cost_eur": 0,
    "first_euro_days": 30,
-   "legal_notes": "Micro-entreprise NON requise (location meublée d'une pièce de la résidence principale, exonérée sous plafond ; sinon LMNP à déclarer). Sous-location interdite sans accord du bailleur.",
-   "first_test": "Vérifier statut du logement ; si OK, annonce sur 2 sites de colocation/chambre, loyer sous le plafond.",
+   "legal_notes": "Micro-entreprise NON requise. Exonération 35 bis seulement si loyer <= plafond (215 EUR/m2/an IdF 2026) et fin annoncée au 31/12/2026 ; au loyer de marché : LMNP micro-BIC, abattement 50 %, immatriculation INPI/SIRET probable. Locataire : accord écrit du bailleur obligatoire. Logement de Baptiste inconnu.",
+   "first_test": "Question oui/non sur chambre libre + droit de louer ; si oui, annonce LaCarteDesColocs/Leboncoin au loyer de marché.",
    "status": "scored",
-   "updated": "2026-11-29"
+   "updated": "2026-12-15"
   },
   {
    "id": "inventoriste-soir-rgis",
@@ -772,24 +778,36 @@
    "id": "droits-salarie-non-reclames-fmd-pee",
    "name": "Droits de salarié non réclamés (forfait mobilités durables, abondement PEE, remboursement Navigo, chèques)",
    "category": "primes-indemnites",
-   "description": "Récupérer ce que l'employeur doit ou peut verser: forfait mobilités durables (jusqu'à 800 EUR/an exonérés), 50 % de l'abonnement transport, abondement épargne salariale, participation.",
-   "edge": "Quelques emails à son employeur; gain faible mais certain.",
+   "description": "Vérifier ce que l'employeur doit ou peut verser : 50 % Navigo (obligatoire), forfait mobilités durables (facultatif, vélo/covoiturage seulement, exonération 600 EUR/an, 900 cumulé, 1 000 jusqu'au 31/12/2026), abondement PEE (conditionné à un versement du salarié), titres-restaurant (facultatifs).",
+   "edge": "Vérification de 10 min sur fiche de paie/intranet, sans contacter l'employeur. Voir memory/benchmarks/droits-salarie-non-reclames.md",
    "sources": [
     {
-     "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/le-forfait-mobilites-durables",
-     "kind": "chambre consulaire",
+     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33808",
+     "kind": "officiel",
      "financial_interest": false,
-     "finding": "Forfait mobilités durables, plafond 800 EUR/an (700 sans abonnement)."
+     "finding": "FMD facultatif, vélo/covoiturage, exclut les abonnements transports publics ; exonération 600 EUR, 900 cumulé."
     },
     {
-     "url": "https://www.info.gouv.fr/actualite/le-forfait-mobilite-durable-encore-plus-encourage",
-     "kind": "site officiel",
+     "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37900",
+     "kind": "officiel",
      "financial_interest": false,
-     "finding": "Forfait mobilité durable encouragé; exonérations fiscales et sociales."
+     "finding": "50 % de l'abonnement transport public obligatoire ; cumul FMD 900 EUR, 1 000 EUR jusqu'au 31/12/2026."
+    },
+    {
+     "url": "https://www.legisocial.fr/actualites-sociales/8202-prime-transport-forfait-mobilites-durables-plafond-exoneration-releve-1-000-2026.html",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Décret 2026-974 du 20/10/2026 : plafond 1 000 EUR jusqu'au 31/12/2026."
+    },
+    {
+     "url": "https://www.legisocial.fr/reperes-sociaux/epargne-salariale-abondement-pee-perco-2026.html",
+     "kind": "presse",
+     "financial_interest": false,
+     "finding": "Abondement PEE plafonné à 8 % du PASS (3 844,80 EUR en 2026), conditionné au versement du salarié."
     }
    ],
-   "confidence": "low",
-   "evidenced": false,
+   "confidence": "med",
+   "evidenced": true,
    "scores": {
     "time_to_first_euro": 3,
     "evidence": 3,
@@ -800,13 +818,13 @@
     "risk": 5
    },
    "total": 29,
-   "est_monthly_eur": 40,
+   "est_monthly_eur": 20,
    "startup_cost_eur": 0,
    "first_euro_days": 30,
    "legal_notes": "STATUT NON REQUIS. Avantages de salarié; en partie facultatifs pour l'employeur (FMD). Ne crée pas de nouveau revenu au sens +1000 EUR/mois.",
-   "first_test": "Demander aux RH la liste des primes/avantages disponibles et si le FMD est mis en place.",
+   "first_test": "Baptiste vérifie 5 points (ligne 50 % transport, FMD, PEE/abondement, titres-restaurant, intéressement) ; aucun contact employeur de notre part.",
    "status": "scored",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "id": "claude-skills-bundle",
