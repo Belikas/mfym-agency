@@ -878,92 +878,110 @@
    "name": "Figuration / silhouette cinéma et TV (Île-de-France)",
    "category": "emploi-salarie",
    "description": "Contrats de figuration payés en salaire (minimum ~107 € brut/jour, silhouettes 150 à 250 €) via agences de figuration et castings.",
-   "edge": "Aucun ; disponible en semaine uniquement sur congés.",
+   "edge": "Aucun ; tournages en journée de semaine, accessibles au CDI seulement sur congés (1 annonce sur 15 évoque la nuit).",
    "sources": [
     {
-     "url": "https://www.nrmagazine.com/?p=43892",
+     "url": "https://www.figurants.com",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "15 annonces IDF le 16/12/2026, horaires jamais précisés ; postuler = abonnement 12 EUR/mois."
+    },
+    {
+     "url": "https://stephanelarue.com/bodycam-la-serie-dhbo-max-cherche-des-figurants-policiers-a-100-08-e-la-journee/",
      "kind": "presse",
      "financial_interest": false,
-     "finding": "Figurant : minimum journalier 107 € brut en 2025, silhouette muette 150,04 €, parlante 250,01 €."
+     "finding": "Bodycam (HBO Max) : 100,08 EUR brut pour 8 h, tournage lundi 1er février 2027, nuit en supplément."
+    },
+    {
+     "url": "https://www.signal-arnaques.com/forum/view/2715",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Témoignages : abonnement Figurants.com pris pour une inscription, résiliation difficile ; arnaques chèque/assurance de tournage."
     },
     {
      "url": "https://www.artcena.fr/precis-juridique/droit-du-travail/embauche-et-contrats-de-travail/statut-des-figurants",
      "kind": "officiel",
      "financial_interest": false,
-     "finding": "Statut juridique du figurant (salarié du spectacle, convention collective)."
-    },
-    {
-     "url": "https://www.lyoncapitale.fr/actualite/clovis-cornillac-cherche-des-figurants-pour-un-film-tourne-a-lyon",
-     "kind": "presse",
-     "financial_interest": false,
-     "finding": "Annonce réelle de casting : figurants payés 105 € brut/jour."
+     "finding": "Statut juridique du figurant flou ; cumul d'emplois soumis aux règles de durée du travail."
     }
    ],
    "confidence": "med",
    "evidenced": true,
    "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 4,
-    "monthly_revenue": 2,
-    "startup_cost": 5,
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 4,
     "baptiste_hours": 2,
     "automation": 1,
-    "risk": 4
+    "risk": 3
    },
-   "total": 28,
-   "est_monthly_eur": 150,
-   "startup_cost_eur": 0,
-   "first_euro_days": 30,
-   "legal_notes": "Micro-entreprise NON requise : rémunéré en salaire (fiche de paie). Vérifier clause d'exclusivité/autorisation de cumul dans le CDI.",
-   "first_test": "S'inscrire sur 2 fichiers de figuration IdF ; objectif : 1 journée tournée en 4 semaines (congé à poser).",
+   "total": 21,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 12,
+   "first_euro_days": 45,
+   "legal_notes": "Salaire (fiche de paie), pas de micro-entreprise. Vérifier clause d'exclusivité du CDI, 48 h/semaine et repos 11 h. Figurants.com : abonnement 12 EUR/mois pour postuler (signal d'arnaque modéré) ; toute production demandant de l'argent = refus.",
+   "first_test": "Ne pas lancer sans congé déjà posé : 1 mois d'abonnement (12 EUR, approbation requise) pour viser 1 journée de ~100 EUR brut sur Bodycam (1er février 2027).",
    "status": "scored",
-   "updated": "2026-11-29"
+   "updated": "2026-12-16"
   },
   {
    "id": "vast-ai-gpu",
-   "name": "Location du GPU du PC (Vast.ai)",
+   "name": "Location du GPU du PC (Salad ; Vast.ai exclu)",
    "category": "location-actifs",
-   "description": "Mettre un GPU grand public en location sur Vast.ai : ~0,36 $/h médian pour une RTX 4090, net 30 à 150 $/mois après électricité selon l'utilisation.",
-   "edge": "PC allumé en permanence ; sait administrer Linux/Docker. Dépend du GPU réel de Baptiste.",
+   "description": "RTX 4070 12 Go : Vast.ai exige Ubuntu Server dédié (impossible ici). Salad (Windows) : ~0,056 à 0,132 $/h hôte ; net estimé 6 à 18 EUR/mois à 30-90 % d'occupation, après électricité (0,2001 EUR/kWh, 275 W) et perte de rachat PayPal.",
+   "edge": "PC Windows allumé 24/7 avec RTX 4070. Pas d'atout au-delà du matériel.",
    "sources": [
     {
-     "url": "https://vast.ai/article/how-much-money-can-you-earn-renting-out-your-gpu-on-vast-ai",
+     "url": "https://docs.vast.ai/host/verification-stages.md",
      "kind": "doc-plateforme",
      "financial_interest": true,
-     "finding": "Estimations de revenus fournies par la plateforme."
+     "finding": "Hôte : Ubuntu Server 22.04/24.04, machine dédiée (jeu/bureau interdits), 500/500 Mbps, IPv4 publique. Windows non supporté."
+    },
+    {
+     "url": "https://moneypantry.com/salad-review/",
+     "kind": "blog",
+     "financial_interest": true,
+     "finding": "Salad Windows seul ; 4070 : 0,056 à 0,132 $/h ; seuil PayPal 5 $ pour 5,99 $ de solde ; coupé quand on joue. Affiliation déclarée."
     },
     {
      "url": "https://dev.to/samhartley_dev/i-expanded-my-gpu-rental-fleet-to-6-cards-heres-what-happened-to-my-earnings-38oj",
      "kind": "forum",
      "financial_interest": false,
-     "finding": "Retour d'un hôte indépendant avec 6 cartes."
+     "finding": "Hôte Vast.ai : 1x RTX 3060 = 12-18 $/semaine brut ; occupation 1 à 4 cartes sur 6. Affirme un daemon Windows, contredit par la doc."
     },
     {
-     "url": "https://computeprices.com/providers/vast/gpus/rtx4090",
-     "kind": "blog",
+     "url": "https://www.impots.gouv.fr/professionnel/questions/je-mets-en-location-ma-voiture-un-outil-ou-un-bien-divers-sur-un-site",
+     "kind": "officiel",
      "financial_interest": false,
-     "finding": "Prix médian RTX 4090 ~0,36 $/h ; plancher 0,13 $/h."
+     "finding": "Imposable dès le 1er euro ; locations répétées dans l'année = activité professionnelle, immatriculation RNE ; micro-BIC abattement 50 %."
+    },
+    {
+     "url": "https://particulier.edf.fr/fr/accueil/comparateur-energie/tarif-edf.html",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Tarif Bleu base ~0,2001 EUR/kWh TTC (6 kVA) en 2026."
     }
    ],
    "confidence": "low",
    "evidenced": false,
    "scores": {
-    "time_to_first_euro": 3,
+    "time_to_first_euro": 4,
     "evidence": 2,
-    "monthly_revenue": 2,
-    "startup_cost": 4,
-    "baptiste_hours": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
     "automation": 5,
-    "risk": 3
+    "risk": 2
    },
-   "total": 28,
-   "est_monthly_eur": 60,
+   "total": 30,
+   "est_monthly_eur": 12,
    "startup_cost_eur": 0,
-   "first_euro_days": 20,
-   "legal_notes": "Location de biens mobiliers : revenus imposables à déclarer ; immatriculation probablement non requise tant que occasionnel (à confirmer). Conflit possible avec l'usage du PC pour l'agence.",
-   "first_test": "Vérifier le GPU de Baptiste (1 min) ; si >= RTX 3060, calculer le net avec le calculateur Vast.ai avant installation.",
-   "status": "scored",
-   "updated": "2026-11-29"
+   "first_euro_days": 10,
+   "legal_notes": "Imposable dès le 1er euro (impots.gouv). Revenu récurrent = activité professionnelle selon la page officielle, donc immatriculation (micro-BIC) théoriquement requise ; qualification de Salad (partage de calcul) non tranchée, à confirmer. Vérifier clause d'exclusivité du CDI. Usure du GPU non chiffrée.",
+   "first_test": "Optionnel, 0 EUR : Salad 14 jours sur le PC (15 min), mesurer le gain réel en $ ; arrêt si < 10 EUR net projeté/mois. Vast.ai : exclu sans PC Linux dédié.",
+   "status": "parked",
+   "updated": "2026-12-16"
   },
   {
    "id": "free-work-react-missions",

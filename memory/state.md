@@ -1,8 +1,8 @@
-# État de l'agence — mis à jour le 15/12/2026 07:45
+# État de l'agence — mis à jour le 16/12/2026 07:50
 
-**15/12 : rien de Baptiste.** Revérifiées (règle des 7 j) : chambre-meublee-residence 29/45 (exonération IdF 215 €/m²/an mais **fin au 31/12/2026**, marché 550-760 €/mois en petite couronne = LMNP micro-BIC ~400 €/mois ; bloquée sur le logement de Baptiste, inconnu) et droits-salarie 29/45 (0-45 €/mois one-off, simple vérif fiche de paie). Aucune nouvelle demande (une seule à la fois). À poser en chat seulement : « as-tu une chambre libre (propriétaire ou bail autorisant la sous-location) ? ». Benchmarks : `chambre-meublee-residence.md`, `droits-salarie-non-reclames.md`.
+**16/12 : rien de Baptiste.** Revérifiées : vast-ai-gpu 28→30/45 **parkée** (GPU réel RTX 4070 ; Vast.ai exige Ubuntu dédié, Salad sous Windows ≈ 6-18 €/mois net, statut probablement requis si récurrent ; `benchmarks/location-gpu-rtx4070.md`) et figuration-cinema 28→21/45 (1 annonce IdF compatible CDI sur 15, Figurants.com payant 12 €/mois ; `benchmarks/figuration-cinema-idf.md`). Aucun exp-09.
 
-**14/12 : rien de Baptiste.** Revérifié les 3 meilleures `scored` sans statut (règle des 7 j) : babysitting-cesu 30→25, inventoriste-soir 29→23, essais-cliniques 29→21 (benchmarks du jour). Aucun exp-09, aucune nouvelle demande. Prochaines kill dates : exp-02/03 le 20/12, exp-06 le 21/12. Fortuneo (A-09) : demande avant le 20/12.
+**14-15/12 : rien de Baptiste.** Revérifiées : babysitting 25, inventoriste 23, essais cliniques 21, chambre-meublee 29 (exonération IdF finit le 31/12 ; bloquée sur le logement de Baptiste — à poser en chat seulement), droits-salarie 29. Prochaines kill dates : exp-02/03 le 20/12, exp-06 le 21/12. Fortuneo (A-09) : demande avant le 20/12.
 
 **Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
