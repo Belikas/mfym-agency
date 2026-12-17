@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 16/12/2026 07:50
+# État de l'agence — mis à jour le 17/12/2026 07:50
+
+**17/12 : rien de Baptiste.** Cooptation 29→23 parkée (plateformes mortes ou primes ≤150 €), hôte événementiel 28→26 (aucune offre 2027 datée). **Décisions des kill dates préparées : `drafts/decisions-kill-2026-12-20.md`** — exp-02/03/06 jamais publiés → `parked`, pas `killed` ; proposition à l'hebdo du 20/12 : `skipped_idle` aussi à 07:30 tant que silence.
 
 **16/12 : rien de Baptiste.** Revérifiées : vast-ai-gpu 28→30/45 **parkée** (GPU réel RTX 4070 ; Vast.ai exige Ubuntu dédié, Salad sous Windows ≈ 6-18 €/mois net, statut probablement requis si récurrent ; `benchmarks/location-gpu-rtx4070.md`) et figuration-cinema 28→21/45 (1 annonce IdF compatible CDI sur 15, Figurants.com payant 12 €/mois ; `benchmarks/figuration-cinema-idf.md`). Aucun exp-09.
 
