@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 17/12/2026 07:50
+# État de l'agence — mis à jour le 18/12/2026 07:40
+
+**18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
 
 **17/12 : rien de Baptiste.** Cooptation 29→23 parkée (plateformes mortes ou primes ≤150 €), hôte événementiel 28→26 (aucune offre 2027 datée). **Décisions des kill dates préparées : `drafts/decisions-kill-2026-12-20.md`** — exp-02/03/06 jamais publiés → `parked`, pas `killed` ; proposition à l'hebdo du 20/12 : `skipped_idle` aussi à 07:30 tant que silence.
 
@@ -21,8 +23,6 @@
 **06/12 : exp-01 clipping TUÉ à sa kill date** (0 € payé mesuré, plafond ~39 €/quinzaine), T-02 annulée. Note pour l'hebdo de 10:00 : `drafts/hebdo-2026-12-06-sollicitation.md` (une seule demande à la fois : A-07 ; le chat est son vrai canal).
 
 Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque soir (MFYM-digest, code 0 ; bot vérifié actif le 27/11, PC redémarré à 07:29). Ne pas relancer : le digest liste déjà A-04, A-05, A-07, T-06 et T-07. bot_offset inchangé depuis le 22/11 = aucune mise à jour reçue, silence réel. **30/11 : règle des 7 jours appliquée → exp-06 vente d'affaires lancé, T-08 envoyée** (seule demande nouvelle : de l'argent avant Noël, sans question juridique).
-
-**04/12 08:00 : Baptiste a répondu en chat** (étude TikTok Shop affilié, voir `benchmarks/tiktok-shop-affiliation.md`, piste 24/45). Test « 500 abonnés » proposé, réponse attendue. **05/12** : reel cartes de Noël numériques étudié (`benchmarks/produits-numeriques-cartes-noel.md`, piste cartes-voeux-numeriques-fr 26/45).
 
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.

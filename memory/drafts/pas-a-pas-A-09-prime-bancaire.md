@@ -18,6 +18,7 @@ Préparé le 13/12/2026 à partir de `benchmarks/primes-bancaires.md` (revérifi
 1. https://www.boursobank.com/banque/compte-bancaire, code **BBKOPE180**, carte Welcome (gratuite sans condition).
 2. Suivre les conditions de la prime affichées (premiers paiements + EasyMove pour la tranche mobilité : au moins un prélèvement ou virement récurrent).
 3. Garder le compte **24 mois** (sinon reprise des primes).
+4. **Contrôle 18/12** (sources secondaires + page parrainage officielle) : rien n'indique la fin de BBKOPE180, mais la page parrainage officielle (180 € = 20 ouverture + 40 dépôt ≥300 € + 40 carte sous 90 j + 80 EasyMove, non cumulable avec un code) conditionne la tranche EasyMove à 24 mois de « domiciliation ». La page compte-bancaire lue le 13/12 dit « au moins un prélèvement » : vérifier les conditions affichées au moment de l'ouverture. Sûr : ~100 € sans EasyMove.
 
 ## À renvoyer à l'agence (Telegram)
 - « ouvert Fortuneo » ou « ouvert Bourso » + date de la demande.

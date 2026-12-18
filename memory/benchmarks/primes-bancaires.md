@@ -133,3 +133,7 @@ Date : 2026-11-23. Objectif : vérifier sur les pages officielles des banques (p
 - Monabanq : prix de la formule "Pratiq" de base (sans "+") non confirmé en source primaire pour cette offre précise ; l'estimation de coût utilise Pratiq+ (3,90 €/mois) par prudence.
 - Fiscalité : le seuil de 305 € et la case de déclaration (1AO/1BO, formulaire 2042) sont cohérents sur plusieurs sources indépendantes mais n'ont pas été confirmés mot pour mot sur un texte BOFIP identifié précisément ni sur impots.gouv.fr/service-public.fr directement (ces deux domaines n'ont pas livré de page dédiée aux primes bancaires lors des recherches).
 - La question de savoir si Monabanq et Hello bank! exigent de facto le salaire principal pour la tranche "mobilité" reste ouverte — à clarifier par téléphone avant d'activer cette tranche chez ces deux banques si retenues.
+
+
+## Contrôle 18/12/2026
+- Page parrainage officielle (boursobank.com/bon-plan/parrainage-boursobank) : 180 € filleul = 20 ouverture + jusqu'à 40 dépôt (≥300 €) + 40 carte (20/10/10 sur 90 j) + 80 EasyMove ; non cumulable ; EasyMove reprise si pas de « domiciliation » 24 mois (formulation plus stricte que la page compte-bancaire du 13/12). Selectra (vérifié 26/08) donne encore BBKOPE180 « jusqu'à 180 € ». Aucune date de fin trouvée. Confiance med sur la condition EasyMove.
