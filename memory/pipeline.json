@@ -186,37 +186,67 @@
       "edge": "80 % automatisable par agent",
       "sources": [
         {
+          "url": "https://comeup.com/fr/search?q=google%20business%20profile",
+          "kind": "marketplace",
+          "financial_interest": true,
+          "finding": "52 fiches visibles ; prix 16-275 EUR, médiane ~55 ; 2 fiches >20 avis (73, 99), la plupart 0-1 avis"
+        },
+        {
+          "url": "https://comeup.com/fr/service/158737/optimiser-votre-fiche-google-business-profile-pour-booster-votre-referencement-local",
+          "kind": "marketplace",
+          "financial_interest": true,
+          "finding": "Dany : 121 ventes service, 73 avis, 1540 ventes vendeur ; dernier avis 08/12/2026 ; 110 EUR + suivi 83 EUR/mois"
+        },
+        {
+          "url": "https://comeup.com/fr/service/546988/optimiser-et-gerer-votre-fiche-google-business-profile-chaque-mois",
+          "kind": "marketplace",
+          "financial_interest": true,
+          "finding": "Gestion mensuelle 99 EUR, vendeuse à 106 ventes"
+        },
+        {
           "url": "https://comeup.com/fr/service/551766/optimiser-votre-fiche-google-business-profile-pour-ameliorer-votre-visibilite-locale",
           "kind": "marketplace",
           "financial_interest": true,
-          "finding": "≥19 offres GBP, 28-57 $ ponctuel, ~100 $/mois gestion"
+          "finding": "Nouveau vendeur (08/2026) : 0 vente, donc entrée difficile"
         },
         {
-          "url": "https://comeup.com/fr/service/532452/gerer-vos-avis-google-et-booster-votre-e-reputation-locale-sur-votre-fiche-google-business",
-          "kind": "marketplace",
+          "url": "https://kolonell.com/fr/blog/gestion-mensuelle-fiches-google-business-profile-reseau-agences-lille-2026",
+          "kind": "presse",
           "financial_interest": true,
-          "finding": "Top : 72 avis, 120 ventes ; beaucoup à 5 ventes"
+          "finding": "Agence FR 10/2026 : 60-180 EUR/fiche/mois HT ; non vérifié"
+        },
+        {
+          "url": "https://www.codeur.com/projects?q=google+business+profile",
+          "kind": "marketplace",
+          "financial_interest": false,
+          "finding": "Page 1/12 : 0 projet GBP ; seulement 2 projets référencement <500 EUR (68 et 90 offres)"
+        },
+        {
+          "url": "https://support.google.com/business/answer/7353941?hl=fr",
+          "kind": "autre",
+          "financial_interest": false,
+          "finding": "Règles tiers : accès gestionnaire autorisé via le client ; interdits : garantie de classement, avis sans accord, frais non écrits ; restitution sous 7 jours ouvrés"
         }
       ],
       "confidence": "low",
       "evidenced": false,
       "scores": {
-        "time_to_first_euro": 3,
+        "time_to_first_euro": 2,
         "evidence": 3,
         "monthly_revenue": 2,
         "startup_cost": 5,
         "baptiste_hours": 3,
         "automation": 4,
-        "risk": 4
+        "risk": 3
       },
-      "total": 30,
+      "total": 27,
       "est_monthly_eur": 250,
       "startup_cost_eur": 0,
       "first_euro_days": 14,
       "legal_notes": "Micro-entreprise ; accès manager officiel ; pas de faux avis",
       "first_test": "3 gigs (30/60/100 €/mois) ; seuil ≥3 ventes en 30 j",
-      "status": "scored",
-      "updated": "2026-11-22"
+      "status": "parked",
+      "updated": "2026-12-19"
     },
     {
       "id": "side-weekend-logistics",

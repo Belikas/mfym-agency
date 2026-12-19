@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 18/12/2026 07:40
+# État de l'agence — mis à jour le 19/12/2026 07:45
+
+**19/12 : rien de Baptiste, aucune kill date passée.** gbp-optimisation revérifiée 30→27/45 **parkée** (aucune demande TPE hors vendeurs, 52 fiches ComeUp dont ~4 avec >20 ventes, statut requis ; `benchmarks/gbp-optimisation.md`). Demain 20/12 : appliquer `drafts/decisions-kill-2026-12-20.md` (exp-02/03 → parked) + hebdo.
 
 **18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
 
@@ -6,13 +8,9 @@
 
 **16/12 : rien de Baptiste.** Revérifiées : vast-ai-gpu 28→30/45 **parkée** (GPU réel RTX 4070 ; Vast.ai exige Ubuntu dédié, Salad sous Windows ≈ 6-18 €/mois net, statut probablement requis si récurrent ; `benchmarks/location-gpu-rtx4070.md`) et figuration-cinema 28→21/45 (1 annonce IdF compatible CDI sur 15, Figurants.com payant 12 €/mois ; `benchmarks/figuration-cinema-idf.md`). Aucun exp-09.
 
-**14-15/12 : rien de Baptiste.** Revérifiées : babysitting 25, inventoriste 23, essais cliniques 21, chambre-meublee 29 (exonération IdF finit le 31/12 ; bloquée sur le logement de Baptiste — à poser en chat seulement), droits-salarie 29. Prochaines kill dates : exp-02/03 le 20/12, exp-06 le 21/12. Fortuneo (A-09) : demande avant le 20/12.
-
 **Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
-
-**10-11/12 : rien de Baptiste.** Entretiens d'experts B2B 27 → 25/45 (`benchmarks/entretiens-experts-b2b.md`) ; site-vitrine-artisans saturée 31 → 27/45, exp-08 en brouillon, part seulement sur oui à A-07. exp-06 : fenêtre « payé avant Noël » perdue.
 
 **09/12 : A-08 (agent recenseur 2027) envoyée** (msg 41, priorité du digest à la place d'A-07, qui reste pending). Sur oui → T-09 (~25 min, brouillon complet dans `drafts/A-08-recenseur-brouillon.md`, nuance : Sartrouville veut aussi de la journée).
 
