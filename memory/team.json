@@ -21,8 +21,8 @@
       "hired": "2026-11-22",
       "file": "CLAUDE.md",
       "current_task": "",
-      "last_run": "2026-12-19T07:30:00+01:00",
-      "last_result": "19/12 : rien de Baptiste, aucune kill date passée, gbp-optimisation parkée"
+      "last_run": "2026-12-20T10:00:00+01:00",
+      "last_result": "Hebdo 20/12 : cible 31/07/2027, pipeline 162, équipe inchangée, 07:30 sauté si rien de neuf (sauf mercredi)"
     },
     {
       "id": "chercheur",
@@ -41,8 +41,8 @@
       "status": "active",
       "hired": "2026-11-22",
       "file": ".claude/agents/chercheur.md",
-      "last_run": "2026-12-19T07:35:00+01:00",
-      "last_result": "gbp-optimisation 30→27/45 parkée (aucune demande TPE indépendante, 52 vendeurs ComeUp, statut requis) — benchmarks/gbp-optimisation.md",
+      "last_run": "2026-12-20T10:15:00+01:00",
+      "last_result": "Recherche hebdo 20/12 : 31 pistes, 13 catégories, 7 types de sources ; aucune ≥1 000 €/mois, top rachat-rtt 32",
       "current_task": ""
     },
     {

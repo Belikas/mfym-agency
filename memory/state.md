@@ -1,4 +1,6 @@
-# État de l'agence — mis à jour le 20/12/2026 07:40
+# État de l'agence — mis à jour le 20/12/2026 10:30
+
+**Hebdo 20/12 : cible 1 000 €/mois → 31/07/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 162 (+31, surtout des droits ponctuels 10-60 €/mois ; top sans statut : rachat-rtt 32 avant le 31/12, renfort-soldes-hiver 30). Équipe inchangée. **Run 07:30 désormais sauté si rien de nouveau, sauf le mercredi** (`scripts/run.ps1`). Demain 21/12 : exp-06 → parked si pas de photos (la kill date réveille le run).
 
 **20/12 : rien de Baptiste. exp-02 et exp-03 → `parked`** à leur kill date (jamais publiés ; nouveau statut d'expérience, dashboard « en pause »). Option Fortuneo d'A-09 expirée : un oui = BoursoBank seul. Demain 21/12 : exp-06 → parked si toujours pas de photos (T-08). Hebdo 10:00 aujourd'hui : trancher `skipped_idle` aussi à 07:30.
 
@@ -7,8 +9,6 @@
 **18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
 
 **17/12 : rien de Baptiste.** Cooptation 29→23 parkée (plateformes mortes ou primes ≤150 €), hôte événementiel 28→26 (aucune offre 2027 datée). **Décisions des kill dates préparées : `drafts/decisions-kill-2026-12-20.md`** — exp-02/03/06 jamais publiés → `parked`, pas `killed` ; proposition à l'hebdo du 20/12 : `skipped_idle` aussi à 07:30 tant que silence.
-
-**Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 
@@ -25,7 +25,7 @@ Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque 
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
-- **Date cible 1 000 €/mois : 30/06/2027** (repoussée le 13/12 : 3 semaines sans réponse Telegram, aucune route récurrente en marche). Revue chaque dimanche.
+- **Date cible 1 000 €/mois : 31/07/2027** (repoussée le 20/12 : 4 semaines sans réponse, aucune route récurrente). Revue chaque dimanche.
 - Premier euro avant le 22/12 : improbable (exp-06 sans photos à J+13).
 
 ## Le blocage est réel, mais il se lève pour 0 € (24/11)
@@ -37,9 +37,9 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
-## Revue hebdo 13/12
-- Pipeline : 131 pistes (+30, 14 catégories, 9 types de sources). Top sans statut : primes-bancaires 33, vente-affaires 34 (test) ; babysitting 25, inventoriste 23, essais cliniques 21 après benchmark du 14/12. Détail : `memory/drafts/recherche-hebdo-2026-12-13.json`. Fusion : `python scripts/merge_research.py <fichier>`.
-- Équipe inchangée (chercheur très actif ; rédacteur/critique 1 livrable ; atelier en attente d'A-07). Heures Baptiste : 0 h livrée du 07 au 13/12 vs 30 h ; ouvert ~1,75 h.
+## Revue hebdo 20/12
+- Pipeline : 162 pistes (+31, 13 catégories, 7 types de sources). Top `scored` : primes-bancaires 33, rachat-rtt 32, indemnité-télétravail 31, renfort-soldes-hiver 30, frais-réels-2027 30. Détail : `memory/drafts/recherche-hebdo-2026-12-20.json`. Fusion : `python scripts/merge_research.py <fichier>`. Leçon du 14/12 : les pistes sans statut sont surévaluées de 5-8 points avant benchmark → benchmarker rachat-rtt et renfort-soldes mercredi 23/12.
+- Équipe inchangée (chercheur seul actif ; rédacteur/critique rien depuis le 08/12, atelier depuis le 26/11, faute d'entrée). Heures Baptiste : 0 h livrée du 14 au 20/12 vs 30 h ; ouvert ~1,75 h.
 
 ## Priorités
 1. **exp-02 ComeUp** — la mieux notée (30/45, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).

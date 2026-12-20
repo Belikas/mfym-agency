@@ -39,8 +39,8 @@ if ($Goal -eq "hebdo") {
   }
   if ($waited) { $TimeoutMin = [Math]::Max(20, $TimeoutMin - $waited) }
 }
-# Runs Sonnet (13:00, 19:00) : sautés si rien n'a bougé ; le run opus de 07:30 tourne toujours.
-if ($Goal -eq "quotidien" -and $Model -ne "opus") {
+# Runs quotidiens sautés si rien n'a bougé (hebdo du 20/12) ; le 07:30 opus tourne quand même le mercredi.
+if ($Goal -eq "quotidien" -and ($Model -ne "opus" -or (Get-Date).DayOfWeek -ne "Wednesday")) {
   & $Python (Join-Path $Root "scripts\nothing_new.py") | Out-Null
   if ($LASTEXITCODE -eq 0) { Write-RunLog @{ goal = $Goal; status = "skipped_idle" }; exit 0 }
 }

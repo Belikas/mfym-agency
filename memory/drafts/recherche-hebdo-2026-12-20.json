@@ -1,0 +1,1450 @@
+{
+ "new_leads": [
+  {
+   "id": "avoirs-oublies-ciclade-agira",
+   "name": "Recherche d'avoirs oubliés (Ciclade, Agira) : comptes inactifs, épargne salariale, assurance-vie",
+   "category": "droits-non-reclames",
+   "description": "Recherche gratuite et anonyme sur ciclade.fr (nom, prénom, date de naissance) des comptes bancaires, épargne salariale et contrats inactifs à son nom ; Agira pour une assurance-vie dont on serait bénéficiaire. Une seule action de moins d'une heure, résultat variable (souvent 0).",
+   "edge": "Aucune démarche de statut, aucune dépense, action unique réalisable par Baptiste en 15 min ; l'agence prépare la liste des anciens employeurs/banques à vérifier.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/comptes-inactifs-ciclade",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ciclade est le service officiel gratuit pour retrouver comptes, épargne et contrats inactifs ; recherche anonyme par nom/prénom/date de naissance, sans document."
+    },
+    {
+     "url": "https://www.banquedesterritoires.fr/produits-services/consignations/rechercher-des-avoirs-en-desherence",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Caisse des Dépôts : périmètre comptes bancaires, produits d'épargne salariale, bons de capitalisation, assurances-vie en France et DROM ; toute demande payante est une arnaque."
+    },
+    {
+     "url": "https://www.quechoisir.org/actualite-comptes-inactifs-et-assurances-vie-en-desherence-lancement-du-site-officiel-n23753/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Association de consommateurs : lancement et fonctionnement du site officiel."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 34,
+   "est_monthly_eur": 10,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Aucun statut requis. Somme retrouvée = restitution de son propre argent, pas un revenu (intérêts éventuels imposables). Méfiance envers les sites payants se faisant passer pour Ciclade.",
+   "first_test": "Baptiste saisit nom/prénom/date de naissance sur ciclade.fr (15 min) et envoie une capture du résultat.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "indemnisation-vol-retarde-eu261",
+   "name": "Indemnisation d'un vol retardé ou annulé (règlement CE 261/2004)",
+   "category": "droits-non-reclames",
+   "description": "250 à 600 EUR par passager si un vol de l'UE a plus de 3 h de retard à l'arrivée ou est annulé sans préavis suffisant ; action unique par courrier/formulaire à la compagnie (ou DGAC/médiateur). Concerne uniquement des vols déjà pris (prescription 5 ans en France selon sources secondaires).",
+   "edge": "Dossier rédigé par l'agence à partir des justificatifs ; pas de commission à une société de recouvrement si la compagnie répond directement.",
+   "sources": [
+    {
+     "url": "https://www.ecologie.gouv.fr/politiques-publiques/que-faire-cas-retard-depart-annulation-dun-vol-refus-dembarquement",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ministère : la DGAC veille à l'application du règlement 261/2004 ; démarches en cas de retard, annulation, refus d'embarquement."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/summary/FR/legissum:l24173",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Forfait 250 EUR (<=1 500 km), 400 EUR, 600 EUR au-delà ; retard d'au moins 3 h ouvrant droit à indemnité."
+    },
+    {
+     "url": "https://www.quechoisir.org/actualite-retard-ou-annulation-de-vol-5-ans-pour-demander-l-indemnisation-n72195",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Délai de 5 ans pour réclamer en France (source secondaire, fondement juridique à vérifier)."
+    },
+    {
+     "url": "https://www.airhelp.com/fr-ca/reglement-ce-261-2004/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Société de recouvrement, explication du règlement."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 30,
+   "est_monthly_eur": 20,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Aucun statut. Indemnité = réparation, non un revenu d'activité. Ne pas passer par une société prélevant 25-35 % si la réclamation directe suffit. Utile seulement si Baptiste a eu un vol retardé de plus de 3 h dans les 5 dernières années.",
+   "first_test": "Demander à Baptiste en un message oui/non : vol retardé > 3 h ou annulé depuis 2021 ? Si oui, l'agence rédige la réclamation.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "rachat-rtt-monetisation",
+   "name": "Monétisation des jours de RTT acquis jusqu'au 31/12/2026",
+   "category": "droits-salaries",
+   "description": "Le salarié peut demander à l'employeur le rachat de jours de RTT non pris, payés avec majoration et exonérés d'impôt dans la limite de 7 500 EUR (avec heures sup) selon les sources ; l'employeur peut refuser. Fenêtre : RTT acquis entre 2022 et le 31/12/2026, donc à demander sans attendre.",
+   "edge": "Une seule demande écrite à la paie/RH, calculable en 10 min ; revenu net immédiat sans nouvelle activité ni cumul.",
+   "sources": [
+    {
+     "url": "https://normandie.dreets.gouv.fr/Les-jours-de-RTT-peuvent-etre-monetises-en-accord-avec-l-employeur",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "DREETS : rachat possible en accord avec l'employeur ; heures non imputées sur le contingent d'heures supplémentaires."
+    },
+    {
+     "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/mon-salarie-peut-il-renoncer-a-des-jours-de-repos-contre-monetisation",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Loi de finances 2022 : l'employeur peut refuser, ne peut pas l'imposer ; jours placés sur CET exclus."
+    },
+    {
+     "url": "https://www.journaldunet.com/management/guide-du-management/1201069-rtt-2025-utilisation-calcul-don-rachat/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Rachat valable pour les RTT acquis entre le 01/01/2022 et le 31/12/2026 (prolongation à vérifier)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 32,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Salarié : aucune formalité de statut. Dépend de l'accord de l'employeur et de l'existence de RTT dans son contrat (cadre au forfait jours ou 35 h sans RTT = non concerné). Vérifier la prolongation du dispositif après 2026.",
+   "first_test": "Baptiste envoie une demande de rachat (modèle fourni par l'agence) à la paie avant la clôture de décembre ; il note la réponse.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "heures-sup-defiscalisees",
+   "name": "Heures supplémentaires défiscalisées chez son employeur",
+   "category": "droits-salaries",
+   "description": "Les heures supplémentaires sont exonérées d'impôt jusqu'à 7 500 EUR/an (net imposable) et allégées de cotisations ; demander à son manager de les déclarer/payer plutôt que de les récupérer en repos. Dispositif annoncé jusqu'au 31/12/2026 (prolongation à vérifier).",
+   "edge": "Valorise du temps déjà travaillé ; aucun nouveau statut.",
+   "sources": [
+    {
+     "url": "https://www.justice.fr/fiche/impot-revenu-heures-supplementaires-imposees",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Exonération d'impôt dans la limite de 7 500 EUR par an, applicable jusqu'au 31/12/2026."
+    },
+    {
+     "url": "https://www.toutsurmesfinances.com/impots/heures-supplementaires-exonerees.html",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Plafond par déclarant ; préremplissage de la déclaration ; discussions sur un relèvement du plafond non confirmées."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Salarié, aucun statut. Ne rapporte que si l'employeur a besoin d'heures et les paie ; en forfait jours, non applicable. Pas de travail dissimulé : tout passe par la paie.",
+   "first_test": "Baptiste vérifie sur sa fiche de paie si des heures sup sont payées ou récupérées ; si récupérées, demande le paiement.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "changement-employeur-salaire-cdi",
+   "name": "Changement de CDI (dev/data/logistique) pour +10-20 % de salaire",
+   "category": "emploi-salarie",
+   "description": "Candidature ciblée à des CDI mieux payés (dev React/Python, data logistique, supply chain digitale) en IDF : un saut de 8 000 à 15 000 EUR brut/an = +500 à +900 EUR net/mois, la seule piste de la liste qui approche +1 000 EUR sans statut.",
+   "edge": "Profil rare dev + logistique, marché IDF en rémunération supérieure aux régions ; l'agence prépare CV, veille des offres, lettres, préparation d'entretiens.",
+   "sources": [
+    {
+     "url": "https://www.free-work.com/fr/tech-it/developpeur-front-end-javascript-node-react-angular-vue/salary-worker",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Page de rémunération front-end (React) : fourchettes salariales observées."
+    },
+    {
+     "url": "https://www.licornesociety.com/blog/salaire-developpeur",
+     "kind": "blog / guide",
+     "financial_interest": true,
+     "finding": "Fourchette IDF annoncée 65-90 kEUR brut, médiane ~75 kEUR pour ~6-7 ans d'expérience (tous front-end ; sources divergentes de 43 à 75 kEUR)."
+    },
+    {
+     "url": "https://fr.jooble.org/salary/react-js/Ile+de+France",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Agrégateur d'offres : salaires React en IDF, chiffres variables selon source."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 5,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 600,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Aucun statut. Vérifier période d'essai/préavis du CDI actuel et clause de non-concurrence. Aucune source neutre (APEC) trouvée : confiance faible tant que le salaire actuel de Baptiste n'est pas connu.",
+   "first_test": "Agence : sélection de 20 offres CDI IDF >= salaire actuel +10 % ; Baptiste décide seulement s'il candidate (une action de 30 min).",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "negociation-augmentation-entretien-annuel",
+   "name": "Demande d'augmentation ou de prime à l'entretien annuel (janvier-mars)",
+   "category": "emploi-salarie",
+   "description": "Les entretiens annuels de performance ont lieu au premier trimestre ; préparer un dossier chiffré (résultats, benchmark salaire du poste en IDF) pour obtenir 5-10 % ou une prime. Fenêtre : janvier-mars 2027.",
+   "edge": "Argumentaire préparé par l'agence à partir de données de marché ; coût nul.",
+   "sources": [
+    {
+     "url": "https://fr.jooble.org/salary/react-js/Ile+de+France",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Repère salarial IDF pour le benchmark (chiffres variables)."
+    },
+    {
+     "url": "https://www.free-work.com/fr/tech-it/developpeur-front-end-javascript-node-react-angular-vue/salary-worker",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Repère de rémunération du poste."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 27,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Salarié, aucun statut. Résultat incertain, dépend de l'employeur ; ne pas utiliser de données internes confidentielles de l'employeur.",
+   "first_test": "Agence prépare une fiche benchmark d'une page ; Baptiste la présente à son entretien et note la réponse.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cours-particuliers-salarie-soutien-scolaire",
+   "name": "Cours particuliers à domicile en tant que salarié (Acadomia et similaires) : maths/informatique",
+   "category": "services-locaux",
+   "description": "Enseignant de soutien scolaire salarié (CDD temps partiel) par un organisme : 15 à 24 EUR brut/h dans les offres IDF, créneaux soirs et samedis, sans micro-entreprise (l'organisme est l'employeur).",
+   "edge": "Niveau bac+ en dev ; maths/numérique recherchés ; pas de démarche de statut, contrairement à Superprof.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/6308390",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "France Travail : Enseignant Soutien Scolaire Maths, 92 Hauts-de-Seine (offre d'un organisme de cours à domicile)."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/6239338",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "France Travail : Enseignant Soutien Scolaire 94 Val-de-Marne, CDD 9 mois ~15 h/sem ; taux 15-24 EUR brut/h selon offres."
+    },
+    {
+     "url": "https://www.hellowork.com/fr-fr/entreprises/acadomia-4911.html",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Acadomia : offres récurrentes, rémunérations 19,68-24,15 EUR brut/h selon offres vues."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 26,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Salarié de l'organisme : pas de statut. Vérifier la clause de cumul du CDI et le plafond de 48 h hebdomadaires. Aucune offre informatique vue : maths/sciences surtout.",
+   "first_test": "Agence repère 5 offres IDF compatibles soirs/week-end ; Baptiste envoie une candidature (30 min) si accord.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cotransportage-colis-cocolis",
+   "name": "Co-transport de colis sur ses trajets (Cocolis)",
+   "category": "gig-local",
+   "description": "Transporter un colis volumineux pour un particulier sur un trajet déjà prévu, rémunération 5 à 25 EUR par envoi selon exemples cités.",
+   "edge": "Aucun trajet dédié : seulement du trajet existant.",
+   "sources": [
+    {
+     "url": "https://www.caradisiac.com/cocolis-la-solution-pour-rentabiliser-ses-trajets-195165.htm",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Présentation du modèle : coffre inutilisé, paiement selon taille du colis."
+    },
+    {
+     "url": "https://www.economiematin.fr/cotransportage-colis-fins-de-mois",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Risque de requalification en transport professionnel ; coûts carburant et temps supportés par le conducteur."
+    },
+    {
+     "url": "https://www.cocolis.fr/en/parcel-carpooling",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Plateforme de covoiturage de colis lancée en 2015."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 22,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Zone grise : risque de requalification en transport routier de marchandises pour compte d'autrui ; assurance du véhicule à vérifier. Revenus faibles ; à ne faire que de façon occasionnelle.",
+   "first_test": "Aucun test avant vérification de l'assurance et des CGU Cocolis par l'agence.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "covoiturage-domicile-travail-partage-frais",
+   "name": "Covoiturage domicile-travail (partage de frais) comme conducteur",
+   "category": "gig-local",
+   "description": "Prendre des passagers sur son trajet quotidien contre partage de frais ; la prime nationale de 100 EUR pour nouveaux conducteurs est annoncée supprimée selon plusieurs sources (d'autres sources la donnent encore active), le forfait mobilités durables reste (déjà couvert).",
+   "edge": "Zéro effort si Baptiste fait déjà le trajet en voiture ; sinon sans objet.",
+   "sources": [
+    {
+     "url": "https://selectra.info/energie/actualites/marche/covoiturage-domicile-travail-aides-trajets",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Prime de 100 EUR disparue début 2025, aucune aide nationale équivalente ; forfait mobilités durables plafonné à 800 EUR/an."
+    },
+    {
+     "url": "https://euromotor.fr/blog/covoiturage-domicile-travail-2026-aides-applications/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Beaucoup de contenus 2026 parlent encore de la prime alors qu'elle n'existe plus."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18903?lang=en",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Annonce officielle de la prime covoiturage (historique 2023)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Seul le partage de frais est licite (pas de bénéfice). Pas de statut. Prime nationale à ne pas supposer.",
+   "first_test": "Vérifier le mode de transport de Baptiste ; sinon abandonner.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "prime-activite-caf-simulation",
+   "name": "Prime d'activité CAF : test d'éligibilité (simulateur)",
+   "category": "droits-non-reclames",
+   "description": "La prime d'activité (montant forfaitaire 638 EUR/mois pour une personne seule depuis avril 2026, plafond d'éligibilité ~2 000-2 190 EUR net) est versée aux salariés modestes ; à tester sur le simulateur CAF en 5 min.",
+   "edge": "Une action < 10 min ; si éligible, versement mensuel sans activité nouvelle.",
+   "sources": [
+    {
+     "url": "https://caf.fr/allocataires/actualites/actualites-nationales/la-prime-d-activite-augmente-en-2026",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "CAF : revalorisation de la prime d'activité 2026."
+    },
+    {
+     "url": "https://www.mes-allocs.fr/guides/prime-d-activite/plafond-prime-activite/plafond-prime-activite-personne-seule/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Plafond ~2 000-2 190 EUR net pour une personne seule ; forfait 638,28 EUR ; bonification jusqu'à 240,63 EUR."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 29,
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Aucun statut ; déclaration trimestrielle des ressources à la CAF. Probablement non éligible si le salaire net dépasse ~2 200 EUR : scénario à confirmer avec le simulateur.",
+   "first_test": "Baptiste utilise le simulateur officiel CAF (10 min) ou communique son net mensuel pour que l'agence conclue.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cheque-energie-demande",
+   "name": "Chèque énergie : demande avant le 31/12/2026 si éligible",
+   "category": "droits-non-reclames",
+   "description": "48 à 194 EUR (personne seule) si le revenu fiscal de référence par unité de consommation est inférieur à 11 000 EUR ; attribution automatique, demande possible jusqu'au 31/12/2026 pour les non identifiés.",
+   "edge": "Une démarche de 10 min ; peu probable pour un salarié à temps plein.",
+   "sources": [
+    {
+     "url": "https://www.fournisseurs-electricite.com/guides/social/cheque-energie/condition",
+     "kind": "blog / guide",
+     "financial_interest": true,
+     "finding": "Plafond 11 000 EUR/UC en 2026 ; barème 194/146/98/48 EUR pour une personne seule ; demande jusqu'au 31/12/2026."
+    },
+    {
+     "url": "https://www.connaissancedesenergies.org/quest-ce-que-le-cheque-energie",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Description du dispositif chèque énergie."
+    },
+    {
+     "url": "https://www.energie-info.fr/fiche_pratique/cheque-energie/",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Médiateur national de l'énergie : fiche pratique chèque énergie."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 33,
+   "est_monthly_eur": 8,
+   "startup_cost_eur": 0,
+   "first_euro_days": 15,
+   "legal_notes": "Aucun statut. Éligibilité très probablement nulle avec un CDI temps plein (RFR/UC > 11 000 EUR) ; ne tester que si le foyer est modeste.",
+   "first_test": "Agence vérifie sur le simulateur officiel avec le RFR de Baptiste (si fourni) ; sinon classer.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "okkazeo-jeux-societe-occasion",
+   "name": "Revente de jeux de société d'occasion (Okkazeo, Vinted, Leboncoin)",
+   "category": "revente",
+   "description": "Marketplace spécialisée Okkazeo pour jeux de société d'occasion (annonces sans commission selon un guide) ; jeux épuisés ou recherchés revendus au-dessus du neuf, jeux récents se revendent mal.",
+   "edge": "Arbitrage vide-greniers/Leboncoin ; complétude à vérifier ; marge limitée.",
+   "sources": [
+    {
+     "url": "https://gusandco.net/2026/05/02/revendre-jeux-societe-ligne/",
+     "kind": "blog / guide",
+     "financial_interest": false,
+     "finding": "Guide : Okkazeo ciblé et sans commission pour particuliers ; annonces visibles souvent invendues."
+    },
+    {
+     "url": "https://margeoapp.com/blog/revente-jeux-de-societe",
+     "kind": "blog / guide",
+     "financial_interest": true,
+     "finding": "Pièce manquante peut diviser le prix par trois ; jeux retirés du catalogue prennent de la valeur."
+    },
+    {
+     "url": "https://www.okkazeo.com/annonces/view/1055545",
+     "kind": "marketplace",
+     "financial_interest": false,
+     "finding": "Exemple d'annonce sur la place de marché."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 4,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 24,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 30,
+   "first_euro_days": 30,
+   "legal_notes": "Vente occasionnelle de ses propres affaires sans statut ; l'achat pour revente régulière demanderait un statut (> seuil d'occasionnel).",
+   "first_test": "Inventorier 5 jeux possédés, comparer prix Okkazeo/Vinted (consultation manuelle, pas de collecte automatisée) avant toute mise en vente.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "storj-noeud-stockage",
+   "name": "Nœud de stockage Storj sur disque disponible",
+   "category": "revenu-passif",
+   "description": "Louer de l'espace disque et de la bande passante à Storj : 1,35 USD/To/mois de stockage et 1 USD/To d'egress selon la page officielle ; les retours des opérateurs varient de 2 à 5 USD/To et les paiements sont en crypto (L1 Ethereum).",
+   "edge": "Automatisé après installation ; demande disque dédié et connexion stable.",
+   "sources": [
+    {
+     "url": "https://storj.dev/node/payouts",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Barème officiel 2026 : 1,35 USD/To stockage, 1 USD/To egress ; paiement L1 Ethereum."
+    },
+    {
+     "url": "https://forum.storj.io/t/helping-the-network-become-profitable-what-can-operators-contribute-while-staying-viable-calculator-inside/32104",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Fil d'opérateurs : profitabilité marginale après baisse des tarifs."
+    },
+    {
+     "url": "https://forum.truenas.com/t/storj-price-increase-warning/66215",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Discussion d'opérateurs sur les changements de prix."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 4,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 26,
+   "est_monthly_eur": 5,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Revenus crypto à déclarer (particulier : gains d'actifs numériques) ; revenu <10 EUR/mois sur un disque de 2 To, pas de quoi atteindre l'objectif. Peu d'intérêt hors disque inutilisé.",
+   "first_test": "Ne pas lancer : valeur seulement documentaire (revenu passif marginal).",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "location-rp-courte-duree-pendant-vacances",
+   "name": "Location de sa résidence principale pendant ses vacances (limite 120 jours, 90 si la commune le décide)",
+   "category": "location-actifs",
+   "description": "Mettre sa résidence principale en location courte durée pendant ses absences (plafond légal 120 nuits/an, 90 dans les communes qui le décident), avec numéro d'enregistrement dans les grandes villes.",
+   "edge": "Revenu sans activité si Baptiste part régulièrement ; ne vaut que si propriétaire ou bail le permet.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/location-meublee-de-tourisme-quelles-sont-les-regles-respecter-pour-sa-residence",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Règles : max 120 jours/an, jusqu'à 90 jours par délibération municipale ; enregistrement."
+    },
+    {
+     "url": "https://www.houst.com/blog/reglementation-airbnb-paris",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Paris : plafond de 90 nuits annoncé depuis 2025 (sources divergentes)."
+    },
+    {
+     "url": "https://e-immobilier.credit-agricole.fr/conseils/locatif/airbnb-regles-fiscalite-rentabilite",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Régime fiscal des meublés courte durée (abattement réduit à 30 % cité, à vérifier)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 2
+   },
+   "total": 26,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Pas de statut requis pour une location occasionnelle de la RP, mais revenus à déclarer (meublé) ; autorisation du bailleur ou de la copropriété obligatoire ; amende en cas de dépassement (10 000 EUR cités par une source secondaire).",
+   "first_test": "Baptiste confirme oui/non qu'il est propriétaire ou autorisé, et ses périodes d'absence 2027 ; l'agence évalue les revenus.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "enqueteur-mobilite-transports-idf",
+   "name": "Enquêteur terrain mobilité/transports en IDF (comptages, enquêtes voyageurs)",
+   "category": "emploi-salarie",
+   "description": "Postes d'enquêteur en CDD d'usage chez les bureaux d'études titulaires des marchés d'Île-de-France Mobilités (EGT, comptages et enquêtes sur le réseau), souvent en week-end ou horaires courts.",
+   "edge": "Terrain compatible avec temps libre ; pas de statut (salarié du prestataire).",
+   "sources": [
+    {
+     "url": "https://www.iledefrance-mobilites.fr/l-innovation/enquete-globale-transport/",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "IDFM : l'Enquête Globale Transport est confiée à des enquêteurs mandatés."
+    },
+    {
+     "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/01/26-2891.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "BOAMP janvier 2026 : accord-cadre comptages, enquêtes, mesures de charge sur le réseau IDF ; recrutement et formation des enquêteurs noté."
+    },
+    {
+     "url": "https://www.ville-levallois.fr/wp-content/uploads/2026/04/Fiche-de-poste-enqueteurs-lignes-de-bus-TEST-1.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fiche de poste d'enquêteur sur lignes de bus de banlieue (TEST SA)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Salarié du prestataire, pas de statut. Pas d'offre ouverte vérifiée aujourd'hui. Vérifier la compatibilité avec le CDI (48 h/semaine).",
+   "first_test": "Agence liste les bureaux d'études (TEST SA, Ifop, Dataresearch) ; Baptiste envoie une candidature spontanée seulement si les offres existent.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "github-sponsors-open-collective",
+   "name": "Soutien financier d'un projet open source (GitHub Sponsors, Open Collective)",
+   "category": "micro-saas",
+   "description": "Maintenir un outil open source utile (par exemple pour n8n ou la logistique) et recevoir des dons récurrents ; 25 % des mainteneurs reçoivent un revenu de programmes de dons selon Tidelift 2024.",
+   "edge": "Une base de code existe déjà dans les projets de l'agence.",
+   "sources": [
+    {
+     "url": "https://github.blog/open-source/maintainers/100-million-for-open-source-a-milestone-built-by-the-community/",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "GitHub : plus de 100 millions USD cumulés investis via Sponsors (montant par mainteneur non publié)."
+    },
+    {
+     "url": "https://dev.to/tidelift/whos-paying-the-maintainers-donation-programs-employers-and-tidelift-3j4k",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Tidelift 2024 : 25 % des mainteneurs reçoivent de l'argent de programmes de dons."
+    },
+    {
+     "url": "https://www.helpnetsecurity.com/2026/07/21/open-source-github-sponsors-100-million/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Les mainteneurs restent sous-financés malgré 100 millions USD."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 22,
+   "est_monthly_eur": 5,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Dons de particulier à déclarer ; revenu faible et incertain pour un nouveau projet ; pas un chemin vers +1 000 EUR.",
+   "first_test": "Ne pas lancer.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "canva-creators-templates",
+   "name": "Créateur de templates Canva (Canva Creators)",
+   "category": "produits-numeriques",
+   "description": "Publier des templates sur Canva et être rémunéré en pool selon les usages ; inscription sur portfolio, délais de réponse longs et barème non publié.",
+   "edge": "Aucune ; marché de templates saturé (voir Etsy).",
+   "sources": [
+    {
+     "url": "https://www.canva.com/help/canva-creators-program/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Rémunération proportionnelle aux usages (téléchargements/impressions) ; templates gratuits et Pro."
+    },
+    {
+     "url": "https://www.krea.ai/blog/can-you-make-money-with-canva-creators-program-and-etsy-templates-in-2026",
+     "kind": "blog / guide",
+     "financial_interest": true,
+     "finding": "Canva ne publie pas les montants ni la taille du pool ; programme en bêta ; éléments fermés aux nouveaux inscrits."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Revenus à déclarer ; accès sur sélection ; revenu dépendant d'un algorithme opaque.",
+   "first_test": "Candidater seulement si 5 templates sont prêts ; sinon ne rien faire.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mise-en-page-livres-auteurs-independants",
+   "name": "Mise en page de romans et ebooks pour auteurs indépendants (KDP, IngramSpark)",
+   "category": "services-tpe",
+   "description": "Formatage ebook/broché pour auteurs auto-édités ; offre existante sur Fiverr FR (au moins 19 vendeurs sur une page de résultats, la plupart étrangers) et profils Malt.",
+   "edge": "Baptiste est lui-même auteur KDP : connaît les contraintes ; mais marché saturé par des prix bas.",
+   "sources": [
+    {
+     "url": "https://fr.fiverr.com/formatpub/expertly-format-your-book",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Gig de mise en page de livre ; liste de 19+ gigs concurrents sur la page de résultats."
+    },
+    {
+     "url": "https://www.malt.fr/profile/julianebosch",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Profil Malt d'accompagnement à l'auto-édition à 550 EUR/jour (exemple unique)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Nécessite micro-entreprise ou portage pour facturer. Prix de marché non vérifiés (pas de grille).",
+   "first_test": "Attendre qu'un statut existe ; sinon ne rien lancer.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "renfort-soldes-hiver-cdd-janvier",
+   "name": "Renfort CDD soldes d'hiver (6 janvier au 2 février 2027) dans les grands magasins parisiens",
+   "category": "emploi-salarie",
+   "description": "Conseillers de vente en CDD soldes (Le Bon Marché, grands magasins, enseignes) à partir de janvier 2027 ; fenêtre courte et datée : soldes du 6 janvier au 2 février 2027 (France métropolitaine).",
+   "edge": "Présence en week-end et soirs possible ; recrutement rapide en janvier.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Dates officielles des soldes d'hiver 2027."
+    },
+    {
+     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03305",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Le Bon Marché : CDD conseiller de vente soldes, début 01/02/2027."
+    },
+    {
+     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03277",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Le Bon Marché : CDD conseillers de vente janvier à août 2027, début 04/01/2027."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 5,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 30,
+   "est_monthly_eur": 350,
+   "startup_cost_eur": 0,
+   "first_euro_days": 40,
+   "legal_notes": "Salarié, aucun statut. Les postes sont souvent à temps plein : le cumul avec le CDI impose du temps partiel/week-end et l'accord de l'employeur (48 h/semaine). Revenu sur 4 semaines seulement.",
+   "first_test": "Agence repère 10 offres week-end/soirs IDF ; Baptiste postule en janvier s'il valide.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "indemnite-teletravail-employeur",
+   "name": "Allocation forfaitaire de télétravail (exonérée jusqu'à 59,40 EUR/mois)",
+   "category": "droits-salaries",
+   "description": "Si Baptiste télétravaille, l'employeur peut verser 2,70 EUR/jour (max 59,40 EUR/mois) sans cotisations ni impôt (3,30 EUR/72,60 EUR avec accord collectif) ; non obligatoire sans accord.",
+   "edge": "Une demande écrite ; certains employeurs ont un accord télétravail déjà.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/entreprises/entreprises-ce-que-vous-devez-savoir-sur-le-teletravail",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cadre du télétravail et indemnisation des frais."
+    },
+    {
+     "url": "https://www.spendesk.com/fr/blog/forfait-teletravail-2026-frais-professionnels/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Plafonds Urssaf 2026 : 2,70 EUR/jour et 59,40 EUR/mois sans accord."
+    },
+    {
+     "url": "https://www.jechange.fr/telecom/internet/news/teletravail-indemnite-urssaf-box-internet-employeur",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Même barème 2,70 EUR/jour et 59,40 EUR/mois."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 33,
+   "est_monthly_eur": 25,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Salarié, aucun statut. Facultatif pour l'employeur sans accord. À ne demander que si Baptiste télétravaille régulièrement.",
+   "first_test": "Baptiste vérifie dans l'accord télétravail/intranet si l'indemnité est prévue ; sinon la demande suivante.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "per-deduction-impot-2026",
+   "name": "Versement PER avant le 31/12/2026 pour réduire l'impôt 2027 (économie d'impôt, non un revenu)",
+   "category": "economies-fiscalite",
+   "description": "Les versements sur un PER sont déductibles du revenu imposable (plafond de l'avis d'impôt, ~4 710 EUR pour un salarié selon un exemple) ; économie = versement x tranche marginale (30 % : jusqu'à 1 500 EUR pour 5 000 EUR versés). Capital bloqué jusqu'à la retraite.",
+   "edge": "Seulement si Baptiste est imposé à 30 % ou plus et dispose de l'épargne ; 11 jours restants pour 2026.",
+   "sources": [
+    {
+     "url": "https://www.toutsurmesfinances.com/retraite/per-versement-deduction-impot.html",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Seul un versement enregistré avant le 31/12/2026 compte pour 2026 ; économie dépendant de la tranche."
+    },
+    {
+     "url": "https://placement.meilleurtaux.com/retraite/per/plafond-per.html",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Plafond de déduction sur l'avis d'impôt ; sortie imposable."
+    },
+    {
+     "url": "https://www.fortuneo.fr/blog/plafond-per",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Fonctionnement de la déduction."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 3,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 50,
+   "startup_cost_eur": 500,
+   "first_euro_days": 120,
+   "legal_notes": "Pas un revenu : un report d'impôt, avec capital bloqué. Hors budget de l'agence (apport de Baptiste). À considérer seulement avec avis d'impôt et épargne connus.",
+   "first_test": "Demander à Baptiste son TMI et son plafond PER (avis d'impôt) en 1 message ; sinon classer.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "frais-reels-declaration-2027",
+   "name": "Déclaration en frais réels (au lieu des 10 %) si trajet domicile-travail long",
+   "category": "economies-fiscalite",
+   "description": "Option aux frais réels dans la déclaration de revenus 2026 (campagne d'avril à juin 2027 ; IDF limite en ligne début juin d'après le calendrier 2026) : pertinente seulement si les frais de transport/repas dépassent 10 % ; trajets pris en compte jusqu'à 40 km par trajet.",
+   "edge": "Calcul fait par l'agence en 20 min avec 3 données.",
+   "sources": [
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14686",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Calendrier et règles de la déclaration de revenus."
+    },
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/bareme-kilometrique",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Barème kilométrique pour frais réels, plafond de 40 km par trajet."
+    },
+    {
+     "url": "https://neofa.com/?p=34430",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Comparatif frais réels vs abattement 10 %."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 2,
+    "risk": 4
+   },
+   "total": 30,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 150,
+   "legal_notes": "Aucun statut. Gain nul si trajets courts ; pas d'argent avant l'avis d'imposition (été 2027). Justificatifs à conserver.",
+   "first_test": "Baptiste envoie distance domicile-travail et nombre de jours ; l'agence calcule.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "renegociation-assurances-loi-hamon",
+   "name": "Renégociation ou changement d'assurances (auto, habitation, mobile, box) pour économies mensuelles",
+   "category": "economies-fiscalite",
+   "description": "Économie nette mensuelle par comparaison : hausses 2026 de 5-8 % (auto) et 8-10 % (habitation) ; résiliation à tout moment après un an (loi Hamon) ; équivaut à un revenu net.",
+   "edge": "Action unique par contrat ; l'agence prépare les comparatifs.",
+   "sources": [
+    {
+     "url": "https://www.labanquepostale.fr/particulier/footer/list-actu-reglementaires/actus/hamon.html",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Résiliation Hamon : mode d'emploi."
+    },
+    {
+     "url": "https://xpendy.com/fr/blog/france-assurance-auto-et-habitation-en-2026-hausses-de-5-a-10-chez-macif-axa-maaf-maif-et-gmf/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Hausses 2026 : auto +5-8 %, habitation +8-10 %."
+    },
+    {
+     "url": "https://forum.quechoisir.org/post1331394.html",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Retours d'usagers sur la résiliation Hamon."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 27,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Aucun statut, aucun risque ; une économie, pas un revenu. Contrats actuels de Baptiste inconnus. Éviter les comparateurs qui revendent ses données.",
+   "first_test": "Baptiste envoie échéances et montants de ses contrats ; l'agence compare.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "aide-demarches-numeriques-seniors-cesu",
+   "name": "Aide aux démarches administratives en ligne pour seniors (CESU), pic déclaration de revenus avril-juin 2027",
+   "category": "services-locaux",
+   "description": "Aider des seniors à utiliser impots.gouv, Ameli, etc. ; service à la personne éligible CESU ; demande publique forte (illectronisme), mais offre gratuite concurrente (France Services, médiateurs).",
+   "edge": "Aisance numérique + patience ; saisonnalité de la déclaration de revenus.",
+   "sources": [
+    {
+     "url": "https://www.pour-les-personnes-agees.gouv.fr/preserver-son-autonomie/preserver-son-autonomie-et-sa-sante/aide-aux-demarches-numeriques-comment-etre-accompagne",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Aide gratuite via France Services et médiateurs numériques ; Aidants Connect."
+    },
+    {
+     "url": "https://www.entreprises.gouv.fr/files/files/directions_services/services-a-la-personne/publications/services-a-la-personne-tout-savoir.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Assistance informatique et administrative figure parmi les services à la personne."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 24,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 40,
+   "legal_notes": "CESU possible en emploi direct (employeur = le senior) ; Aidants Connect pour accéder aux comptes ; tarif non vérifié ; concurrence gratuite.",
+   "first_test": "Sonder 3 voisins/proches seniors ; sinon écarter.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "audit-visibilite-ia-geo-tpe",
+   "name": "Audit de visibilité dans ChatGPT/Gemini/Perplexity pour TPE (GEO)",
+   "category": "services-tpe",
+   "description": "Tester si l'entreprise est citée par les IA sur les requêtes de ses clients, puis recommandations ; tarifs d'agences de 2 000 à 6 000 EUR cités (agences), offre ComeUp existante.",
+   "edge": "Compétence IA/automatisation ; rapport semi-automatisé.",
+   "sources": [
+    {
+     "url": "https://comeup.com/fr/service/564814/auditer-votre-visibilite-dans-chatgpt-gemini-et-perplexity",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Gig d'audit de visibilité IA sur ComeUp."
+    },
+    {
+     "url": "https://www.lafabriquedunet.fr/agences/pages/agences-geo/tarifs",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Tarifs de prestations GEO en 2026."
+    },
+    {
+     "url": "https://digitiz.fr/audit-geo-visibilite-ia/",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Audit GEO : mesure de citation par les IA."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Requiert micro-entreprise ou portage. Résultats non garantis (réponses des IA instables).",
+   "first_test": "Attendre statut ; ne rien lancer.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "surveillant-examens-vacations-2027",
+   "name": "Surveillant d'examens ou de concours (vacations, bac juin 2027)",
+   "category": "emploi-salarie",
+   "description": "Vacations payées à l'heure (autour du SMIC) pour surveiller des examens à l'université ou au rectorat ; SIEC pour Paris/Créteil/Versailles ; sessions de mai-juin.",
+   "edge": "Compatible avec jours de congé posés.",
+   "sources": [
+    {
+     "url": "https://univ-paris8.fr/IMG/pdf/fiche_de_poste_surveillant_d_exam.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fiche de poste de surveillant d'examen, université Paris 8."
+    },
+    {
+     "url": "https://demarche.numerique.gouv.fr/commencer/division-des-examens-et-concours-candidature-pour",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Candidature pour des vacations liées à l'organisation des examens et concours."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 22,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Vacataire public : pas de statut mais déclaration à l'employeur CDI conseillée ; taux horaire non vérifié.",
+   "first_test": "Candidater au printemps 2027 sur le portail académique.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "animateur-periscolaire-paris-vacataire",
+   "name": "Animateur périscolaire vacataire à la Ville de Paris (sans diplôme, 2 jours de formation)",
+   "category": "emploi-salarie",
+   "description": "Vacations pause méridienne (11 h 30-13 h 30) ou soirs ; paiement horaire ; formation obligatoire de 2 jours, BAFA non requis ; incompatible avec un CDI temps plein sur les créneaux de midi.",
+   "edge": "Aucun, créneaux incompatibles avec le CDI en semaine.",
+   "sources": [
+    {
+     "url": "https://www.paris.fr/pages/la-ville-de-paris-recrute-sans-condition-de-diplome-des-adjoints-d-animation-periscolaire-f-h-20026",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Ville de Paris : recrutement sans condition de diplôme d'adjoints d'animation périscolaire."
+    },
+    {
+     "url": "https://info.fr/paris-recrutement-animateurs-vacataires-periscolaire-bafa-formation/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "BAFA non obligatoire, formation de 2 jours exigée ; créneau 11 h 30-13 h 30 majoritaire."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Statut d'agent vacataire de la Ville ; créneaux incompatibles avec un CDI plein temps ; vérifier cumul.",
+   "first_test": "Écarter sauf si Baptiste a des créneaux de soirée libres.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "veilleur-nuit-hotel-week-end",
+   "name": "Veilleur/réceptionniste de nuit d'hôtel à Paris (week-end, temps partiel)",
+   "category": "emploi-salarie",
+   "description": "CDD/CDI à temps partiel de nuit le week-end (offres France Travail à 12,2-12,5 EUR brut/h, postes 16 à 24 h/semaine) ; Accor propose réceptionniste de nuit CDD week-end.",
+   "edge": "Aucun ; travail de nuit à cumuler avec CDI = risque de dépasser 48 h/semaine.",
+   "sources": [
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/191BNSH",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Hôtel 4 étoiles Paris 13e : veilleur 24 h/semaine, 12,50 EUR brut/h."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/212DCDG",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Veilleur de nuit Paris, CDD 6 mois, ven-sam-dim 19 h-8 h, 39 h/semaine (trop lourd)."
+    },
+    {
+     "url": "https://careers.accor.com/global/en/job/receptionniste-de-nuit-we-cdd-in-ibis-styles-paris-gare-de-l-est-chateau-landon-par-jid-56946",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Ibis Styles : réceptionniste de nuit CDD week-end temps partiel."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 25,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Salarié, aucun statut. Plafond légal de 48 h/semaine et durée du repos entre deux emplois à respecter ; l'accord de l'employeur du CDI peut être nécessaire.",
+   "first_test": "Écarter tant que Baptiste n'a pas confirmé la clause de cumul.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "agent-accueil-surveillance-musee-week-end",
+   "name": "Agent d'accueil et de surveillance en musée (CDD week-end, intérim culturel)",
+   "category": "emploi-salarie",
+   "description": "Paris Musées et musées nationaux recrutent des agents contractuels à temps partiel avec week-ends ; l'agence MUSEA fournit des missions courtes à temps partiel.",
+   "edge": "Aucun ; postes à 70 % trop lourds pour un cumul avec un CDI.",
+   "sources": [
+    {
+     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-d-accueil-et-de-surveillance-malmaison-bois-preau-contractuel-week-end-70-hf-reference-2026-2336196/",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Contractuel week-end 70 % au musée de Malmaison."
+    },
+    {
+     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2025-2119490/",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Agent d'accueil et de surveillance Ville de Paris, mardi-dimanche."
+    },
+    {
+     "url": "https://www.hellowork.com/fr-fr/emplois/82106091.html",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Intérim MUSEA, agent d'accueil week-end CDD temps partiel."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 22,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Contractuel public ou intérimaire ; cumul avec CDI à vérifier ; postes à 70 % incompatibles.",
+   "first_test": "Écarter.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mise-sous-pli-propagande-presidentielle-2027",
+   "name": "Mise sous pli de la propagande électorale (présidentielle 18 avril et 2 mai 2027)",
+   "category": "emploi-salarie",
+   "description": "Opération de conditionnement des professions de foi, confiée en 2025-2029 à un prestataire via accord-cadre ; recrutement temporaire par ce prestataire (avril 2027) ; préfets organisent selon département.",
+   "edge": "Aucun ; travail de préparation de nuit/week-end sur quelques jours.",
+   "sources": [
+    {
+     "url": "https://www.vie-publique.fr/eclairage/304948-election-presidentielle-2027-communication-gouvernementale",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cadre de l'élection présidentielle 2027."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/f96f27a9-7872-41e4-aa34-5d11f319121c",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Accord-cadre de mise sous pli de la propagande électorale 2025-2029."
+    },
+    {
+     "url": "https://www.publicsenat.fr/actualites/politique/propagande-electorale-pourquoi-le-gouvernement-a-eu-recours-a-un-cabinet-de",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Sénat : organisation de la propagande ; externalisation au prestataire."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 19,
+   "est_monthly_eur": 200,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Salarié du prestataire ; aucune offre de recrutement identifiée ; dates à confirmer auprès de la préfecture.",
+   "first_test": "Surveiller les offres du prestataire en mars 2027.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "telus-digital-evaluateur-qa-francais",
+   "name": "TELUS Digital AI Community : évaluateur QA francophone (environ 20-23 EUR/h, freelance)",
+   "category": "micro-travail-ia",
+   "description": "Évaluation de réponses d'IA en français ; offres JOIN/JobTeaser indiquant 20-23 EUR/h, paiement à la tâche, prestataire indépendant résident en France depuis 5 ans.",
+   "edge": "Aucun ; plateforme parmi d'autres du même type (Outlier, Mercor déjà listés).",
+   "sources": [
+    {
+     "url": "https://join.com/companies/telusinternational/17010184-quality-assurance-rater-french-speakers",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "TELUS : Quality Assurance Rater French, 20-23 EUR/h selon annonce."
+    },
+    {
+     "url": "https://www.jobteaser.com/fr/job-offers/e6cde88a-252c-4c9b-b123-912ef8054786-telus-digital-ai-quality-assurance-rater-french-france",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Offre du poste de QA Rater français."
+    },
+    {
+     "url": "https://fr.indeed.com/cmp/Telus-Digital-3",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Avis salariés mitigés (3,5/5) ; heures disponibles incertaines."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Contrat de prestataire indépendant : nécessite probablement un statut ; volume d'heures non garanti.",
+   "first_test": "Attendre statut ; sinon examiner CGU.",
+   "status": "scored",
+   "updated": "2026-12-20"
+  }
+ ],
+ "updates_existing": [
+  {
+   "id": "droits-salarie-non-reclames-fmd-pee",
+   "new_sources": [
+    {
+     "url": "https://www.economie.gouv.fr/entreprises/entreprises-ce-que-vous-devez-savoir-sur-le-teletravail",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cadre officiel de l'indemnisation du télétravail ; plafond Urssaf 2,70 EUR/jour (traité dans indemnite-teletravail-employeur)."
+    },
+    {
+     "url": "https://selectra.info/energie/actualites/marche/covoiturage-domicile-travail-aides-trajets",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Forfait mobilités durables plafonné à 800 EUR/an ; prime covoiturage nationale disparue."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Nouvelles preuves sur le forfait mobilités durables et le télétravail."
+  },
+  {
+   "id": "conciergerie-airbnb",
+   "new_sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/location-meublee-de-tourisme-quelles-sont-les-regles-respecter-pour-sa-residence",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Plafond 120 nuits/an (90 si délibération de la commune) pour la résidence principale ; enregistrement obligatoire."
+    }
+   ],
+   "suggested_scores": {
+    "risk": 2
+   },
+   "note": "Plafonds 90/120 nuits et régime fiscal 2026 réduisent la rentabilité de la conciergerie pour les RP."
+  },
+  {
+   "id": "mercor-alignerr-ai-trainer-fr",
+   "new_sources": [
+    {
+     "url": "https://join.com/companies/telusinternational/17010184-quality-assurance-rater-french-speakers",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "TELUS Digital : QA Rater français à 20-23 EUR/h, concurrent direct (voir telus-digital-evaluateur-qa-francais)."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Plateforme équivalente trouvée."
+  },
+  {
+   "id": "side-weekend-logistics",
+   "new_sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Soldes d'hiver 2027 : 6 janvier au 2 février, pic de retours e-commerce début février."
+    }
+   ],
+   "suggested_scores": {},
+   "note": "Pic saisonnier de retours après soldes ; chercher des CDD en janvier-février."
+  }
+ ]
+}
