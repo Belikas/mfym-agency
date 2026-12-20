@@ -9,7 +9,7 @@
  "hours_budget": 4,
  "start": "",
  "kill_date": "2026-12-20",
- "status": "blocked",
+ "status": "parked",
  "blocked_on": [
   "A-07 : creation de la micro-entreprise (seule condition restante)"
  ],
@@ -45,7 +45,14 @@
   {
    "date": "2026-11-30",
    "note": "Statut passé de running à blocked : rien n'a bougé depuis le 23-24/11, tout attend Baptiste. Repasse en running dès la réponse (livrables prêts)."
+  },
+  {
+   "date": "2026-12-20",
+   "value": 0,
+   "note": "Kill date atteinte sans publication ; parked selon drafts/decisions-kill-2026-12-20.md."
   }
  ],
- "owner_agent": "redacteur"
+ "owner_agent": "redacteur",
+ "decision": "Kill date 20/12 : PARKED (pas killed). Jamais publié faute de oui à A-07 : hypothèse non testée, un kill serait un faux négatif. Livrables prêts (critique 4/5). Reprise : oui à A-07 -> publication, nouvelle kill date = publication + 21 j.",
+ "decided_at": "2026-12-20T07:35:00+01:00"
 }

@@ -9,7 +9,7 @@
  "hours_budget": 2,
  "start": "2026-11-22",
  "kill_date": "2026-12-20",
- "status": "blocked",
+ "status": "parked",
  "blocked_on": [
   "A-04 : publier la version gratuite sur Gumroad",
   "compte community.n8n.io a creer par Baptiste (email + Discourse, gratuit) pour diffuser",
@@ -83,8 +83,15 @@
   {
    "date": "2026-11-30",
    "note": "Statut passé de running à blocked : rien n'a bougé depuis le 23-24/11, tout attend Baptiste. Repasse en running dès la réponse (livrables prêts)."
+  },
+  {
+   "date": "2026-12-20",
+   "value": 0,
+   "note": "Kill date atteinte sans publication ; parked selon drafts/decisions-kill-2026-12-20.md."
   }
  ],
  "owner_agent": "atelier",
- "measurement": "Gumroad n'expose aucun chiffre public et son API exige un jeton du compte de Baptiste : le seuil (>=30 inscrits ou >=3 precommandes) ne sera donc pas mesurable par l'agence seule. Des que A-04 est acceptee et le produit publie, la capture hebdomadaire du tableau de bord Gumroad (vues, inscrits, ventes) est a ajouter a T-02 (capture Whop, deja hebdomadaire) plutot que de creer une tache separee. Lecon exp-01 : prevoir la collecte du chiffre AVANT la kill date, sinon la decision du 20/12 se prend sans donnees."
+ "measurement": "Gumroad n'expose aucun chiffre public et son API exige un jeton du compte de Baptiste : le seuil (>=30 inscrits ou >=3 precommandes) ne sera donc pas mesurable par l'agence seule. Des que A-04 est acceptee et le produit publie, la capture hebdomadaire du tableau de bord Gumroad (vues, inscrits, ventes) est a ajouter a T-02 (capture Whop, deja hebdomadaire) plutot que de creer une tache separee. Lecon exp-01 : prevoir la collecte du chiffre AVANT la kill date, sinon la decision du 20/12 se prend sans donnees.",
+ "decision": "Kill date 20/12 : PARKED (pas killed). Jamais publié faute de oui à A-04 + compte community.n8n.io : hypothèse non testée. Page et post n8n prêts (critique ok). Reprise : oui à A-04 -> publication, nouvelle kill date = publication + 14 j.",
+ "decided_at": "2026-12-20T07:35:00+01:00"
 }

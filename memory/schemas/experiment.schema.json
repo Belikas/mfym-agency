@@ -41,6 +41,7 @@
     "blocked",
     "scaled",
     "adjusted",
+    "parked",
     "killed"
    ]
   },

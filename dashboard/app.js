@@ -344,7 +344,7 @@ function updateDesks() {
 // ---------- Cartes ----------
 const age = (f) => { const t = typeof f === "number" ? f : S && S.mtimes && S.mtimes[f]; return t ? `<span class="age" title="fraîcheur du fichier ${esc(f)}">maj ${ago(t)}</span>` : `<span class="age">pas encore de données</span>`; };
 const errBox = (sec) => (S.errors && S.errors[sec] ? `<p class="err">Fichier illisible : ${esc(S.errors[sec])}</p>` : "");
-const EXP_ST = { ready: ["prêt", "info"], running: ["en cours", "good"], blocked: ["bloqué", "warn"], scaled: ["étendu", "gold"], adjusted: ["ajusté", "info"], killed: ["tué", "bad"] };
+const EXP_ST = { ready: ["prêt", "info"], running: ["en cours", "good"], blocked: ["bloqué", "warn"], scaled: ["étendu", "gold"], adjusted: ["ajusté", "info"], parked: ["en pause", ""], killed: ["tué", "bad"] };
 const LEAD_ST = { testing: ["en test", "good"], scored: ["notée", ""], parked: ["en pause", ""], killed: ["abandonnée", "bad"], scaled: ["étendue", "gold"], new: ["nouvelle", "info"] };
 const RUN_ST = { ok: "good", done: "good", success: "good", completed: "good", lock_test_done: "good", quota: "warn", timeout: "warn", skipped_locked: "", skipped_idle: "", failed: "bad", error: "bad", failure: "bad", auth: "bad", wrapper_error: "bad" };
 const RUN_LBL = { skipped_locked: "verrou pris", skipped_idle: "rien de neuf", quota: "quota", timeout: "délai dépassé", failed: "échec", error: "erreur", ok: "ok", done: "fini", success: "ok", lock_test_done: "test verrou", auth: "connexion Claude", wrapper_error: "erreur lanceur" };
@@ -372,7 +372,7 @@ function renderCards() {
   const exT = Math.max(0, ...Object.entries(S.mtimes || {}).filter(([f]) => f.startsWith("experiments/")).map(([, t]) => t || 0)) || "experiments/";
   out.push(card("tests", "Tests", ex.filter((e) => ["running", "blocked", "ready"].includes(e.status)).length + " actifs", exT, errBox("experiments") + (ex.length ? `<ul>${ex.map((e, i) => {
     const st = EXP_ST[e.status] || [e.status || "?", ""], dl = daysLeft(e.kill_date);
-    const live = !["killed", "scaled"].includes(e.status);
+    const live = !["killed", "scaled", "parked"].includes(e.status);
     const when = e.kill_date ? (live && dl != null ? (dl < 0 ? `<span class="late">échu depuis ${-dl} j</span>` : `J-${dl}`) : "") + `<br>${fmtDate(e.kill_date)}` : "";
     return row(`data-k="exp" data-i="${i}"`, esc(e.title || e.id), chip(st[0], st[1]) + (e.error ? ` <span class="late">${esc(e.error)}</span>` : (e.blocked_on && e.blocked_on.length ? " " + esc(e.blocked_on[0]) : "")), when);
   }).join("")}</ul>` : `<p class="empty">Aucun test lancé.</p>`)));

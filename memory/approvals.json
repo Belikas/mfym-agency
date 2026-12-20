@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:33:31+01:00",
+ "updated": "2026-12-20T07:38:00+01:00",
  "approvals": [
   {
    "id": "A-01",
@@ -108,7 +108,8 @@
    "cost_eur": 0,
    "status": "pending",
    "created": "2026-12-13T07:45:00+01:00",
-   "telegram_message_id": 46
+   "telegram_message_id": 46,
+   "acted_note": "20/12 : option Fortuneo expirée (demande avant le 20/12 non faite). Sur oui -> pas-à-pas BoursoBank seul (drafts/pas-a-pas-A-09-prime-bancaire.md, compter ~100 € sûrs sans EasyMove), tâche T-10. Pas de nouvel envoi Telegram."
   }
  ]
 }

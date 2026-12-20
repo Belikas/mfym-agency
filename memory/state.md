@@ -1,12 +1,12 @@
-# État de l'agence — mis à jour le 19/12/2026 07:45
+# État de l'agence — mis à jour le 20/12/2026 07:40
+
+**20/12 : rien de Baptiste. exp-02 et exp-03 → `parked`** à leur kill date (jamais publiés ; nouveau statut d'expérience, dashboard « en pause »). Option Fortuneo d'A-09 expirée : un oui = BoursoBank seul. Demain 21/12 : exp-06 → parked si toujours pas de photos (T-08). Hebdo 10:00 aujourd'hui : trancher `skipped_idle` aussi à 07:30.
 
 **19/12 : rien de Baptiste, aucune kill date passée.** gbp-optimisation revérifiée 30→27/45 **parkée** (aucune demande TPE hors vendeurs, 52 fiches ComeUp dont ~4 avec >20 ventes, statut requis ; `benchmarks/gbp-optimisation.md`). Demain 20/12 : appliquer `drafts/decisions-kill-2026-12-20.md` (exp-02/03 → parked) + hebdo.
 
 **18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
 
 **17/12 : rien de Baptiste.** Cooptation 29→23 parkée (plateformes mortes ou primes ≤150 €), hôte événementiel 28→26 (aucune offre 2027 datée). **Décisions des kill dates préparées : `drafts/decisions-kill-2026-12-20.md`** — exp-02/03/06 jamais publiés → `parked`, pas `killed` ; proposition à l'hebdo du 20/12 : `skipped_idle` aussi à 07:30 tant que silence.
-
-**16/12 : rien de Baptiste.** Revérifiées : vast-ai-gpu 28→30/45 **parkée** (GPU réel RTX 4070 ; Vast.ai exige Ubuntu dédié, Salad sous Windows ≈ 6-18 €/mois net, statut probablement requis si récurrent ; `benchmarks/location-gpu-rtx4070.md`) et figuration-cinema 28→21/45 (1 annonce IdF compatible CDI sur 15, Figurants.com payant 12 €/mois ; `benchmarks/figuration-cinema-idf.md`). Aucun exp-09.
 
 **Hebdo 13/12 : cible 1 000 €/mois → 30/06/2027.** 0 € en décembre, 0 h de Baptiste livrée cette semaine, silence Telegram depuis le 22/11. Pipeline 131 (+30, 24 sans statut), aucune nouvelle piste > 30. Équipe inchangée. Portage salarial revérifié (`benchmarks/portage-salarial-cdi.md`) : légal en cumul, mais net ~50 % du CA et pas de mission → 24/45, ne remplace pas A-07.
 
@@ -51,8 +51,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 |---|---|---|---|
 | exp-01-clipping-mesure | **killed 06/12** | — | — |
 | exp-06-vente-affaires | running (lancé 30/11), J+8 sans photos | 21/12 | T-08 (photos des objets) |
-| exp-02-comeup-gigs | blocked (prêt à publier) | 20/12 | A-07 |
-| exp-03-skills-gumroad | blocked (prêt à publier) | 20/12 | A-04 + compte community.n8n.io |
+| exp-02-comeup-gigs | **parked 20/12** (prêt à publier) | publication + 21 j | A-07 |
+| exp-03-skills-gumroad | **parked 20/12** (prêt à publier) | publication + 14 j | A-04 + compte community.n8n.io |
 | exp-04-primes-bancaires | blocked | 31/01 | A-09 |
 | exp-05-cashback | ready (repli) | 30/12 | non envoyé |
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
