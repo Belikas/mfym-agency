@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:20:00+01:00",
+ "updated": "2026-12-21T08:49:48+01:00",
  "tasks": [
   {
    "id": "T-01",
@@ -160,6 +160,26 @@
    "telegram_message_id": 30,
    "blocks": [
     "exp-06-vente-affaires"
+   ]
+  },
+  {
+   "id": "T-09",
+   "title": "Tes RTT 2026 non pris : te les faire payer (~130-160 € nets le jour)",
+   "purpose": "exp-09. La loi permet de vendre à ton employeur des jours de RTT non pris, payés au moins +10 % (souvent +25 %) et exonérés d'impôt sur le revenu (plafond 7 500 €/an). 5 jours ≈ 640-810 € nets sur la paie de janvier. Aucun statut, aucune dépense. Urgent : chez beaucoup d'employeurs les RTT non pris sont perdus au 31/12. Il peut refuser sans motif ; tu gardes la décision de renoncer ou non à ces jours de repos.",
+   "steps": [
+    "Regarde ton solde de RTT 2026 (fiche de paie de novembre ou logiciel RH). Si tu n'as pas de RTT ou si tu es au forfait-jours : réponds juste « 0 » au bot, c'est fini.",
+    "Sinon, choisis combien de jours tu veux vendre (ceux que tu ne prendras pas avant le 31/12).",
+    "Envoie ce message à la paie/RH (adapte les crochets) : « Bonjour [prénom], dans le cadre du dispositif de monétisation des jours de repos (art. 5 de la loi n° 2022-1157 du 16/08/2022), je souhaite renoncer à [N] jours de RTT acquis en 2026 et non pris, contre rémunération majorée selon les règles applicables dans l'entreprise. Serait-il possible de les inclure sur la paie de [janvier] ? Merci de me confirmer votre accord par écrit, ainsi que le taux de majoration retenu. Cordialement, [Nom] »",
+    "Facultatif, même occasion : si tu télétravailles et ne touches aucune allocation télétravail, ajoute à ton message : « Par ailleurs, l'entreprise prévoit-elle l'allocation forfaitaire de télétravail (2,70 € par jour télétravaillé, exonérée dans la limite de 59,40 €/mois) ? » (~25-50 €/mois, non obligatoire pour l'employeur sans accord).",
+    "Réponds au bot : nombre de jours demandés. Puis, quand tu l'as, la réponse de la paie (oui/non, taux)."
+   ],
+   "est_minutes": 15,
+   "deliverable": "Au bot : « 0 » ou le nombre de jours demandés (+ « télétravail demandé » si tu as ajouté la phrase) ; plus tard la réponse de la paie (oui/non + taux).",
+   "status": "open",
+   "created": "2026-12-21T09:00:00+01:00",
+   "telegram_message_id": 57,
+   "blocks": [
+    "exp-09-rachat-rtt"
    ]
   }
  ]

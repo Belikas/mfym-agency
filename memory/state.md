@@ -1,14 +1,12 @@
-# État de l'agence — mis à jour le 20/12/2026 10:30
+# État de l'agence — mis à jour le 21/12/2026 09:05
+
+**21/12 : rien de Baptiste. exp-06 → `parked`** (J+21 sans photo ; T-08 reste ouverte pour janvier). **exp-09 rachat de RTT lancé : T-09 envoyée** (15 min : solde RTT puis message à la paie, brouillon fourni ; +phrase facultative allocation télétravail). Note revue 32→27 (`benchmarks/rachat-rtt.md`, ~640-810 € nets pour 5 j, one-off) mais urgent (RTT perdus au 31/12 chez beaucoup d'employeurs). PLFSS 2027 (18/12) rendrait le dispositif permanent, CC/JO à confirmer. 0 test réellement en cours (exp-04 et exp-09 bloqués sur Baptiste). Mercredi 23/12 : benchmarker renfort-soldes-hiver (30).
 
 **Hebdo 20/12 : cible 1 000 €/mois → 31/07/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 162 (+31, surtout des droits ponctuels 10-60 €/mois ; top sans statut : rachat-rtt 32 avant le 31/12, renfort-soldes-hiver 30). Équipe inchangée. **Run 07:30 désormais sauté si rien de nouveau, sauf le mercredi** (`scripts/run.ps1`). Demain 21/12 : exp-06 → parked si pas de photos (la kill date réveille le run).
 
 **20/12 : rien de Baptiste. exp-02 et exp-03 → `parked`** à leur kill date (jamais publiés ; nouveau statut d'expérience, dashboard « en pause »). Option Fortuneo d'A-09 expirée : un oui = BoursoBank seul. Demain 21/12 : exp-06 → parked si toujours pas de photos (T-08). Hebdo 10:00 aujourd'hui : trancher `skipped_idle` aussi à 07:30.
 
-**19/12 : rien de Baptiste, aucune kill date passée.** gbp-optimisation revérifiée 30→27/45 **parkée** (aucune demande TPE hors vendeurs, 52 fiches ComeUp dont ~4 avec >20 ventes, statut requis ; `benchmarks/gbp-optimisation.md`). Demain 20/12 : appliquer `drafts/decisions-kill-2026-12-20.md` (exp-02/03 → parked) + hebdo.
-
 **18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
-
-**17/12 : rien de Baptiste.** Cooptation 29→23 parkée (plateformes mortes ou primes ≤150 €), hôte événementiel 28→26 (aucune offre 2027 datée). **Décisions des kill dates préparées : `drafts/decisions-kill-2026-12-20.md`** — exp-02/03/06 jamais publiés → `parked`, pas `killed` ; proposition à l'hebdo du 20/12 : `skipped_idle` aussi à 07:30 tant que silence.
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 
@@ -50,7 +48,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | id | statut | kill date | bloqué par |
 |---|---|---|---|
 | exp-01-clipping-mesure | **killed 06/12** | — | — |
-| exp-06-vente-affaires | running (lancé 30/11), J+8 sans photos | 21/12 | T-08 (photos des objets) |
+| exp-06-vente-affaires | **parked 21/12** | mise en ligne + 21 j | T-08 (photos des objets) |
+| exp-09-rachat-rtt | blocked (lancé 21/12) | 28/02/2027 | T-09 (15 min) |
 | exp-02-comeup-gigs | **parked 20/12** (prêt à publier) | publication + 21 j | A-07 |
 | exp-03-skills-gumroad | **parked 20/12** (prêt à publier) | publication + 14 j | A-04 + compte community.n8n.io |
 | exp-04-primes-bancaires | blocked | 31/01 | A-09 |
@@ -58,7 +57,8 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr **rétrogradée 29/45 le 05/12** (confiance low, ~8 €/mois, Quoty probablement fermée ; `benchmarks/shopmium-quoty-odr.md`, brouillon `drafts/exp-07-...json`). Repli faible : à re-trancher à l'hebdo 06/12 face aux autres 29-31 `scored`. Extension Chrome parquée le 29/11.
 
-## En attente de Baptiste (3 approbations + 1 tâche)
+## En attente de Baptiste (3 approbations + 2 tâches)
+- **T-09** (15 min, 21/12) : RTT 2026 non pris → message à la paie (exp-09). Urgent avant le 31/12.
 - **A-09** (13/12) : ouvrir Fortuneo avant le 20/12, sinon BoursoBank. 0 €.
 - **A-08** (09/12) : candidater agent recenseur 2027, limite Sartrouville 31/12.
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, sites vitrines, GBP, Codeur.com, fiches-produits-ia.

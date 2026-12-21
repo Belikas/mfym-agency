@@ -1,0 +1,23 @@
+{
+ "id": "exp-09-rachat-rtt",
+ "lead_id": "rachat-rtt-monetisation",
+ "title": "Rachat de jours de RTT 2026 non pris par l'employeur",
+ "hypothesis": "Si Baptiste a des RTT 2026 non pris (hors forfait-jours) et envoie une demande écrite de rachat avant la clôture de décembre, l'employeur accepte au moins une partie, payée avec majoration ≥10 % sur la paie de janvier ou février 2027 : premier euro net de l'agence, pour ≤15 min de Baptiste, 0 € et sans statut.",
+ "metric": "Jours rachetés et montant net sur la fiche de paie (capture ou chiffre envoyé par Baptiste)",
+ "threshold": "≥1 jour accepté au 28/02/2027 = succès (premier euro) ; refus ou 0 RTT = tuer",
+ "cost_eur": 0,
+ "hours_budget": 0.25,
+ "start": "2026-12-21",
+ "kill_date": "2027-02-28",
+ "status": "blocked",
+ "blocked_on": [
+  "T-09 : solde RTT + envoi du message à la paie (Baptiste)"
+ ],
+ "results": [
+  {
+   "date": "2026-12-21",
+   "note": "Lancé à la place d'exp-06 (parked). Revérifié en source : jours acquis jusqu'au 31/12/2026 couverts ; PLFSS 2027 adopté le 18/12 rend le dispositif permanent (CC/JO à confirmer). Note 32 -> 27, mais seul test à 15 min de Baptiste et urgent : beaucoup d'entreprises font perdre les RTT non pris au 31/12. Benchmark : benchmarks/rachat-rtt.md."
+  }
+ ],
+ "owner_agent": "directeur"
+}

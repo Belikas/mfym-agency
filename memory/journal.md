@@ -153,3 +153,8 @@ Aucun des deux n'a été publié (A-07 et A-04 sans réponse depuis le 24/11 et 
 - **Runs** : le run 07:30 est désormais sauté (`skipped_idle`) quand `nothing_new.py` ne trouve rien, sauf le mercredi (benchmarks de la semaine). Les kill dates restent détectées. Économise le quota Max.
 - **Équipe : aucune embauche, aucun licenciement.** Chercheur : seul actif (≈270 événements, benchmarks quotidiens + recherche hebdo livrée et vérifiée). Rédacteur et critique : rien depuis le 08/12 ; atelier : rien depuis le 26/11 — faute d'entrée (tout attend Baptiste), pas de qualité ; agents à la demande, coût nul à l'arrêt. Pas de manque de compétence.
 - Journal : aucune entrée de plus d'un mois (la plus ancienne date du 22/11), rien à archiver.
+
+## 2026-12-21 — Run quotidien 08:41
+- **exp-06 vente d'affaires → `parked`** à sa kill date (J+21 sans photo, hypothèse jamais testée). T-08 reste ouverte : des photos en janvier relancent le test.
+- **exp-09 rachat de RTT lancé (T-09, 15 min)** malgré une note revue de 32 à 27/45 (benchmark `benchmarks/rachat-rtt.md` : one-off ~640-810 € nets pour 5 j, acceptation employeur non prouvée). Raison de passer devant indemnité-télétravail (31, non benchmarkée) : urgence réelle (RTT souvent perdus au 31/12), 15 min de Baptiste, aucun statut, c'est le chemin le plus court vers un premier euro. L'allocation télétravail est greffée en phrase facultative du même message (une tâche par sujet). Entorse assumée à « une seule demande à la fois » : la demande est datée et coûte 15 min.
+- Fait nouveau : le PLFSS 2027 adopté le 18/12/2026 rendrait le rachat de RTT permanent (Conseil constitutionnel et JO à confirmer).
