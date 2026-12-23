@@ -499,27 +499,45 @@
      "kind": "job board",
      "financial_interest": true,
      "finding": "Le Bon Marché : CDD conseillers de vente janvier à août 2027, début 04/01/2027."
+    },
+    {
+     "url": "https://www.hellowork.com/fr-fr/emplois/52233685.html",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Chanel : CDD temps partiel week-end Paris, publie 01/12/2026, exige vente + anglais ; seule offre compatible verifiee."
+    },
+    {
+     "url": "https://www.lvmh.com/fr/nous-rejoindre/nos-offres/CDC15050",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Dior @ Galeries Lafayette : CDD plein temps, 3 ans d'experience ; les renforts soldes sont presque tous a temps plein."
+    },
+    {
+     "url": "https://code.travail.gouv.fr/fiche-service-public/a-quelles-conditions-un-salarie-peut-il-cumuler-plusieurs-emplois",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cumul : 10 h/j, 48 h/sem tous employeurs, loyaute, exclusivite, attestation, amende 1500 EUR."
     }
    ],
    "confidence": "med",
    "evidenced": true,
    "scores": {
-    "time_to_first_euro": 5,
-    "evidence": 3,
+    "time_to_first_euro": 3,
+    "evidence": 2,
     "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 2,
     "automation": 1,
-    "risk": 4
+    "risk": 3
    },
-   "total": 30,
-   "est_monthly_eur": 350,
+   "total": 23,
+   "est_monthly_eur": 300,
    "startup_cost_eur": 0,
    "first_euro_days": 40,
    "legal_notes": "Salarié, aucun statut. Les postes sont souvent à temps plein : le cumul avec le CDI impose du temps partiel/week-end et l'accord de l'employeur (48 h/semaine). Revenu sur 4 semaines seulement.",
-   "first_test": "Agence repère 10 offres week-end/soirs IDF ; Baptiste postule en janvier s'il valide.",
-   "status": "scored",
-   "updated": "2026-12-20"
+   "first_test": "Garee 23/12 (23/45), voir benchmarks/renfort-soldes-hiver.md. Option 30 min : relire clause d'exclusivite, postuler Chanel week-end + Tommy Hilfiger 75002 + 1 mission samedi Brigad/StaffMe.",
+   "status": "parked",
+   "updated": "2026-12-23"
   },
   {
    "id": "frais-reels-declaration-2027",

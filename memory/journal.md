@@ -158,3 +158,7 @@ Aucun des deux n'a été publié (A-07 et A-04 sans réponse depuis le 24/11 et 
 - **exp-06 vente d'affaires → `parked`** à sa kill date (J+21 sans photo, hypothèse jamais testée). T-08 reste ouverte : des photos en janvier relancent le test.
 - **exp-09 rachat de RTT lancé (T-09, 15 min)** malgré une note revue de 32 à 27/45 (benchmark `benchmarks/rachat-rtt.md` : one-off ~640-810 € nets pour 5 j, acceptation employeur non prouvée). Raison de passer devant indemnité-télétravail (31, non benchmarkée) : urgence réelle (RTT souvent perdus au 31/12), 15 min de Baptiste, aucun statut, c'est le chemin le plus court vers un premier euro. L'allocation télétravail est greffée en phrase facultative du même message (une tâche par sujet). Entorse assumée à « une seule demande à la fois » : la demande est datée et coûte 15 min.
 - Fait nouveau : le PLFSS 2027 adopté le 18/12/2026 rendrait le rachat de RTT permanent (Conseil constitutionnel et JO à confirmer).
+
+## 2026-12-23 — Run quotidien 07:30
+- **renfort-soldes-hiver → `parked` (30→23/45)** après benchmark : les renforts soldes sont presque tous à temps plein, 1 seule offre week-end compatible sur 13 (exige expérience vente), ~300 € nets pour 28 h, premier euro ~40 j. Confirme la leçon du 14/12 (pistes non benchmarkées surévaluées de 5-8 points).
+- Pas de nouvelle tâche ni approbation : Baptiste muet depuis le 05/12, T-09 (RTT, échéance 31/12) reste la seule demande à faire passer.

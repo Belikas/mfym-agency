@@ -1,12 +1,12 @@
-# État de l'agence — mis à jour le 21/12/2026 09:05
+# État de l'agence — mis à jour le 23/12/2026 07:55
 
-**21/12 : rien de Baptiste. exp-06 → `parked`** (J+21 sans photo ; T-08 reste ouverte pour janvier). **exp-09 rachat de RTT lancé : T-09 envoyée** (15 min : solde RTT puis message à la paie, brouillon fourni ; +phrase facultative allocation télétravail). Note revue 32→27 (`benchmarks/rachat-rtt.md`, ~640-810 € nets pour 5 j, one-off) mais urgent (RTT perdus au 31/12 chez beaucoup d'employeurs). PLFSS 2027 (18/12) rendrait le dispositif permanent, CC/JO à confirmer. 0 test réellement en cours (exp-04 et exp-09 bloqués sur Baptiste). Mercredi 23/12 : benchmarker renfort-soldes-hiver (30).
+**23/12 : rien de Baptiste. renfort-soldes-hiver benchmarké → `parked` 23/45** (30 avant ; 1 offre compatible week-end sur 13, Chanel, exige expérience vente ; ~300 € nets/4 samedis ; `benchmarks/renfort-soldes-hiver.md`). Aucune nouvelle demande (T-09 urgente reste la seule priorité). Suivants `scored` sans statut, à greffer sur T-09 dès qu'il répond, pas avant : avoirs-oublies-ciclade (29, 5 min), droits-salarie-fmd-pee (29). frais-reels-2027 (30) : à préparer en mars (argent été 2027).
+
+**21/12 : rien de Baptiste. exp-06 → `parked`** (J+21 sans photo ; T-08 reste ouverte pour janvier). **exp-09 rachat de RTT lancé : T-09 envoyée** (15 min : solde RTT puis message à la paie, brouillon fourni ; +phrase facultative allocation télétravail). Note revue 32→27 (`benchmarks/rachat-rtt.md`, ~640-810 € nets pour 5 j, one-off) mais urgent (RTT perdus au 31/12 chez beaucoup d'employeurs). PLFSS 2027 (18/12) rendrait le dispositif permanent, CC/JO à confirmer. 0 test réellement en cours (exp-04 et exp-09 bloqués sur Baptiste).
 
 **Hebdo 20/12 : cible 1 000 €/mois → 31/07/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 162 (+31, surtout des droits ponctuels 10-60 €/mois ; top sans statut : rachat-rtt 32 avant le 31/12, renfort-soldes-hiver 30). Équipe inchangée. **Run 07:30 désormais sauté si rien de nouveau, sauf le mercredi** (`scripts/run.ps1`). Demain 21/12 : exp-06 → parked si pas de photos (la kill date réveille le run).
 
 **20/12 : rien de Baptiste. exp-02 et exp-03 → `parked`** à leur kill date (jamais publiés ; nouveau statut d'expérience, dashboard « en pause »). Option Fortuneo d'A-09 expirée : un oui = BoursoBank seul. Demain 21/12 : exp-06 → parked si toujours pas de photos (T-08). Hebdo 10:00 aujourd'hui : trancher `skipped_idle` aussi à 07:30.
-
-**18/12 : rien de Baptiste.** Après le 20/12, A-09 = BoursoBank seule : BBKOPE180 sans date de fin trouvée, mais la page parrainage officielle lie les 80 € EasyMove à 24 mois de « domiciliation » → compter ~100 € sûrs (note dans `drafts/pas-a-pas-A-09-prime-bancaire.md`).
 
 **13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
 

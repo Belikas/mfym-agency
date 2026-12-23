@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:05:00+01:00",
+ "updated": "2026-12-23T07:50:00+01:00",
  "agents": [
   {
    "id": "directeur",
@@ -21,8 +21,8 @@
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
    "current_task": "",
-   "last_run": "2026-12-21T09:05:00+01:00",
-   "last_result": "exp-06 parked ; exp-09 rachat RTT lancé, T-09 envoyée (15 min)"
+   "last_run": "2026-12-23T07:50:00+01:00",
+   "last_result": "23/12 : rien de Baptiste ; renfort-soldes gare (23/45) ; aucune nouvelle demande"
   },
   {
    "id": "chercheur",
@@ -41,8 +41,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-21T08:50:00+01:00",
-   "last_result": "benchmarks/rachat-rtt.md : dispositif valable (jours 2026 couverts, PLFSS 2027 le rend permanent sous réserve CC), note 32 -> 27",
+   "last_run": "2026-12-23T07:50:00+01:00",
+   "last_result": "Benchmark renfort-soldes-hiver : 30->23/45, 1 offre compatible sur 13, piste garee",
    "current_task": ""
   },
   {
