@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:00:00+01:00",
+ "updated": "2026-12-27T10:45:00+01:00",
  "scoring": "total = 2×délai + 2×preuve + revenu + coût + heures + automatisation + risque (max 45)",
  "leads": [
   {
@@ -155,6 +155,18 @@
      "kind": "official",
      "financial_interest": false,
      "finding": "Aucune limite légale au nombre de comptes ; fichage FICP lié aux incidents de paiement, pas au nombre d'ouvertures"
+    },
+    {
+     "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111841/fortuneo-jusqua-300-euros-pour-une-premiere-ouverture-de-compte-une-carte-bancaire-cb-gold-mastercard-et-la-premiere-ouverture-un-livret",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Fortuneo : jusqu'à 300 EUR du 21/12/2026 au 11/01/2027, réservée aux personnes n'ayant jamais été clientes."
+    },
+    {
+     "url": "https://selectra.info/finance/banques/hello-bank/offre-bienvenue",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Offre Hello bank! affichée jusqu'au 07/07/2026 : expirée ; aucune offre pour janvier 2027 trouvée."
     }
    ],
    "confidence": "high",
@@ -173,63 +185,10 @@
    "startup_cost_eur": 0,
    "first_euro_days": 20,
    "legal_notes": "Imposable au barème IR au-delà de 305 €/an de gains divers (abattement), pas de retenue automatique ; mobilité bancaire n'exige généralement pas le salaire principal (texte exact confirmé chez BoursoBank) ; reprise si clôture <12 mois chez Monabanq (confirmé), zone grise ailleurs ; Hello bank! et BforBank à valider avant le 08/12 et 09/12/2026 respectivement. Détail complet : memory/benchmarks/primes-bancaires.md",
-   "first_test": "Ouvrir un compte Fortuneo (code FTNSEA, carte Gold CB Mastercard) : 5 paiements carte en 90 j + mobilité bancaire sur un prélèvement non-salarial ; seuil ≥160 € crédités sous 90 j",
+   "first_test": "Revu 27/12 : offre Fortuneo FTNSEA en ligne jusqu au 11/01/2027 (Hello bank expirée) ; un oui à A-09 avant le 11/01 rouvre Fortuneo, sinon BoursoBank. Ouvrir un compte Fortuneo (code FTNSEA, carte Gold CB Mastercard) : 5 paiements carte en 90 j + mobilité bancaire sur un prélèvement non-salarial ; seuil ≥160 € crédités sous 90 j",
    "status": "scored",
-   "updated": "2026-12-13",
+   "updated": "2026-12-27",
    "rescore_note": "Hebdo 13/12 : 31 → 33 (pages officielles revérifiées le 13/12)."
-  },
-  {
-   "id": "rachat-rtt-monetisation",
-   "name": "Monétisation des jours de RTT acquis jusqu'au 31/12/2026",
-   "category": "droits-salaries",
-   "description": "Le salarié peut demander à l'employeur le rachat de jours de RTT non pris, payés avec majoration et exonérés d'impôt dans la limite de 7 500 EUR (avec heures sup) selon les sources ; l'employeur peut refuser. Fenêtre : RTT acquis entre 2022 et le 31/12/2026, donc à demander sans attendre.",
-   "edge": "Une seule demande écrite à la paie/RH, calculable en 10 min ; revenu net immédiat sans nouvelle activité ni cumul.",
-   "sources": [
-    {
-     "url": "https://normandie.dreets.gouv.fr/Les-jours-de-RTT-peuvent-etre-monetises-en-accord-avec-l-employeur",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "DREETS : rachat possible en accord avec l'employeur ; heures non imputées sur le contingent d'heures supplémentaires."
-    },
-    {
-     "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/mon-salarie-peut-il-renoncer-a-des-jours-de-repos-contre-monetisation",
-     "kind": "éditeur du service",
-     "financial_interest": true,
-     "finding": "Loi de finances 2022 : l'employeur peut refuser, ne peut pas l'imposer ; jours placés sur CET exclus."
-    },
-    {
-     "url": "https://www.journaldunet.com/management/guide-du-management/1201069-rtt-2025-utilisation-calcul-don-rachat/",
-     "kind": "média / comparateur",
-     "financial_interest": true,
-     "finding": "Rachat valable pour les RTT acquis entre le 01/01/2022 et le 31/12/2026 (prolongation à vérifier)."
-    },
-    {
-     "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "PLFSS 2027 adopté le 18/12/2026, art. 9 : supprime la date butoir du 31/12/2026 (promulgation et Conseil constitutionnel à confirmer)."
-    }
-   ],
-   "confidence": "med",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 3,
-    "monthly_revenue": 1,
-    "startup_cost": 5,
-    "baptiste_hours": 5,
-    "automation": 1,
-    "risk": 3
-   },
-   "total": 27,
-   "est_monthly_eur": 60,
-   "startup_cost_eur": 0,
-   "first_euro_days": 30,
-   "legal_notes": "Salarié : aucune formalité de statut. Dépend de l'accord de l'employeur et de l'existence de RTT dans son contrat (cadre au forfait jours ou 35 h sans RTT = non concerné). Vérifier la prolongation du dispositif après 2026.",
-   "first_test": "exp-09 : Baptiste vérifie son solde RTT 2026 et, s'il en a, envoie le message préparé à la paie/RH (T-09). Revérifié 21/12 : 32 -> 27 (one-off ~640-810 EUR nets pour 5 j, pratique employeur non prouvée).",
-   "status": "testing",
-   "updated": "2026-12-21",
-   "benchmark": "memory/benchmarks/rachat-rtt.md"
   },
   {
    "id": "indemnite-teletravail-employeur",
@@ -255,6 +214,12 @@
      "kind": "média / comparateur",
      "financial_interest": true,
      "finding": "Même barème 2,70 EUR/jour et 59,40 EUR/mois."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18043?lang=en",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Barème officiel 2026 : 2,70 EUR/jour dans la limite de 59,40 EUR/mois sans accord collectif ; 3,30/72,60 avec accord."
     }
    ],
    "confidence": "med",
@@ -476,70 +441,6 @@
    "updated": "2026-12-16"
   },
   {
-   "id": "renfort-soldes-hiver-cdd-janvier",
-   "name": "Renfort CDD soldes d'hiver (6 janvier au 2 février 2027) dans les grands magasins parisiens",
-   "category": "emploi-salarie",
-   "description": "Conseillers de vente en CDD soldes (Le Bon Marché, grands magasins, enseignes) à partir de janvier 2027 ; fenêtre courte et datée : soldes du 6 janvier au 2 février 2027 (France métropolitaine).",
-   "edge": "Présence en week-end et soirs possible ; recrutement rapide en janvier.",
-   "sources": [
-    {
-     "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "Dates officielles des soldes d'hiver 2027."
-    },
-    {
-     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03305",
-     "kind": "job board",
-     "financial_interest": true,
-     "finding": "Le Bon Marché : CDD conseiller de vente soldes, début 01/02/2027."
-    },
-    {
-     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03277",
-     "kind": "job board",
-     "financial_interest": true,
-     "finding": "Le Bon Marché : CDD conseillers de vente janvier à août 2027, début 04/01/2027."
-    },
-    {
-     "url": "https://www.hellowork.com/fr-fr/emplois/52233685.html",
-     "kind": "job board",
-     "financial_interest": true,
-     "finding": "Chanel : CDD temps partiel week-end Paris, publie 01/12/2026, exige vente + anglais ; seule offre compatible verifiee."
-    },
-    {
-     "url": "https://www.lvmh.com/fr/nous-rejoindre/nos-offres/CDC15050",
-     "kind": "job board",
-     "financial_interest": true,
-     "finding": "Dior @ Galeries Lafayette : CDD plein temps, 3 ans d'experience ; les renforts soldes sont presque tous a temps plein."
-    },
-    {
-     "url": "https://code.travail.gouv.fr/fiche-service-public/a-quelles-conditions-un-salarie-peut-il-cumuler-plusieurs-emplois",
-     "kind": "site officiel",
-     "financial_interest": false,
-     "finding": "Cumul : 10 h/j, 48 h/sem tous employeurs, loyaute, exclusivite, attestation, amende 1500 EUR."
-    }
-   ],
-   "confidence": "med",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 3,
-    "evidence": 2,
-    "monthly_revenue": 2,
-    "startup_cost": 5,
-    "baptiste_hours": 2,
-    "automation": 1,
-    "risk": 3
-   },
-   "total": 23,
-   "est_monthly_eur": 300,
-   "startup_cost_eur": 0,
-   "first_euro_days": 40,
-   "legal_notes": "Salarié, aucun statut. Les postes sont souvent à temps plein : le cumul avec le CDI impose du temps partiel/week-end et l'accord de l'employeur (48 h/semaine). Revenu sur 4 semaines seulement.",
-   "first_test": "Garee 23/12 (23/45), voir benchmarks/renfort-soldes-hiver.md. Option 30 min : relire clause d'exclusivite, postuler Chanel week-end + Tommy Hilfiger 75002 + 1 mission samedi Brigad/StaffMe.",
-   "status": "parked",
-   "updated": "2026-12-23"
-  },
-  {
    "id": "frais-reels-declaration-2027",
    "name": "Déclaration en frais réels (au lieu des 10 %) si trajet domicile-travail long",
    "category": "economies-fiscalite",
@@ -563,6 +464,12 @@
      "kind": "éditeur du service",
      "financial_interest": true,
      "finding": "Comparatif frais réels vs abattement 10 %."
+    },
+    {
+     "url": "https://selectra.info/energie/actualites/marche/bareme-kilometrique-gele-frais-reels-plafond-7-cv",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Barème kilométrique inchangé depuis l'arrêté du 27 mars 2023 ; barème des revenus 2026 fixé début 2027."
     }
    ],
    "confidence": "med",
@@ -584,6 +491,98 @@
    "first_test": "Baptiste envoie distance domicile-travail et nombre de jours ; l'agence calcule.",
    "status": "scored",
    "updated": "2026-12-20"
+  },
+  {
+   "id": "idfm-remboursement-ponctualite-navigo",
+   "name": "Remboursement annuel de ponctualité Île-de-France Mobilités (abonnés Navigo annuel)",
+   "category": "droits-non-reclames",
+   "description": "Chaque printemps IDFM rembourse un demi-mois à un mois de forfait aux abonnés d'un axe dont la ponctualité est passée sous 80 % pendant au moins 3 mois dans l'année. Campagne 2026 ouverte du 10 mars au 7 avril 2026 pour les abonnés annuels ; la prochaine devrait suivre le même calendrier (non confirmé). Récurrent chaque année, un seul formulaire en ligne.",
+   "edge": "Geste unique de 10 min par an ; l'agence surveille l'ouverture de la campagne et pré-remplit les données. Valable seulement s'il détient un Navigo annuel sur un axe éligible (à vérifier : l'agence ne sait pas quelle ligne il prend).",
+   "sources": [
+    {
+     "url": "https://www.iledefrance-mobilites.fr/actualites/campagne-2026-remboursement-qualite-de-service-transports",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cinquième campagne annuelle de remboursement de ponctualité pour les abonnés Navigo annuel, Senior et imagine R ; plateforme ouverte en mars 2026."
+    },
+    {
+     "url": "https://www.iledefrance-mobilites.fr/aide-et-contacts/dedommagements-et-remboursements/montant-du-remboursement",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Axe éligible si ponctualité mensuelle < 80 % pendant au moins 3 mois ; 3 à 5 mensualités détenues = demi-mois de forfait, 6 à 9 = un mois."
+    },
+    {
+     "url": "https://www.lebonbon.fr/paris/news/rer-retard-campagne-remboursement-ouvre-ce-mercredi/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Presse locale : ouverture de la campagne de remboursement, démarche en ligne."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 2,
+    "risk": 5
+   },
+   "total": 30,
+   "est_monthly_eur": 8,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Aucun statut requis. Remboursement d'un titre de transport, pas un revenu ; il vient en déduction si frais réels sont déclarés (cohérence avec frais-reels-declaration-2027).",
+   "first_test": "Baptiste indique s'il a un Navigo annuel et sa ligne (1 réponse oui/non + ligne) ; l'agence compare avec la liste des axes éligibles IDFM puis programme un rappel en mars 2027.",
+   "status": "scored",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "stockage-cave-garage-costockage",
+   "name": "Location d'une cave ou d'un garage en stockage entre particuliers (Jestocke, Costockage)",
+   "category": "location-actifs",
+   "description": "Si Baptiste dispose d'une cave, d'un box ou d'un garage inutilisé, le louer en costockage : ordre de grandeur IDF 35 à 120 EUR/mois pour 1 à 5 m2, 120 à 220 EUR pour 5 à 10 m2 ; annonces parisiennes relevées de 40 EUR (cave 2 m2) à 328 EUR (garage 8 m2). Récurrent sans présence quotidienne. Actif à confirmer.",
+   "edge": "Une annonce rédigée et photographiée une fois (action de 30 min), puis remise de clé ponctuelle ; l'agence rédige l'annonce et surveille les messages à sa place.",
+   "sources": [
+    {
+     "url": "https://businessornot.fr/creation-entreprise/louer-son-garage-comme-espace-de-stockage-en-2026-jusqua-720-eur-par-an",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Article 2026 : fourchettes de prix de location en IDF selon la surface (35 à 280 EUR/mois), à prendre comme ordres de grandeur."
+    },
+    {
+     "url": "https://www.generali.fr/actu/location-cave-box-garage/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Assureur : cadre et précautions de la location d'une cave ou d'un box entre particuliers."
+    },
+    {
+     "url": "https://www.laposte.fr/demenager/costockage",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "La Poste présente le costockage entre particuliers comme usage répandu pour déménager."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 4,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 4
+   },
+   "total": 30,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Revenus fonciers (déclaration 2042) sous le plafond micro-foncier ; pas de micro-entreprise. Vérifier le règlement de copropriété et l'assurance (RC) avant de louer. Piste conditionnée à la possession d'un espace : à confirmer avec Baptiste (cave/box ?).",
+   "first_test": "Baptiste répond oui/non à « as-tu une cave, un box ou un garage utilisable ? » ; si oui, il envoie 3 photos (30 min) pour l'annonce rédigée par l'agence.",
+   "status": "scored",
+   "updated": "2026-12-27"
   },
   {
    "id": "avoirs-oublies-ciclade-agira",
@@ -850,6 +849,18 @@
      "kind": "presse",
      "financial_interest": false,
      "finding": "LMNP : immatriculation INPI/SIRET exigée en 2026 ; cas chambre exonérée non tranché."
+    },
+    {
+     "url": "https://selectra.info/finance/actualites/marche/lmnp-budget-2027-amortissement-plafond-7000-euros",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Budget 2027 : amortissement LMNP plafonné à 2,5 %/an dans la limite de 7 000 EUR par foyer, exercices clos dès le 1er janvier 2027 (régime réel)."
+    },
+    {
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4715-location-nue-vs-location-meublee-deputes-change-plf-2027.html",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Proposition de députés : abattement micro-BIC meublé ramené de 50 % à 30 % ; non confirmé dans le texte final."
     }
    ],
    "confidence": "med",
@@ -935,6 +946,52 @@
    "first_test": "Baptiste vérifie 5 points (ligne 50 % transport, FMD, PEE/abondement, titres-restaurant, intéressement) ; aucun contact employeur de notre part.",
    "status": "scored",
    "updated": "2026-12-15"
+  },
+  {
+   "id": "kobo-writing-life-diffusion-hors-amazon",
+   "name": "Diffusion de ses romans hors Amazon (Kobo Writing Life direct, Draft2Digital)",
+   "category": "edition-auteur",
+   "description": "Kobo Writing Life : pas de frais ni d'abonnement, 70 % de redevance, seuil de paiement de 50 USD ; Draft2Digital prélève 10 % et a introduit en mai 2026 un frais d'activation de 20 USD pour les nouveaux comptes (source unique). Kobo Plus couvre la France. Aucune donnée de ventes de romans francophones hors Amazon n'a été trouvée.",
+   "edge": "Fichiers déjà prêts ; une seule saisie de 30 min par roman ; mais rien ne prouve un public pour ses livres hors Amazon.",
+   "sources": [
+    {
+     "url": "https://kobowritinglife.zendesk.com/hc/en-us/articles/360058976032",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Conditions de Kobo Writing Life : 70 % de redevance, seuil de versement."
+    },
+    {
+     "url": "https://www.draft2digital.com/blog/?p=209207",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Taux de redevance Draft2Digital : 10 % prélevés sur le prix public."
+    },
+    {
+     "url": "https://selfpub.substack.com/p/draft2digital-review-2026",
+     "kind": "blog / forum",
+     "financial_interest": false,
+     "finding": "Test indépendant de Draft2Digital en 2026 : frais et pertinence."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 5
+   },
+   "total": 29,
+   "est_monthly_eur": 8,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Droits d'auteur : micro-entreprise ou artistes-auteurs si récurrent. Exclusivité KDP Select à vérifier avant diffusion (conflit possible).",
+   "first_test": "Baptiste ajoute un seul roman sur Kobo (30 min) ; mesurer les ventes sur 60 jours.",
+   "status": "new",
+   "updated": "2026-12-27"
   },
   {
    "id": "claude-skills-bundle",
@@ -1289,6 +1346,132 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "audit-factures-colis-transporteurs",
+   "name": "Audit de factures colis pour e-commerçants (poids volumétrique, surcharges, doublons, recours)",
+   "category": "services-logistique-b2b",
+   "description": "Les e-commerçants paient souvent des surcharges ou une surfacturation de poids volumétrique que personne ne contrôle ; un contrôle mensuel automatisé (import CSV de factures, règles + Claude) et le dépôt des réclamations, rémunéré à l'abonnement ou à 20-30 % des sommes récupérées. Un cabinet d'avocats rappelle la prescription d'un an colis par colis (L.133-6).",
+   "edge": "Expérience logistique réelle (règles de facturation transporteur, poids volumétrique) + automatisation par script ; débouché récurrent B2B. Demande réelle non mesurée.",
+   "sources": [
+    {
+     "url": "https://www.sendcloud.com/fr/blog/reperer-les-surcharges-transporteur-cachees/",
+     "kind": "blog éditeur",
+     "financial_interest": true,
+     "finding": "Décrit les surcharges cachées et les moyens de les repérer ; des logiciels d'audit de colis existent (concurrence outillée)."
+    },
+    {
+     "url": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes/livraison-des-petits-colis-desequilibres-dans-les-contrats",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Enquête DGCCRF sur des déséquilibres dans les contrats de livraison de petits colis."
+    },
+    {
+     "url": "https://kohenavocats.fr/2026/12/23/poids-volumetrique-colis-surfactures-transporteur-contester-recuperer-trop-paye/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Prescription d'un an colis par colis ; jugement du 1er décembre 2026 sur des surfacturations de poids volumétrique."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 4,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 3
+   },
+   "total": 28,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Prestation B2B à des entreprises : micro-entreprise requise (SIRET sur facture). Commission à la récupération : à rédiger dans un contrat simple ; données de facturation de tiers : clause de confidentialité.",
+   "first_test": "Audit gratuit d'un seul e-commerçant (export CSV de 3 mois de factures) trouvé par l'agence dans des forums e-commerce FR ; mesurer le montant de surfacturation identifié sans engagement.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "enerfip-obligations-enr-rendement",
+   "name": "Obligations de projets d'énergies renouvelables (Enerfip, Lendosphere) : intérêts mensuels sur épargne existante",
+   "category": "epargne-placement",
+   "description": "Enerfip est agréée AMF (PSFP) ; taux moyen annoncé 7,47 % au 1er novembre 2026 (indicateur de la plateforme), capital en retard < 6 mois 1,8 %. 5 000 EUR placés rapportent environ 30 EUR/mois brut, avant 31,4 % de prélèvement. Risque de perte en capital et d'illiquidité.",
+   "edge": "Aucune heure de travail ; mais capital nécessaire hors budget d'exploitation et rendement trop faible pour l'objectif de 1 000 EUR/mois.",
+   "sources": [
+    {
+     "url": "https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches/psfp/enerfip-sas",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Enerfip figure sur la liste blanche AMF des prestataires de financement participatif."
+    },
+    {
+     "url": "https://lemediadelinvestisseur.fr/crowdfunding/enerfip-avis/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Avis : rendements, défauts publiés, code promo (affilié)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 4,
+    "monthly_revenue": 1,
+    "startup_cost": 3,
+    "baptiste_hours": 5,
+    "automation": 5,
+    "risk": 2
+   },
+   "total": 28,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "PFU 31,4 % sur les intérêts ; déclaration 2042/2561. Placement = engagement financier de Baptiste : approbation obligatoire ; non conseillé à l'agence de décider seule.",
+   "first_test": "Aucun test sans décision de Baptiste sur un capital de 500 EUR maximum et lecture du prospectus du projet ; sinon classée sans suite.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "job-board-niche-dev-ia-freelance-fr",
+   "name": "Job board de niche (missions freelance dev/IA en français) vendant les annonces",
+   "category": "annuaire-jobboard",
+   "description": "Site agrégeant des missions freelance FR (n8n, Claude, React) avec annonces payantes mises en avant ; l'agence collecte et publie, les employeurs paient. Résultats publics très dispersés : de 92 EUR le premier mois à plus de 5 000 USD MRR après trois ans pour d'autres cartes. Problème de l'oeuf et de la poule documenté.",
+   "edge": "Automatisation complète de l'agrégation ; Baptiste connaît ce marché de missions ; mais Free-Work et Malt dominent déjà le segment.",
+   "sources": [
+    {
+     "url": "https://www.indiehackers.com/post/i-launched-two-job-boards-and-earned-92-50-in-my-first-month-of-charging-fully-automated-9105160b52",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Deux job boards automatisés : 92,50 USD le premier mois de facturation."
+    },
+    {
+     "url": "https://www.indiehackers.com/post/my-job-board-has-passed-5k-mrr-after-3-years-of-building-527416c1c1",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Un job board dépasse 5 000 USD de MRR après 3 ans de construction."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 4
+   },
+   "total": 28,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 12,
+   "first_euro_days": 90,
+   "legal_notes": "Revenus d'annonces = BIC : micro-entreprise requise. Respecter les CGU des sources agrégées (pas de scraping de plateformes interdisant les robots).",
+   "first_test": "Compter les annonces uniques sur 5 sources publiques et les sites concurrents ; publier un MVP de 40 annonces ; stop si 0 visiteur organique à J+45.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "livraison-repas-plateformes",
    "name": "Livraison de repas/colis (Uber Eats, Stuart, Deliveroo)",
    "category": "gig-local",
@@ -1327,6 +1510,59 @@
    "first_test": "Non recommandé en priorité : faible rendement horaire, 8-10 h/semaine pour ~350 EUR. Plan de repli de premier euro seulement.",
    "status": "scored",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "rachat-rtt-monetisation",
+   "name": "Monétisation des jours de RTT acquis jusqu'au 31/12/2026",
+   "category": "droits-salaries",
+   "description": "Le salarié peut demander à l'employeur le rachat de jours de RTT non pris, payés avec majoration et exonérés d'impôt dans la limite de 7 500 EUR (avec heures sup) selon les sources ; l'employeur peut refuser. Fenêtre : RTT acquis entre 2022 et le 31/12/2026, donc à demander sans attendre.",
+   "edge": "Une seule demande écrite à la paie/RH, calculable en 10 min ; revenu net immédiat sans nouvelle activité ni cumul.",
+   "sources": [
+    {
+     "url": "https://normandie.dreets.gouv.fr/Les-jours-de-RTT-peuvent-etre-monetises-en-accord-avec-l-employeur",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "DREETS : rachat possible en accord avec l'employeur ; heures non imputées sur le contingent d'heures supplémentaires."
+    },
+    {
+     "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/mon-salarie-peut-il-renoncer-a-des-jours-de-repos-contre-monetisation",
+     "kind": "éditeur du service",
+     "financial_interest": true,
+     "finding": "Loi de finances 2022 : l'employeur peut refuser, ne peut pas l'imposer ; jours placés sur CET exclus."
+    },
+    {
+     "url": "https://www.journaldunet.com/management/guide-du-management/1201069-rtt-2025-utilisation-calcul-don-rachat/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Rachat valable pour les RTT acquis entre le 01/01/2022 et le 31/12/2026 (prolongation à vérifier)."
+    },
+    {
+     "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "PLFSS 2027 adopté le 18/12/2026, art. 9 : supprime la date butoir du 31/12/2026 (promulgation et Conseil constitutionnel à confirmer)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 5,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Salarié : aucune formalité de statut. Dépend de l'accord de l'employeur et de l'existence de RTT dans son contrat (cadre au forfait jours ou 35 h sans RTT = non concerné). Vérifier la prolongation du dispositif après 2026.",
+   "first_test": "exp-09 : Baptiste vérifie son solde RTT 2026 et, s'il en a, envoie le message préparé à la paie/RH (T-09). Revérifié 21/12 : 32 -> 27 (one-off ~640-810 EUR nets pour 5 j, pratique employeur non prouvée).",
+   "status": "testing",
+   "updated": "2026-12-21",
+   "benchmark": "memory/benchmarks/rachat-rtt.md"
   },
   {
    "id": "cheque-energie-demande",
@@ -2238,6 +2474,138 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "alertes-bodacc-creations-prospection",
+   "name": "Alertes quotidiennes de créations/cessations d'entreprises (BODACC open data) pour prospecteurs B2B",
+   "category": "donnees-ouvertes-b2b",
+   "description": "API BODACC gratuite sous Licence Ouverte, mise à jour chaque jour ouvré ; tri par secteur et département, livraison par e-mail ou flux à des comptables, assureurs, agences web. Plusieurs scrapers Apify font déjà la même chose en paiement à l'usage : marché étroit et déjà outillé.",
+   "edge": "Pipeline 100 % automatisable par l'agence ; mais l'avantage compétitif face à des acteurs établis est nul sans niche (ex. entrepôts, transporteurs IDF).",
+   "sources": [
+    {
+     "url": "https://www.data.gouv.fr/dataservices/api-bulletin-officiel-des-annonces-civiles-et-commerciales-bodacc",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "API DILA gratuite, données quotidiennes, Licence Ouverte Etalab."
+    },
+    {
+     "url": "https://apify.com/dltik/bodacc-fr-scraper.md",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "Plusieurs actors Apify proposent déjà extraction BODACC, créations et procédures collectives."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "B2B : micro-entreprise requise ; données de dirigeants = données personnelles, RGPD (information, opposition) à traiter avant toute vente de liste. Ne pas vendre de listes de personnes physiques.",
+   "first_test": "Un flux de démonstration sur la logistique en IDF envoyé gratuitement à 10 prospects ; mesurer réponses.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "redaction-technique-payee-digitalocean-draftdev",
+   "name": "Articles techniques payés (DigitalOcean Ripple/Write for DOnations, Draft.dev)",
+   "category": "redaction-technique",
+   "description": "DigitalOcean Ripple annonce 500 USD par article publié ; Write for DOnations paie à la publication par PayPal ou crédit ; des listes d'auteurs donnent 300 à 580 USD chez Draft.dev (sources secondaires). Article en anglais, sujet validé par l'éditeur : l'agence prépare, Baptiste relit et signe.",
+   "edge": "Dev réel (React/TS, Python, n8n) : crédibilité technique ; rédaction assistée à encadrer car ces programmes exigent un texte original maîtrisé par l'auteur.",
+   "sources": [
+    {
+     "url": "https://www.digitalocean.com/ripple-writers-program",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "500 USD par article publié, paiement après intégration fournisseur."
+    },
+    {
+     "url": "https://www.digitalocean.com/community/tutorials/write-for-donations-faq",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Paiement à la publication par PayPal ou crédit DigitalOcean."
+    },
+    {
+     "url": "https://dev.to/0012303/companies-that-pay-you-200-1500-to-write-technical-articles-2026-list-1kmb",
+     "kind": "blog / forum",
+     "financial_interest": false,
+     "finding": "Liste d'entreprises payant 200 à 1 500 USD l'article (non vérifiée)."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 2,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Revenu étranger en USD : micro-entreprise (BNC) requise, formulaire fiscal US (W-8BEN) possible. Politiques IA des éditeurs à lire avant soumission (risque de refus et de réputation).",
+   "first_test": "Baptiste propose un seul sujet technique (45 min d'échange) validé par l'éditeur avant que l'agence rédige le brouillon ; abandon si refus de sujet.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "community-management-local-abonnement",
+   "name": "Gestion automatisée des réseaux sociaux de commerces locaux (abonnement mensuel)",
+   "category": "services-tpe",
+   "description": "Forfait mensuel pour restaurants, coiffeurs : 4 carrousels et posts par mois, planifiés et rédigés avec Claude. Prix du marché : 300 à 3 000 EUR/mois selon périmètre (Wisestart), TJM moyen 407 EUR (La Fabrique du Net), 130 EUR/jour d'un community manager Instagram relevé sur Codeur.",
+   "edge": "Automatisation de la production ; mais marché de community managers très concurrentiel et prospection en personne nécessaire.",
+   "sources": [
+    {
+     "url": "https://www.codeur.com/social-media-manager/tarif",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "TJM d'environ 130 EUR pour un social media manager Instagram (juillet 2026)."
+    },
+    {
+     "url": "https://www.lafabriquedunet.fr/tarif-community-manager-couts-et-prestations-types/",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Tarif moyen d'un community manager en 2026."
+    },
+    {
+     "url": "https://wisestart.fr/guides/premiers-clients/combien-coute-strategie-reseaux-sociaux/",
+     "kind": "blog éditeur",
+     "financial_interest": true,
+     "finding": "Forfaits de 300 à 3 000 EUR/mois."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 27,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Prestation B2B : micro-entreprise requise. Publication sous la marque du client avec son accord écrit.",
+   "first_test": "L'agence compte les profils concurrents sur Malt à Paris (nombre, prix) ; pas de prospection avant ce comptage.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "prime-activite-caf-simulation",
    "name": "Prime d'activité CAF : test d'éligibilité (simulateur)",
    "category": "droits-non-reclames",
@@ -2905,6 +3273,270 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "accompagnement-parcoursup-2027",
+   "name": "Aide aux dossiers Parcoursup 2027 (projet motivé, rubriques, vœux) pendant la saison",
+   "category": "education-orientation",
+   "description": "Calendrier officiel : carte des formations le 17/12/2026, plateforme ouverte le 18/01/2027, vœux jusqu'au 11/03/2027, confirmation avant le 1er avril 2027. Pic de demande en janvier-mars chaque année. Service à des familles : relecture et structuration du projet motivé, jamais rédaction à la place du candidat.",
+   "edge": "Saisonnalité nette et annuelle ; l'agence prépare les supports et fiches ; Baptiste n'a qu'à signer la prestation.",
+   "sources": [
+    {
+     "url": "https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/parcoursup-2027-calendrier-et-etapes-de-la-procedure",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Calendrier Parcoursup 2027 : ouverture 18 janvier, vœux jusqu'au 11 mars 2027."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/simulateur/calcul/assets/Particuliers-DSE/pdf_telechargeable/InfographieParcoursup20262027.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Infographie officielle du calendrier 2026-2027."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Prestation payante à des familles : micro-entreprise requise au-delà de l'occasionnel ; c'est un conseil, pas une rédaction frauduleuse (limite à respecter). Marché du coaching d'orientation non compté.",
+   "first_test": "L'agence compte les offres Parcoursup sur Superprof/Malt/Leboncoin (vendeurs, prix, avis) avant toute annonce.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "red-teaming-ia-gray-swan",
+   "name": "Compétitions de red teaming IA à prix (Gray Swan Arena)",
+   "category": "concours-ia",
+   "description": "Gray Swan a relancé son Arena le 20 octobre 2026 avec 300 000 USD de prix sur les injections de prompt indirectes contre des agents (clôture le 2 novembre) ; le Proving Ground propose des défis hebdomadaires dont certains sans prix. Le NIST a publié un retour sur une compétition de ce type.",
+   "edge": "Dev + usage intensif de Claude ; mais répartition des gains inconnue et participation manuelle.",
+   "sources": [
+    {
+     "url": "https://fortune.com/2026/10/20/exclusive-ai-security-company-gray-swan-red-team-arena-contest-to-jailbreak-ai-agents/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Arena relancée avec 300 000 USD de prix pour attaquer des agents IA."
+    },
+    {
+     "url": "https://www.nist.gov/blogs/caisi-research-blog/insights-ai-agent-security-large-scale-red-teaming-competition",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Retour d'analyse du NIST/CAISI sur une compétition de red teaming d'agents à grande échelle."
+    },
+    {
+     "url": "https://app.grayswan.ai/arena/about",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Présentation de l'Arena ; certains défis sans prix."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 2,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 30,
+   "legal_notes": "Gains de concours : imposables (revenus divers) ; vérifier le règlement (identité, pays éligibles). Attaques uniquement sur les modèles de l'Arena, jamais sur des tiers.",
+   "first_test": "Baptiste crée un compte (15 min) et l'agence participe à un défi avec prix en cours ; stop après 2 défis sans classement.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "missions-magasin-roamler-mobeye",
+   "name": "Micro-missions en magasin (Roamler, Mobeye) : relevés de prix et photos de rayons",
+   "category": "jobs-terrain",
+   "description": "Paiement à la tâche (jusqu'à environ 10 EUR pour un relevé de prix chez Mobeye), mission à effectuer sous 2 heures après réservation ; avis publics négatifs sur Roamler (1,2/5 sur 18 avis Gowork).",
+   "edge": "Aucun : micro-tâches physiques à faible rémunération.",
+   "sources": [
+    {
+     "url": "https://gowork.fr/roamler-france-lyon",
+     "kind": "job board",
+     "financial_interest": false,
+     "finding": "Avis d'employés Roamler : 1,2/5 sur 18 avis."
+    },
+    {
+     "url": "https://vl-media.fr/bon-plan-mobeye-lappli-qui-vous-fait-gagner-de-largent/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Mobeye : gains jusqu'à 10 EUR par tâche."
+    },
+    {
+     "url": "https://visu.network/fr/articles/micro-taches-remunerees-applications/",
+     "kind": "blog / forum",
+     "financial_interest": true,
+     "finding": "Comparatif d'applications de micro-tâches (peut contenir de l'affiliation)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 20,
+   "startup_cost_eur": 0,
+   "first_euro_days": 14,
+   "legal_notes": "Revenus accessoires déclarables ; pas de statut requis en dessous de petits montants (à vérifier).",
+   "first_test": "Aucun test : gain horaire estimé trop faible.",
+   "status": "parked",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "kdp-translate-romans-anglais",
+   "name": "Traduction IA de ses romans en anglais/espagnol/allemand avec Kindle Translate (KDP)",
+   "category": "edition-auteur",
+   "description": "Service de traduction automatisée pour auteurs KDP, en bêta sur invitation, avec français, anglais, espagnol, allemand, italien, portugais. Amazon conserve les fichiers des éditions traduites ; inscriptions possibles à KDP Select. Taux de redevance non vérifié.",
+   "edge": "Les romans existent déjà : aucun travail créatif ; mais ils n'ont pas généré de revenus, donc la cause (visibilité, couverture, prix) reste à diagnostiquer avant de multiplier les langues.",
+   "sources": [
+    {
+     "url": "https://www.aboutamazon.com/news/books-and-authors/amazon-kindle-translate-books-authors",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Kindle Translate étendu à six langues dont le français."
+    },
+    {
+     "url": "https://slator.com/kindle-translate-amazon-create-ai-translated-ebooks-72-hours/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Analyse sectorielle du service de traduction IA d'Amazon."
+    },
+    {
+     "url": "https://kdp.amazon.com/help/topic/GRSNH76FDTJHRX49",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Aide KDP sur Kindle Translate : bêta, éligibilité."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 10,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Droits d'auteur : déclarés en BNC/droits d'auteur ; micro-entreprise ou régime des artistes-auteurs selon montants. Inscription sur invitation : pas de garantie d'accès.",
+   "first_test": "Baptiste vérifie dans son tableau de bord KDP si Kindle Translate est proposé pour un livre (5 min, capture d'écran) ; sinon piste parquée.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "quiz-caces-application-publicite",
+   "name": "Site/app d'entraînement aux tests CACES (R489, R485) monétisé par publicité et accès premium",
+   "category": "produits-apps",
+   "description": "Des offres gratuites existent déjà : Travail-Industrie (quiz, examens blancs R482 à R490 sans inscription), une app « Examen CACES et AIPR » (achats intégrés), Easy Quizzz (simulateur chronométré). Le site Travail-Industrie précise que ses examens blancs sont rédigés d'après le référentiel public.",
+   "edge": "Connaissance logistique du CACES ; mais trois concurrents gratuits établis.",
+   "sources": [
+    {
+     "url": "https://travail-industrie.com/caces",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "Quiz et examens blancs CACES gratuits, sans inscription."
+    },
+    {
+     "url": "https://apps.apple.com/fr/app/examen-caces-et-aipr/id1464492309",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "App CACES et AIPR, gratuite avec achats intégrés."
+    },
+    {
+     "url": "https://www.easy-quizzz.com/fr/examen-permis/caces/",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "Simulateur d'examen CACES chronométré."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Revenus publicitaires : micro-entreprise requise. Ne pas reproduire les questions d'examens officiels.",
+   "first_test": "L'agence compare le contenu des 3 concurrents à une grille de 6 critères ; ne rien construire sans lacune clairement identifiée.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "veille-aides-publiques-tpe-aides-territoires",
+   "name": "Veille d'aides publiques pour TPE à partir de l'API Aides-territoires (alerte mensuelle)",
+   "category": "donnees-ouvertes-b2b",
+   "description": "L'API Aides-territoires (Licence Ouverte, environ 3 000 dispositifs, plus de 600 porteurs) liste porteur, nature, zone et critères d'éligibilité ; Subventions.fr (Administrative Solutions) propose déjà un annuaire pour les entreprises. Produit récurrent possible : alerte mensuelle par secteur et département.",
+   "edge": "Automatisation facile ; mais source gratuite et concurrent établi.",
+   "sources": [
+    {
+     "url": "https://www.data.gouv.fr/dataservices/api-aides-territoires",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "API Aides-territoires : aides et critères d'éligibilité, Licence Ouverte Etalab."
+    },
+    {
+     "url": "https://www.data.gouv.fr/reuses/subventions-fr-annuaire-des-aides-publiques",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Subventions.fr : annuaire d'aides publiques pour entreprises, déjà réutilisateur de ces données."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 4
+   },
+   "total": 26,
+   "est_monthly_eur": 60,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "B2B : micro-entreprise requise ; attribution et date de dernière mise à jour exigées par la licence.",
+   "first_test": "Newsletter gratuite de test pour 20 TPE trouvées par l'agence ; suivre l'ouverture.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "etsy-sheets-fr",
    "name": "Tableurs Excel/Sheets sur Etsy FR",
    "category": "produits-numeriques",
@@ -3107,6 +3739,12 @@
      "kind": "presse",
      "financial_interest": false,
      "finding": "Article ouvert (Montpellier) : ~80 postes, paiement à la feuille, 2 demi-journées de formation payées, horaires libres, dépôt du dossier avant le 4 décembre 2026 : les délais de candidature sont courts selon les communes."
+    },
+    {
+     "url": "https://www.economiematin.fr/montpellier-recrutement-80-agents-recenseurs-2027-candidatures",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Collecte du 21 janvier au 27 février 2027 ; Montpellier recrute 80 agents ; rémunération fixée par chaque commune, à la feuille ou forfaitaire."
     }
    ],
    "confidence": "med",
@@ -3125,9 +3763,9 @@
    "startup_cost_eur": 0,
    "first_euro_days": 60,
    "legal_notes": "Micro-entreprise NON requise : agent non titulaire de la commune (vacation/contrat, salaire). Cumul avec le CDI : aucune source ouverte ne le précise ; vérifier la clause d'exclusivité du contrat et prévenir l'employeur. Revenus imposables.",
-   "first_test": "Appeler 3 mairies IDF cette semaine (près du domicile ou du lieu de travail) : candidatures déjà closes à Montpellier le 04/12 ; objectif 1 dossier déposé avant le 15/12.",
+   "first_test": "Revu 27/12 : collecte du 21/01 au 27/02/2027 ; Sartrouville clôt le 31/12 ; à parker au 01/01 si A-08 est sans réponse. Appeler 3 mairies IDF cette semaine (près du domicile ou du lieu de travail) : candidatures déjà closes à Montpellier le 04/12 ; objectif 1 dossier déposé avant le 15/12.",
    "status": "scored",
-   "updated": "2026-12-13",
+   "updated": "2026-12-27",
    "rescore_note": "Hebdo 13/12 : 27 → 25 (la plupart des communes IDF ont clos, Sartrouville seule jusqu'au 31/12)."
   },
   {
@@ -3846,6 +4484,98 @@
    "status": "parked",
    "updated": "2026-12-20",
    "notes": " | Parkée 20/12 : incompatible CDI temps plein ou plafond de ressources."
+  },
+  {
+   "id": "distribution-prospectus-milee",
+   "name": "Distribution de prospectus en tournées (Milee ex-Adrexo, Mediapost)",
+   "category": "jobs-terrain",
+   "description": "Emploi à la tournée, horaires libres ; avis d'employés mitigés (note salaire 2,3/5 sur Indeed), un témoignage ancien de 700 EUR pour 3,5 jours. Milee annonce un plan de réorganisation touchant jusqu'à 3 500 postes.",
+   "edge": "Aucun : travail physique payé à la tournée, déplacement en voiture personnelle.",
+   "sources": [
+    {
+     "url": "https://fr.indeed.com/cmp/Adrexo/reviews",
+     "kind": "job board",
+     "financial_interest": false,
+     "finding": "Avis d'employés : salaire jugé médiocre, indemnités kilométriques faibles."
+    },
+    {
+     "url": "https://fr.themedialeader.com/?p=80151",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Environ 3 500 postes menacés chez Milee."
+    },
+    {
+     "url": "https://www.lsa-conso.fr/prospectus-les-enseignes-se-ruent-vers-le-nouveau-media-milee-adrexo-150-euros,442166",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Le groupe est renommé Milee ; évolution du marché du prospectus."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 4,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 25,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 0,
+   "first_euro_days": 21,
+   "legal_notes": "Contrat salarié : cumul d'emploi à vérifier avec le contrat CDI de Baptiste (clause d'exclusivité, temps de repos). Baptiste ne doit pas être à la tournée pendant ses heures de travail.",
+   "first_test": "Aucun test recommandé : heures de Baptiste non compatibles avec le but de réduire son temps.",
+   "status": "parked",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "seo-programmatique-donnees-ouvertes",
+   "name": "Sites de pages utiles générées à partir de données ouvertes françaises (annuaire, statistiques locales) monétisés par publicité",
+   "category": "seo-sites-automatises",
+   "description": "Site statique alimenté en continu par un agent depuis des jeux de données de data.gouv.fr (Licence Ouverte), monétisé par AdSense ou affiliation. Google ne bannit pas le SEO programmatique en soi mais sanctionne le contenu produit à grande échelle sans valeur (scaled content abuse) ; AdSense applique les mêmes règles. Un cas d'AdSense refusant 3 sites pour cette raison est documenté.",
+   "edge": "Exactement l'usage de l'agence qui tourne en continu ; mais la valeur ajoutée par page est la condition de survie et doit être démontrée avant le volume.",
+   "sources": [
+    {
+     "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Politique anti-spam : contenu produit à grande échelle pour manipuler le classement."
+    },
+    {
+     "url": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "John Mueller sur ce qui n'est pas du contenu programmatique réellement utile."
+    },
+    {
+     "url": "https://dev.to/morinaga/how-i-rebuilt-astro-slug-pages-after-adsense-flagged-three-sites-for-scaled-content-abuse-ln8",
+     "kind": "blog / forum",
+     "financial_interest": false,
+     "finding": "Retour d'un développeur dont trois sites ont été signalés par AdSense pour scaled content abuse."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 3,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 2
+   },
+   "total": 25,
+   "est_monthly_eur": 100,
+   "startup_cost_eur": 12,
+   "first_euro_days": 120,
+   "legal_notes": "Revenus publicitaires = BIC/BNC : micro-entreprise requise. Cohérence avec les CGU AdSense obligatoire. Compte AdSense et nom de domaine : gestes de Baptiste (identité, 12 EUR/an à approuver).",
+   "first_test": "Un site de 30 pages à forte valeur (pas 3000) sur un jeu de données choisi par l'agence ; vérifier l'indexation à J+21 avant d'étendre. Stop si pas d'impressions à J+45.",
+   "status": "new",
+   "updated": "2026-12-27"
   },
   {
    "id": "per-deduction-impot-2026",
@@ -4912,6 +5642,218 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "action-de-groupe-adhesion-consommateurs",
+   "name": "Adhésion à une action de groupe ouverte (Cerfa 15249) quand on est dans le périmètre",
+   "category": "droits-non-reclames",
+   "description": "Régime opt-in : un consommateur concerné adhère au groupe dans le délai fixé par le juge et mandate l'association pour obtenir l'indemnisation. Exemple en cours cité par l'UFC-Que Choisir : Stellantis/Citroën. Gain incertain et lointain, mais geste unique et gratuit si Baptiste possède le produit visé.",
+   "edge": "L'agence peut tenir la veille des actions ouvertes (sites des associations) et comparer avec ce que Baptiste possède, sans lui demander d'inventaire.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/action-de-groupe",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Fonctionnement de l'action de groupe ; la DGCCRF est le guichet d'agrément des associations depuis le 1er janvier 2026."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/associations/vosdroits/R39110",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cerfa 15249 d'adhésion ; l'adhésion vaut mandat à l'association pour l'indemnisation."
+    },
+    {
+     "url": "https://www.quechoisir.org/nos-combats-action-de-groupe-n112194",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Liste des actions menées par l'UFC-Que Choisir, la plupart toujours en cours."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 1,
+    "risk": 5
+   },
+   "total": 24,
+   "est_monthly_eur": 5,
+   "startup_cost_eur": 0,
+   "first_euro_days": 365,
+   "legal_notes": "Aucun statut. Indemnité de réparation d'un préjudice : en principe non imposable. Aucune action précise n'est vérifiée comme ouverte à ce jour.",
+   "first_test": "L'agence liste 3 actions de groupe ouvertes dont le périmètre est plausible (marques courantes) et demande en une question si Baptiste a acheté le produit visé.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "telegram-bot-stars-premium",
+   "name": "Bot Telegram à fonctions payantes en Stars (utilitaire FR à abonnement)",
+   "category": "plateformes-bots",
+   "description": "Un bot qui vend des fonctions numériques en Telegram Stars ; commission quasi nulle de Telegram ; retrait en Toncoin via Fragment avec authentification 2FA. Aucune preuve indépendante de revenus de bots francophones trouvée.",
+   "edge": "L'agence fait déjà tourner un bot Telegram (infrastructure existante) ; un utilitaire de niche pourrait être testé sans coût.",
+   "sources": [
+    {
+     "url": "https://core.telegram.org/api/stars",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Stars versés au solde du bot ; retrait en Toncoin via Fragment, 2FA requis ; Telegram prélève peu."
+    },
+    {
+     "url": "https://telegram.org/blog/Telegram-Stars",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Présentation des Stars pour les biens numériques dans les bots."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 10,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "Retrait en cryptoactif (Toncoin) : plus-value de cession imposable (PFU 31,4 %) à déclarer ; compte Telegram/ Fragment au nom de Baptiste. Micro-entreprise requise si revenu régulier.",
+   "first_test": "Un bot à une seule fonction gratuite d'abord ; ne pas monétiser avant 50 utilisateurs actifs.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "figma-plugin-payant",
+   "name": "Plugin Figma vendu via la Community (paiement Stripe)",
+   "category": "extensions-marketplaces",
+   "description": "Frais Figma de 15 % ; vendeurs dans les pays pris en charge par Stripe ; l'API de paiements impose des fonctions gratuites en plus. Plusieurs fils du forum Figma signalent un champ prix verrouillé et de la confusion sur l'ouverture aux nouveaux vendeurs.",
+   "edge": "Dev React/TS compatible ; mais le canal vendeur semble restreint en 2026.",
+   "sources": [
+    {
+     "url": "https://help.figma.com/hc/en-us/articles/12067637274519",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Figma prélève 15 % sur les ventes Community ; pas de partage de versements."
+    },
+    {
+     "url": "https://forum.figma.com/ask-the-community-7/can-plugins-still-use-figma-native-payments-monetization-54336",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Questions de créateurs sur la monétisation native des plugins, état incertain."
+    },
+    {
+     "url": "https://developers.figma.com/docs/plugins/api/figma-payments",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "API de paiements : le plugin doit conserver des fonctions gratuites."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 20,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Micro-entreprise requise. Statut vendeur Figma à vérifier avant tout développement.",
+   "first_test": "Lire les conditions vendeur actuelles (0 EUR) ; ne rien développer sans confirmation que les nouveaux vendeurs peuvent fixer un prix.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "calculateurs-fiscaux-janvier-2027",
+   "name": "Calculateurs web gratuits de janvier (barème IR 2027, prélèvement, frais réels) monétisés par publicité/affiliation",
+   "category": "seo-sites-automatises",
+   "description": "La loi de finances 2027 relève le barème de 2,2 % (adoptée le 18/12/2026, décision du Conseil constitutionnel attendue) : fenêtre de recherche de janvier à mai. Outil simple, mis à jour chaque année par l'agence. Concurrence fiscale institutionnelle et d'éditeurs de comparateurs très forte.",
+   "edge": "Mise à jour automatique annuelle par l'agent ; coût zéro ; mais aucune preuve de trafic accessible à un site neuf.",
+   "sources": [
+    {
+     "url": "https://selectra.info/finance/actualites/marche/bareme-impot-2027-tranches-relevees-2-2-pourcent",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Barème de l'impôt relevé de 2,2 % ; non promulgué à la date de l'article."
+    },
+    {
+     "url": "https://cms.law/en/fra/legal-updates/le-projet-de-loi-de-finances-pour-2027-definitivement-adopte-par-l-assemblee-nationale",
+     "kind": "média / comparateur",
+     "financial_interest": true,
+     "finding": "Cabinet d'avocats : projet de loi de finances 2027 définitivement adopté, Conseil constitutionnel saisi."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 20,
+   "startup_cost_eur": 12,
+   "first_euro_days": 90,
+   "legal_notes": "Publicité = revenu professionnel : micro-entreprise requise. Mention « indicatif, non officiel » obligatoire ; ne pas publier avant promulgation.",
+   "first_test": "Publier un seul calculateur après promulgation ; mesurer les impressions Search Console à J+30 (seuil : 500).",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "elevenlabs-voice-library-revenus",
+   "name": "Partage de sa voix dans la Voice Library ElevenLabs (rémunération à l'usage)",
+   "category": "licence-voix-ia",
+   "description": "Une voix clonée en mode professionnel, validée puis partagée dans la Voice Library, rapporte des récompenses quand des abonnés payants génèrent de l'audio avec elle ; versement automatique via Stripe Connect dès un seuil (souvent 10 USD). ElevenLabs annonce plus de 22 M USD versés à l'ensemble des créateurs de voix. Réception en France et prérequis d'abonnement non tranchés (les docs se contredisent).",
+   "edge": "Un seul enregistrement long (de l'ordre de 30 min), puis revenus passifs ; aucune présence ensuite. Mais l'image publique de sa voix est engagée (approbation requise).",
+   "sources": [
+    {
+     "url": "https://elevenlabs.io/docs/voices/voice-library/payouts",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Récompenses basées sur l'usage par des utilisateurs payants, voix PVC uniquement, versements automatiques via Stripe."
+    },
+    {
+     "url": "https://elevenlabs.io/blog/22-million-earned-by-voice-creators-on-elevenlabs",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Plus de 22 M USD versés aux créateurs de voix (chiffre de la plateforme, répartition inconnue)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 3,
+    "baptiste_hours": 3,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 24,
+   "est_monthly_eur": 15,
+   "startup_cost_eur": 22,
+   "first_euro_days": 45,
+   "legal_notes": "Cession/licence de l'usage de sa voix : engagement contractuel et d'image sous sa vraie identité, donc approbation de Baptiste. Revenus = BNC/droits d'auteur voisins, micro-entreprise probablement requise dès que récurrent.",
+   "first_test": "Avant toute demande : vérifier dans les conditions ElevenLabs si un abonnement payant est requis et si le versement vers la France est possible (lecture seule, 0 EUR). Pas d'enregistrement avant ce verdict.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "okkazeo-jeux-societe-occasion",
    "name": "Revente de jeux de société d'occasion (Okkazeo, Vinted, Leboncoin)",
    "category": "revente",
@@ -5002,6 +5944,70 @@
    "first_test": "Contacter Coopaname et Oxalis IDF pour: contribution %, cumul avec CDI, CA minimal; décision seulement après réponse écrite.",
    "status": "parked",
    "updated": "2026-12-13"
+  },
+  {
+   "id": "renfort-soldes-hiver-cdd-janvier",
+   "name": "Renfort CDD soldes d'hiver (6 janvier au 2 février 2027) dans les grands magasins parisiens",
+   "category": "emploi-salarie",
+   "description": "Conseillers de vente en CDD soldes (Le Bon Marché, grands magasins, enseignes) à partir de janvier 2027 ; fenêtre courte et datée : soldes du 6 janvier au 2 février 2027 (France métropolitaine).",
+   "edge": "Présence en week-end et soirs possible ; recrutement rapide en janvier.",
+   "sources": [
+    {
+     "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Dates officielles des soldes d'hiver 2027."
+    },
+    {
+     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03305",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Le Bon Marché : CDD conseiller de vente soldes, début 01/02/2027."
+    },
+    {
+     "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM03277",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Le Bon Marché : CDD conseillers de vente janvier à août 2027, début 04/01/2027."
+    },
+    {
+     "url": "https://www.hellowork.com/fr-fr/emplois/52233685.html",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Chanel : CDD temps partiel week-end Paris, publie 01/12/2026, exige vente + anglais ; seule offre compatible verifiee."
+    },
+    {
+     "url": "https://www.lvmh.com/fr/nous-rejoindre/nos-offres/CDC15050",
+     "kind": "job board",
+     "financial_interest": true,
+     "finding": "Dior @ Galeries Lafayette : CDD plein temps, 3 ans d'experience ; les renforts soldes sont presque tous a temps plein."
+    },
+    {
+     "url": "https://code.travail.gouv.fr/fiche-service-public/a-quelles-conditions-un-salarie-peut-il-cumuler-plusieurs-emplois",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Cumul : 10 h/j, 48 h/sem tous employeurs, loyaute, exclusivite, attestation, amende 1500 EUR."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 3,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 2,
+    "automation": 1,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 300,
+   "startup_cost_eur": 0,
+   "first_euro_days": 40,
+   "legal_notes": "Salarié, aucun statut. Les postes sont souvent à temps plein : le cumul avec le CDI impose du temps partiel/week-end et l'accord de l'employeur (48 h/semaine). Revenu sur 4 semaines seulement.",
+   "first_test": "Garee 23/12 (23/45), voir benchmarks/renfort-soldes-hiver.md. Option 30 min : relire clause d'exclusivite, postuler Chanel week-end + Tommy Hilfiger 75002 + 1 mission samedi Brigad/StaffMe.",
+   "status": "parked",
+   "updated": "2026-12-23"
   },
   {
    "id": "inventoriste-soir-rgis",
@@ -5100,70 +6106,6 @@
    "first_test": "Vérifier si l'employeur a une prime de cooptation (RH ou intranet) et recommander 1 profil réel; ne pas s'inscrire sur plateforme sans approbation.",
    "status": "parked",
    "updated": "2026-12-17"
-  },
-  {
-   "id": "superprof-code",
-   "name": "Cours programmation/IA (Superprof)",
-   "category": "gig-local",
-   "description": "Cours Python/automatisation IA en visio le soir.",
-   "edge": "Dev pro",
-   "sources": [
-    {
-     "url": "https://www.superprof.fr/cours/programmation/paris/",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "Moyenne Paris 31 €/h, 9 à 79 €/h"
-    },
-    {
-     "url": "https://www.superprof.fr/cours/python/paris-12/",
-     "kind": "marketplace",
-     "financial_interest": true,
-     "finding": "27-35 €/h par arrondissement"
-    },
-    {
-     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12",
-     "kind": "officiel",
-     "financial_interest": false,
-     "finding": "Soutien scolaire à domicile éligible au crédit d'impôt SAP ; visio exclue (réponse ministérielle 17/11/2022)."
-    },
-    {
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/4585161",
-     "kind": "job board public",
-     "financial_interest": false,
-     "finding": "Complétude, Épinay-sur-Seine: cours informatique/programmation adulte 31,69-40,09 EUR brut/h, CDD."
-    },
-    {
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/6212527",
-     "kind": "job board public",
-     "financial_interest": false,
-     "finding": "Complétude, Orléans: niveau supérieur 27,42 EUR brut/h."
-    },
-    {
-     "url": "https://fr.indeed.com/cmp/Anacours/salaries",
-     "kind": "agrégateur",
-     "financial_interest": true,
-     "finding": "Anacours: 1 700 à 3 978 EUR/mois selon poste."
-    }
-   ],
-   "confidence": "med",
-   "evidenced": true,
-   "scores": {
-    "time_to_first_euro": 2,
-    "evidence": 3,
-    "monthly_revenue": 2,
-    "startup_cost": 5,
-    "baptiste_hours": 1,
-    "automation": 1,
-    "risk": 4
-   },
-   "total": 23,
-   "est_monthly_eur": 250,
-   "startup_cost_eur": 0,
-   "first_euro_days": 45,
-   "legal_notes": "12/12 : faisable SANS micro-entreprise en salarié (agence Acadomia/Anacours/Complétude, CDD temps partiel 16,5-19 EUR net/h) ou CESU (sources commerciales seulement, med). Visio exclue du crédit d'impôt (rép. ministérielle 17/11/2022). Aucune offre salariée en informatique trouvée : maths/NSI lycée. Cumul CDI ≤48 h à vérifier. Détail : benchmarks/cours-particuliers-sans-statut.md",
-   "first_test": "3 candidatures agences avant le 19/12 (maths lycée/NSI) ; seuil : 1 entretien avant 31/12 et 1 élève ≥17 EUR net/h avant 31/01.",
-   "status": "scored",
-   "updated": "2026-12-12"
   },
   {
    "id": "notion-templates-fr",
@@ -5843,6 +6785,92 @@
    "notes": " | Parkée 20/12 : incompatible CDI temps plein ou plafond de ressources."
   },
   {
+   "id": "affiliation-systemeio-recurrente",
+   "name": "Affiliation Systeme.io (commission récurrente à vie) via guides FR",
+   "category": "affiliation",
+   "description": "Programme ouvert à tous, cookie à vie, factures le 10 du mois, versement PayPal ou Wise ; taux annoncé 60 % (un tiers cite 40 %). Toutes les sources trouvées sont affiliées ou éditées par la marque : aucune preuve indépendante de gains d'affiliés.",
+   "edge": "Aucun avantage : marché saturé de contenus « gagner de l'argent » à fort conflit d'intérêts.",
+   "sources": [
+    {
+     "url": "https://systeme.io/fr/affiliate-program",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Programme d'affiliation ouvert, commissions récurrentes."
+    },
+    {
+     "url": "https://www.schoolmaker.com/fr/blog/systeme-io-affiliate-program",
+     "kind": "blog éditeur",
+     "financial_interest": true,
+     "finding": "Avis d'un concurrent : taux cité 40 % récurrent, paiement sans minimum."
+    },
+    {
+     "url": "https://systeme.io/fr/affiliate-agreement",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Conditions du programme d'affiliation."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Commissions = revenus professionnels : micro-entreprise requise ; mention d'affiliation obligatoire. Aucune preuve indépendante : ne pas tester avant des témoignages publics vérifiables.",
+   "first_test": "Chercher 3 avis d'affiliés non rémunérés sur des forums FR ; sans eux, piste parquée.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "rgpd-pack-tpe-registre",
+   "name": "Pack RGPD pour TPE (registre, mentions légales, politique de confidentialité) livré par l'agence",
+   "category": "services-tpe",
+   "description": "La CNIL publie gratuitement un modèle de registre ODS, une check-list TPE/PME, un guide avec Bpifrance et des modèles de mentions ; la CPME et le MEDEF proposent aussi des kits. Le service payant se heurte à des gabarits officiels gratuits.",
+   "edge": "Rédaction automatisable ; mais aucune demande payante démontrée.",
+   "sources": [
+    {
+     "url": "https://www.cnil.fr/fr/rgpd-les-premieres-etapes",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Étapes RGPD pour les petites structures."
+    },
+    {
+     "url": "https://www.cnil.fr/sites/default/files/atoms/files/registre_rgpd_basique.pdf",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Modèle de registre de base gratuit de la CNIL."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 23,
+   "est_monthly_eur": 80,
+   "startup_cost_eur": 0,
+   "first_euro_days": 60,
+   "legal_notes": "Mission de conseil juridique : limiter à de la mise en forme de documents CNIL, sans avis juridique ; micro-entreprise requise.",
+   "first_test": "Aucun test : la gratuité des modèles officiels rend l'offre non différenciée.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "chrome-extension-niche",
    "name": "Extension Chrome IA de niche (freemium)",
    "category": "micro-saas",
@@ -6032,6 +7060,46 @@
    "first_test": "Benchmark 5 sites avant tout",
    "status": "scored",
    "updated": "2026-11-22"
+  },
+  {
+   "id": "newsletter-fiscale-janvier-beehiiv-ad-network",
+   "name": "Newsletter automatisée de saison (fiscalité 2027 pour salariés) monétisée par le réseau publicitaire Beehiiv",
+   "category": "newsletter",
+   "description": "Beehiiv Ad Network : accessible aux comptes payants actifs, rémunération au CPM ou au clic, versements le 20 du mois via Stripe Express (si disponible dans le pays) ; estimations de 20 à 150 USD/mois à 500-1 000 abonnés, issues de guides tiers non vérifiés. Distincte de newsletter-logistique-b2b (sponsoring en direct) par le mécanisme et la thématique.",
+   "edge": "Production hebdomadaire entièrement automatisable ; mais l'audience reste à construire à zéro.",
+   "sources": [
+    {
+     "url": "https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Conditions de l'Ad Network : plan payant, CPM/CPC, versement mensuel via Stripe Express."
+    },
+    {
+     "url": "https://roo.beehiiv.com/p/how-to-make-money-on-beehiiv",
+     "kind": "blog éditeur",
+     "financial_interest": true,
+     "finding": "Guide d'éditeur sur les revenus (chiffres non indépendants)."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 2,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 4
+   },
+   "total": 23,
+   "est_monthly_eur": 40,
+   "startup_cost_eur": 40,
+   "first_euro_days": 120,
+   "legal_notes": "Plan Beehiiv payant : dépense à approuver ; revenus publicitaires : micro-entreprise requise ; RGPD pour les abonnés.",
+   "first_test": "Ne pas ouvrir de compte payant avant 100 inscrits sur la version gratuite ; stop si aucun inscrit à J+30.",
+   "status": "new",
+   "updated": "2026-12-27"
   },
   {
    "id": "outlier-fr",
@@ -6585,6 +7653,156 @@
    "notes": " | Parkée 20/12 : incompatible CDI temps plein ou plafond de ressources."
   },
   {
+   "id": "discord-app-premium-abonnement",
+   "name": "Application Discord à abonnement premium (App Subscriptions)",
+   "category": "plateformes-bots",
+   "description": "Monétisation native des apps Discord via Stripe ; app vérifiée et équipe requise, propriétaire majeur avec 2FA, pays pris en charge, examen d'éligibilité aux paiements après 100 USD de ventes. Barrière d'entrée élevée pour un revenu non prouvé.",
+   "edge": "Compétences dev suffisantes ; mais pas de public captif.",
+   "sources": [
+    {
+     "url": "https://docs.discord.com/developers/monetization/enabling-monetization",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Conditions d'éligibilité : app vérifiée, équipe, 2FA, paiements après examen, via Stripe."
+    },
+    {
+     "url": "https://discord.com/blog/premium-app-subscriptions-for-discord-developers",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Lancement des abonnements d'apps ; pays éligibles à vérifier."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 4,
+    "automation": 5,
+    "risk": 3
+   },
+   "total": 22,
+   "est_monthly_eur": 5,
+   "startup_cost_eur": 0,
+   "first_euro_days": 90,
+   "legal_notes": "Revenus professionnels : micro-entreprise requise ; éligibilité de la France à vérifier.",
+   "first_test": "Ne rien lancer avant d'avoir vérifié la couverture France dans les docs ; piste à parker si non.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "fab-unreal-unity-assets-code",
+   "name": "Outils/scripts de développement vendus sur Fab (Epic) pour Unreal/Unity",
+   "category": "extensions-marketplaces",
+   "description": "Fab reverse 88 % au créateur (doc Epic) ; la promotion 100 % jusqu'à fin 2024 a été contestée par des créateurs sur le forum Unreal. Marché dominé par les assets 3D ; les outils code existent mais Baptiste n'a pas ce profil.",
+   "edge": "Peu : compétence 3D/jeu absente.",
+   "sources": [
+    {
+     "url": "https://dev.epicgames.com/documentation/fab/publisher-get-started-in-fab",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Mise en vente sur Fab ; 88 % de partage."
+    },
+    {
+     "url": "https://www.gamedeveloper.com/marketing/epic-to-unify-content-marketplaces-and-offer-creators-88-percent-revenue-cut",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Annonce du partage 88/12 et de la fusion des marketplaces."
+    },
+    {
+     "url": "https://forums.unrealengine.com/t/so-what-happened-to-100-revenue-for-2024/2310907",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Un vendeur constate 88 % au lieu de 100 % annoncés en décembre 2024."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 1,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 3,
+    "risk": 4
+   },
+   "total": 22,
+   "est_monthly_eur": 10,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise requise.",
+   "first_test": "Piste à classer sans test : pas d'avantage compétitif.",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "superprof-code",
+   "name": "Cours programmation/IA (Superprof)",
+   "category": "gig-local",
+   "description": "Cours Python/automatisation IA en visio le soir.",
+   "edge": "Dev pro",
+   "sources": [
+    {
+     "url": "https://www.superprof.fr/cours/programmation/paris/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Moyenne Paris 31 €/h, 9 à 79 €/h"
+    },
+    {
+     "url": "https://www.superprof.fr/cours/python/paris-12/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "27-35 €/h par arrondissement"
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12",
+     "kind": "officiel",
+     "financial_interest": false,
+     "finding": "Soutien scolaire à domicile éligible au crédit d'impôt SAP ; visio exclue (réponse ministérielle 17/11/2022)."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/4585161",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Complétude, Épinay-sur-Seine: cours informatique/programmation adulte 31,69-40,09 EUR brut/h, CDD."
+    },
+    {
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/6212527",
+     "kind": "job board public",
+     "financial_interest": false,
+     "finding": "Complétude, Orléans: niveau supérieur 27,42 EUR brut/h."
+    },
+    {
+     "url": "https://fr.indeed.com/cmp/Anacours/salaries",
+     "kind": "agrégateur",
+     "financial_interest": true,
+     "finding": "Anacours: 1 700 à 3 978 EUR/mois selon poste."
+    }
+   ],
+   "confidence": "med",
+   "evidenced": true,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 3,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 4
+   },
+   "total": 21,
+   "est_monthly_eur": 250,
+   "startup_cost_eur": 0,
+   "first_euro_days": 45,
+   "legal_notes": "12/12 : faisable SANS micro-entreprise en salarié (agence Acadomia/Anacours/Complétude, CDD temps partiel 16,5-19 EUR net/h) ou CESU (sources commerciales seulement, med). Visio exclue du crédit d'impôt (rép. ministérielle 17/11/2022). Aucune offre salariée en informatique trouvée : maths/NSI lycée. Cumul CDI ≤48 h à vérifier. Détail : benchmarks/cours-particuliers-sans-statut.md",
+   "first_test": "Revu 27/12 : fenêtre de décembre manquée, premier élève au mieux février. 3 candidatures agences avant le 19/12 (maths lycée/NSI) ; seuil : 1 entretien avant 31/12 et 1 élève ≥17 EUR net/h avant 31/01.",
+   "status": "scored",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "essais-cliniques-volontaire-sain",
    "name": "Essais cliniques rémunérés (volontaire sain)",
    "category": "primes-indemnites",
@@ -6929,6 +8147,46 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "jetbrains-marketplace-plugin-payant",
+   "name": "Plugin payant sur JetBrains Marketplace (outil dev de niche)",
+   "category": "extensions-marketplaces",
+   "description": "JetBrains gère licences, facturation, taxes et remboursements ; commission d'environ 15 % donnée en exemple (taux non confirmé). Contrat développeur 3.2 daté du 24/08/2026. Aucune donnée de revenus indépendante trouvée ; produit à réaliser en Kotlin/Java, hors compétences principales de Baptiste.",
+   "edge": "Récurrent par licences annuelles ; mais hors stack React/Python.",
+   "sources": [
+    {
+     "url": "https://plugins.jetbrains.com/docs/marketplace/revenue-sharing-and-fees.html",
+     "kind": "site officiel",
+     "financial_interest": true,
+     "finding": "Commission sur les ventes de plugins, exemple 15 USD sur 100 USD ; JetBrains gère les taxes."
+    },
+    {
+     "url": "https://platform.jetbrains.com/t/adjust-revenue-sharing/4140",
+     "kind": "forum",
+     "financial_interest": false,
+     "finding": "Des développeurs demandent une baisse de la commission ; JetBrains envisage des ajustements."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 1,
+    "monthly_revenue": 2,
+    "startup_cost": 5,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 20,
+   "startup_cost_eur": 0,
+   "first_euro_days": 120,
+   "legal_notes": "Micro-entreprise requise ; TVA gérée par JetBrains.",
+   "first_test": "Pas de développement avant d'identifier un manque réel (liste de demandes sur le forum JetBrains).",
+   "status": "new",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "figuration-cinema",
    "name": "Figuration / silhouette cinéma et TV (Île-de-France)",
    "category": "emploi-salarie",
@@ -7019,6 +8277,46 @@
    "first_test": "Non prioritaire : capital 100-200 EUR par pack > budget mensuel sans approbation.",
    "status": "scored",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "app-mobile-utilitaire-abonnement-fr",
+   "name": "Application mobile utilitaire à abonnement pour un public francophone de niche",
+   "category": "produits-apps",
+   "description": "Rapport RevenueCat 2026 (115 000 apps, plus de 16 Md USD) : croissance concentrée en haut (top 10 % à +306 %), médiane à +5 % ; le nombre de lancements mensuels est passé de 2 000 à 14 700 en 4 ans. Coût d'entrée : comptes développeur Apple/Google (frais annuels) à approuver.",
+   "edge": "Dev React/TS (Expo possible) ; mais marché de masse saturé et aucun canal d'acquisition.",
+   "sources": [
+    {
+     "url": "https://www.revenuecat.com/state-of-subscription-apps",
+     "kind": "blog éditeur",
+     "financial_interest": true,
+     "finding": "Rapport 2026 de l'éditeur de paiements d'apps : concentration des revenus."
+    },
+    {
+     "url": "https://ppc.land/the-app-middle-class-is-dying-and-revenuecats-data-shows-exactly-how-fast/",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Analyse : la classe moyenne des apps disparaît ; médiane en faible croissance."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 1,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 3,
+    "baptiste_hours": 3,
+    "automation": 4,
+    "risk": 3
+   },
+   "total": 21,
+   "est_monthly_eur": 30,
+   "startup_cost_eur": 100,
+   "first_euro_days": 180,
+   "legal_notes": "Comptes développeur au nom de Baptiste (approbation + dépense) ; micro-entreprise requise.",
+   "first_test": "Aucun développement avant un prototype web (PWA) gratuit et 20 utilisateurs réels.",
+   "status": "new",
+   "updated": "2026-12-27"
   },
   {
    "id": "skool-communaute-fr",
@@ -7268,9 +8566,9 @@
    "startup_cost_eur": 40,
    "first_euro_days": 10,
    "legal_notes": "Via une agence en CDD d'usage (salaire) : pas de statut. En direct à 200 EUR la visite : micro-entreprise requise. Fenêtre de 18 jours seulement.",
-   "first_test": "Probablement trop tard (6 déc, agences complètes) : ne lancer que si une agence répond sous 48 h ; sinon classer pour Noël 2027.",
-   "status": "scored",
-   "updated": "2026-12-13",
+   "first_test": "Noël 2026 passé : à rouvrir début novembre 2027. Probablement trop tard (6 déc, agences complètes) : ne lancer que si une agence répond sous 48 h ; sinon classer pour Noël 2027.",
+   "status": "parked",
+   "updated": "2026-12-27",
    "rescore_note": "Hebdo 13/12 : 25 → 19 (réservations de décembre déjà faites, 12 jours restants)."
   },
   {
@@ -7312,6 +8610,46 @@
    "first_test": "Ne pas lancer.",
    "status": "scored",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "materiel-logistique-liquidation-interencheres",
+   "name": "Achat de racks et matériel logistique en vente judiciaire (Interenchères) pour revente",
+   "category": "revente",
+   "description": "Lots de rayonnage d'entrepôt vendus en liquidation : lot de 12 étagères estimé 750 à 800 EUR, lot de racks de 51 m estimé 2 900 à 3 200 EUR (estimations de vente, pas de prix de revente). Frais de vente judiciaire de 14,28 % TTC, vente en l'état sans garantie, enlèvement et démontage à la charge de l'acheteur dans des délais courts.",
+   "edge": "Connaissance du matériel d'entrepôt ; mais enlèvement physique sur place (heures de Baptiste élevées) et capital immobilisé.",
+   "sources": [
+    {
+     "url": "https://www.interencheres.com/en-US/biens-equipement/vente-multi-activites-materiel-de-logistique-informatique-racks-restauration-et-divers-682672/lot-87549620.html",
+     "kind": "marketplace / classement plateforme",
+     "financial_interest": true,
+     "finding": "Lot de 12 étagères estimé 750 à 800 EUR (lot judiciaire)."
+    },
+    {
+     "url": "https://www.keobiz.fr/?p=30279",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Frais de vente judiciaire 14,28 % TTC ; vente en l'état, sans garantie."
+    }
+   ],
+   "confidence": "low",
+   "evidenced": false,
+   "scores": {
+    "time_to_first_euro": 2,
+    "evidence": 2,
+    "monthly_revenue": 2,
+    "startup_cost": 3,
+    "baptiste_hours": 1,
+    "automation": 1,
+    "risk": 2
+   },
+   "total": 17,
+   "est_monthly_eur": 150,
+   "startup_cost_eur": 200,
+   "first_euro_days": 45,
+   "legal_notes": "Achat-revente régulier = activité commerciale : micro-entreprise requise au-delà de l'occasionnel. Capital à risque : approbation.",
+   "first_test": "Aucun achat sans prix de revente constaté sur Leboncoin pour le même matériel (comparer 10 annonces).",
+   "status": "new",
+   "updated": "2026-12-27"
   }
  ]
 }

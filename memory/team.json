@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:50:00+01:00",
+ "updated": "2026-12-27T10:50:00+01:00",
  "agents": [
   {
    "id": "directeur",
@@ -21,8 +21,9 @@
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
    "current_task": "",
-   "last_run": "2026-12-23T07:50:00+01:00",
-   "last_result": "23/12 : rien de Baptiste ; renfort-soldes gare (23/45) ; aucune nouvelle demande"
+   "last_run": "2026-12-27T10:50:00+01:00",
+   "last_result": "Hebdo 27/12 : cible 31/08/2027, pipeline 192 (+30), équipe inchangée, journal archivé",
+   "review_2026_12_27": "Revue 27/12 : 3 runs réels en 7 jours (21, 23, 27/12), 13 runs sautés skipped_idle (économie de quota voulue). Décisions tenues : exp-06 parked, exp-09 lancé, renfort-soldes garé. Résultat business nul : tout attend Baptiste."
   },
   {
    "id": "chercheur",
@@ -41,9 +42,10 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-23T07:50:00+01:00",
-   "last_result": "Benchmark renfort-soldes-hiver : 30->23/45, 1 offre compatible sur 13, piste garee",
-   "current_task": ""
+   "last_run": "2026-12-27T10:40:00+01:00",
+   "last_result": "Recherche hebdo 27/12 : +30 pistes (20 catégories, 7 types de sources, 4 evidenced), top IDFM ponctualité 30, cave/garage 30 ; Fortuneo prolongée au 11/01",
+   "current_task": "",
+   "review_2026_12_27": "Revue 27/12 : seul agent productif (benchmarks rachat-rtt 21/12 et renfort-soldes 23/12 livrés, notes revues à la baisse à juste titre, 32->27 et 30->23). Gardé tel quel. Correction toujours en attente d'une session surveillée : consigne « délégation en avant-plan » dans chercheur.md (édition de .claude/ refusée aux runs)."
   },
   {
    "id": "critique",
@@ -66,7 +68,8 @@
    "current_task": "aucune (disponible)",
    "last_run": "2026-12-08T07:52:00+01:00",
    "last_result": "08/12 : lettre recenseur passe 1 4/3/4/4/3 (honnêteté, preuve), passe 2 4/4/4/4/4.",
-   "review_2026_12_13": "Revue 13/12 : 1 mission en 7 jours (lettre recenseur, 2 passes, 4/5 partout). Gardé : à la demande, coût nul à l'arrêt."
+   "review_2026_12_13": "Revue 13/12 : 1 mission en 7 jours (lettre recenseur, 2 passes, 4/5 partout). Gardé : à la demande, coût nul à l'arrêt.",
+   "review_2026_12_27": "Revue 27/12 : 0 mission depuis le 08/12, faute de livrable public (tout bloqué sur Baptiste). Qualité passée correcte (a relevé l'écart d'honnêteté ComeUp le 26/11). Gardé : à la demande, coût nul à l'arrêt."
   },
   {
    "id": "redacteur",
@@ -88,7 +91,8 @@
    "current_task": "aucune (disponible)",
    "last_run": "2026-12-08T07:36:00+01:00",
    "last_result": "08/12 : lettre de candidature agent recenseur 2027 (modèle IDF), 2 passes ; critique 4/4/4/4/4 en passe 2.",
-   "review_2026_12_13": "Revue 13/12 : 1 livrable en 7 jours (lettre recenseur, 4/5 critique). Gardé : à la demande, coût nul."
+   "review_2026_12_13": "Revue 13/12 : 1 livrable en 7 jours (lettre recenseur, 4/5 critique). Gardé : à la demande, coût nul.",
+   "review_2026_12_27": "Revue 27/12 : 0 livrable depuis le 08/12, faute d'entrée. Gardé : nécessaire dès que T-08 (annonces) ou A-07 (ComeUp) se débloque ; coût nul."
   },
   {
    "id": "atelier",
@@ -110,7 +114,8 @@
    "current_task": "aucune (disponible)",
    "last_run": "2026-11-26T07:55:00+01:00",
    "last_result": "S1 : 4 colis réattribués au script de référence. S2 : réponse hors périmètre sans e-mail ni délai, S2-2 et S2.mp4 (42,8 s) régénérés.",
-   "review_2026_12_13": "Revue 13/12 : 0 activité depuis le 26/11 (fiches ComeUp + vidéos prêtes, bloquées par A-07). Gardé : seul agent code, nécessaire dès qu'exp-02/03 se débloque ; coût nul."
+   "review_2026_12_13": "Revue 13/12 : 0 activité depuis le 26/11 (fiches ComeUp + vidéos prêtes, bloquées par A-07). Gardé : seul agent code, nécessaire dès qu'exp-02/03 se débloque ; coût nul.",
+   "review_2026_12_27": "Revue 27/12 : 0 activité depuis le 26/11 (livrables ComeUp/Gumroad prêts, bloqués). Gardé : seul agent code ; coût nul. Pas de fusion avec le rédacteur : métiers et outils différents."
   }
  ]
 }

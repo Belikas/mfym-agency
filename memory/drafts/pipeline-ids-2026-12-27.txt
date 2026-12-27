@@ -1,0 +1,162 @@
+parking-idf | Location place de parking (si possédée) | parked | 34
+vente-affaires-personnelles | Désencombrement : vente d'affaires personnelles (Vinted, Leboncoin) | testing | 34
+primes-bancaires | Primes de bienvenue bancaires (one-off) | scored | 33
+rachat-rtt-monetisation | Monétisation des jours de RTT acquis jusqu'au 31/12/2026 | testing | 27
+indemnite-teletravail-employeur | Allocation forfaitaire de télétravail (exonérée jusqu'à 59,40 EUR/mois | scored | 31
+side-weekend-logistics | Intérim week-end préparation de commandes | parked | 30
+clipping-whop | Clipping payé à la vue (Whop Content Rewards) | killed | 30
+fiches-produits-ia | Service d'enrichissement de fiches produits IA (n8n + Claude) | scored | 30
+vast-ai-gpu | Location du GPU du PC (Salad ; Vast.ai exclu) | parked | 30
+renfort-soldes-hiver-cdd-janvier | Renfort CDD soldes d'hiver (6 janvier au 2 février 2027) dans les gran | parked | 23
+frais-reels-declaration-2027 | Déclaration en frais réels (au lieu des 10 %) si trajet domicile-trava | scored | 30
+avoirs-oublies-ciclade-agira | Recherche d'avoirs oubliés (Ciclade, Agira) : comptes inactifs, épargn | scored | 29
+shopmium-quoty-odr | Offres remboursées (Shopmium, Quoty) sur courses déjà prévues | scored | 29
+comeup-n8n-gigs | Gigs n8n/IA sur ComeUp | parked | 29
+codeur-n8n-ai-projects | Appels d'offres Codeur.com (n8n, chatbot, agent IA) | parked | 29
+chambre-meublee-residence | Louer une chambre meublée dans sa résidence principale | scored | 29
+droits-salarie-non-reclames-fmd-pee | Droits de salarié non réclamés (forfait mobilités durables, abondement | scored | 29
+claude-skills-bundle | Bundles skills/agents Claude Code (Gumroad) | parked | 28
+free-work-react-missions | Missions courtes dev React/TypeScript (Free-Work, Malt, hors IA) | scored | 28
+getaround-voiture | Location de sa voiture entre particuliers (Getaround) | scored | 28
+wordpress-maintenance-abo | Abonnements maintenance WordPress/sites TPE | scored | 28
+promptbase-prompts | Vente de prompts sur PromptBase | scored | 28
+location-lieu-tournage-shooting | Location de son logement pour shootings/tournages (Giggster et équival | scored | 28
+conseil-logistique-ecommerce-3pl | Conseil logistique e-commerce (choix de prestataire 3PL, cahier des ch | scored | 28
+heures-sup-defiscalisees | Heures supplémentaires défiscalisées chez son employeur | scored | 28
+livraison-repas-plateformes | Livraison de repas/colis (Uber Eats, Stuart, Deliveroo) | scored | 28
+cheque-energie-demande | Chèque énergie : demande avant le 31/12/2026 si éligible | parked | 27
+gbp-optimisation | Optimisation fiche Google Business (artisans) | parked | 27
+site-vitrine-artisans | Sites vitrines clé en main pour artisans/TPE (React/Astro ou WordPress | scored | 27
+n8n-productized-service | Automatisation n8n/Claude productisée (template + installation) | scored | 27
+honeygain-bande-passante | Partage de bande passante (Honeygain/Pawns) | scored | 27
+framer-templates | Templates payants Framer Marketplace | scored | 27
+sondages-toluna-isay | Sondages rémunérés (Toluna, Ipsos iSay) | scored | 27
+freelance-powerbi-logistique | Dashboards Excel/Power BI/VBA pour PME logistiques (freelance) | scored | 27
+n8n-affiliate-partnerstack | Affiliation n8n Cloud (PartnerStack) via tutoriels FR | scored | 27
+redaction-correction-web-fr | Rédaction/correction d'articles web (Codeur, Textbroker, Redacteur.com | scored | 27
+reserve-operationnelle-armees-cyber | Réserve opérationnelle (armées, réserve cyber/numérique) : solde exoné | scored | 27
+enqueteur-telephonique-vacations-instituts | Télé-enquêteur en CDD d'usage (instituts d'études : Ipsos, Ifop, etc.) | scored | 27
+experiences-labo-economie-psychologie | Expériences de laboratoire rémunérées (économie expérimentale, psychol | scored | 27
+expert-evaluateur-horizon-europe | Expert évaluateur de projets européens (Horizon Europe, 450 EUR/jour) | scored | 27
+audiolivre-virtual-voice-romans | Audiolivres de ses romans via voix virtuelles (KDP / Audible) | scored | 27
+formateur-ia-generative-entreprise-opco | Formateur IA générative en sous-traitance d'organismes Qualiopi (finan | scored | 27
+shopify-app-store-app-niche | Application Shopify de niche publiée sur l'App Store (revenu récurrent | scored | 27
+negociation-augmentation-entretien-annuel | Demande d'augmentation ou de prime à l'entretien annuel (janvier-mars) | scored | 27
+renegociation-assurances-loi-hamon | Renégociation ou changement d'assurances (auto, habitation, mobile, bo | scored | 27
+telus-digital-evaluateur-qa-francais | TELUS Digital AI Community : évaluateur QA francophone (environ 20-23  | scored | 27
+prime-activite-caf-simulation | Prime d'activité CAF : test d'éligibilité (simulateur) | scored | 26
+salons-evenementiel-hote-cdd-usage | Hôte/hôtesse d'accueil ou stadier en CDD d'usage (salons et événements | scored | 26
+cashback | Cashback sur achats prévus | scored | 26
+n8n-creator-hub | Templates payants n8n Creator Hub | scored | 26
+kdp-low-content | Livres low-content IA sur KDP | parked | 26
+tests-ux | Tests utilisateurs rémunérés | scored | 26
+apify-actors | Actors Apify monétisés (scrapers à la demande) | scored | 26
+parrainage-energie-ekwateur | Parrainage fournisseurs d'énergie/télécom (Ekwateur, etc.) | scored | 26
+vacataire-enseignement-superieur-cev | Chargé d'enseignement vacataire (IUT, université, école) : TD/TP de de | scored | 26
+animateur-atelier-numerique-enfants | Animateur d'ateliers code/numérique pour enfants (CDD d'usage, mercred | scored | 26
+audit-accessibilite-rgaa-eaa | Audits d'accessibilité numérique RGAA / EAA pour sites e-commerce et T | scored | 26
+cours-particuliers-salarie-soutien-scolaire | Cours particuliers à domicile en tant que salarié (Acadomia et similai | scored | 26
+storj-noeud-stockage | Nœud de stockage Storj sur disque disponible | scored | 26
+location-rp-courte-duree-pendant-vacances | Location de sa résidence principale pendant ses vacances (limite 120 j | scored | 26
+enqueteur-mobilite-transports-idf | Enquêteur terrain mobilité/transports en IDF (comptages, enquêtes voya | scored | 26
+etsy-sheets-fr | Tableurs Excel/Sheets sur Etsy FR | scored | 26
+ai-receptionist-tpe-idf | Assistant IA (appels manqués/WhatsApp) pour artisans IdF | scored | 26
+indemnisation-vol-retarde-eu261 | Indemnisation d'un vol retardé ou annulé (règlement CE 261/2004) | scored | 25
+babysitting-cesu-soirs-weekends | Baby-sitting en emploi direct (CESU) soirs et week-ends | scored | 25
+agent-recenseur-2027 | Agent recenseur (campagne de recensement 2027) | scored | 25
+respondent-experts-b2b | Entretiens d'experts B2B payés (Respondent, User Interviews) | scored | 25
+malt-ai-automation-profile | Profil Malt agents IA / automatisation | scored | 25
+lego-eol | LEGO fin de vie : achat promo, revente | scored | 25
+udemy-cours-fr | Cours vidéo FR sur Udemy (Claude Code / n8n) | scored | 25
+focus-groups-etudes | Focus groups et entretiens d'études de marché rémunérés (Paris) | scored | 25
+openclassrooms-mentor | Mentor OpenClassrooms (développement web) | scored | 25
+mercor-alignerr-ai-trainer-fr | Mercor / Alignerr : AI trainer francophone | scored | 25
+cold-email-setup-service | Service de mise en place d'outbound e-mail (Instantly/Smartlead) | scored | 25
+veille-marches-publics-boamp | Veille IA des marchés publics pour TPE (BOAMP open data + n8n/Claude) | scored | 25
+facturation-electronique-accompagnement-tpe | Accompagnement TPE à la facture électronique (réception 09/2026, émiss | scored | 25
+cv-lettre-linkedin-rentree | Rédaction de CV / lettres / profil LinkedIn (pic de janvier) | scored | 25
+pige-presse-tech-ia | Pigiste tech/IA pour médias en ligne (statut de journaliste salarié à  | scored | 25
+uefn-roblox-createur-jeu | Créateur de jeu UEFN (Fortnite) / Roblox : paiements à l'engagement | scored | 25
+formateur-bootcamp-dev-soirs-weekends | Formateur/teaching assistant en bootcamp dev (Le Wagon, Wild Code Scho | scored | 25
+mise-en-page-livres-auteurs-independants | Mise en page de romans et ebooks pour auteurs indépendants (KDP, Ingra | scored | 25
+audit-visibilite-ia-geo-tpe | Audit de visibilité dans ChatGPT/Gemini/Perplexity pour TPE (GEO) | scored | 25
+veilleur-nuit-hotel-week-end | Veilleur/réceptionniste de nuit d'hôtel à Paris (week-end, temps parti | parked | 25
+per-deduction-impot-2026 | Versement PER avant le 31/12/2026 pour réduire l'impôt 2027 (économie  | scored | 25
+portage-salarial-missions-dev-ia | Portage salarial pour missions dev/IA/n8n (facturer sans micro-entrepr | scored | 24
+cartes-voeux-numeriques-fr | Cartes de vœux numériques FR (saison jusqu'à fin janvier) | scored | 24
+prolific | Prolific — études rémunérées | scored | 24
+algora-bounties | Bounties open source Algora | scored | 24
+adobe-stock-ia | Contributeur Adobe Stock (images/vecteurs IA retouchés) | scored | 24
+insee-enqueteur | Enquêteur terrain INSEE (contrat public à temps partiel) | scored | 24
+utest-testio-qa | Crowdtesting QA payé au bug (uTest, Test IO) | scored | 24
+medium-partner-fr | Medium Partner Program (articles tech) | scored | 24
+shopify-freelance-fr | Dev Shopify (Liquid) freelance pour boutiques FR | scored | 24
+tiktok-shop-affilie-carrousels | TikTok Shop affilié : carrousels bons plans | scored | 24
+ghostwriting-linkedin-dirigeants | Ghostwriting LinkedIn pour dirigeants de TPE | scored | 24
+ugc-creator-fr | Créateur UGC (vidéos publicitaires pour marques) | scored | 24
+traduction-post-edition | Traduction / post-édition EN-FR (Translated, ProZ) | scored | 24
+duerp-tpe-logistique | Rédaction de documents uniques DUERP pour TPE/entrepôts | scored | 24
+clickworker-micro-taches | Micro-tâches Clickworker (FR) | scored | 24
+newsletter-logistique-b2b | Newsletter FR supply chain monétisée par sponsoring | scored | 24
+gsoc-2027-contributeur | Google Summer of Code 2027 (contributeur open source rémunéré) | scored | 24
+assistance-informatique-domicile-cesu | Assistance informatique à domicile (seniors, particuliers) salarié ou  | scored | 24
+wms-reflex-consultant-logistique | Consultant WMS (Reflex/Hardis, SAP EWM) freelance pour entrepôts IDF | parked | 24
+changement-employeur-salaire-cdi | Changement de CDI (dev/data/logistique) pour +10-20 % de salaire | scored | 24
+covoiturage-domicile-travail-partage-frais | Covoiturage domicile-travail (partage de frais) comme conducteur | scored | 24
+canva-creators-templates | Créateur de templates Canva (Canva Creators) | scored | 24
+aide-demarches-numeriques-seniors-cesu | Aide aux démarches administratives en ligne pour seniors (CESU), pic d | scored | 24
+okkazeo-jeux-societe-occasion | Revente de jeux de société d'occasion (Okkazeo, Vinted, Leboncoin) | scored | 24
+cae-entrepreneur-salarie | Coopérative d'activités et d'emploi (Coopaname, Oxalis, etc.) : entrep | parked | 24
+inventoriste-soir-rgis | Inventoriste en CDD à temps partiel (RGIS et concurrents), soirs et we | scored | 23
+prime-cooptation-employeur-et-plateformes | Primes de cooptation (programme de son employeur + plateformes de reco | parked | 23
+superprof-code | Cours programmation/IA (Superprof) | scored | 23
+notion-templates-fr | Templates Notion/Excel niche FR | scored | 23
+faceless-youtube-fr | Chaîne YouTube sans visage FR | parked | 23
+pokemon-tcg | Cartes Pokémon : lots et revente | scored | 23
+book-flip | Arbitrage livres d'occasion | scored | 23
+lbc-vinted-alerts | Arbitrage LBC/Vinted (alertes natives seulement) | parked | 23
+client-mystere | Client mystère | scored | 23
+parrainage-bancaire | Parrainage bancaire à grande échelle | scored | 23
+zilok-location-materiel | Location de matériel entre particuliers (Zilok) | scored | 23
+redbubble-pod | Print-on-demand (Redbubble, TeePublic) avec visuels IA | scored | 23
+jury-titre-pro-logistique | Membre de jury de titres professionnels (logistique / magasinier) | scored | 23
+convoyage-voiture | Convoyeur de véhicules indépendant (Pop Valet, Hiflow, Driiveme) | scored | 23
+chaine-bons-plans-telegram | Chaîne Telegram de bons plans automatisée (n8n + affiliation) | scored | 23
+sapeur-pompier-volontaire-indemnites | Sapeur-pompier volontaire (indemnités horaires non imposables) | scored | 23
+nlnet-subventions-open-source | Subventions NLnet / NGI pour projets open source (5 000 à 50 000 EUR) | parked | 23
+arbitre-amateur-indemnites | Arbitre amateur (football/handball) : indemnités de match et de déplac | scored | 23
+animateur-periscolaire-paris-vacataire | Animateur périscolaire vacataire à la Ville de Paris (sans diplôme, 2  | parked | 23
+chrome-extension-niche | Extension Chrome IA de niche (freemium) | parked | 23
+micro-saas-logistique | Micro-SaaS logistique pour PME | scored | 23
+rank-and-rent-local | Sites locaux rank and rent (serrurier, dépannage) | scored | 23
+affiliation-amazon | Site affilié niche FR | scored | 23
+outlier-fr | Outlier — entraîneur IA francophone | scored | 22
+dataannotation-code | DataAnnotation (tâches code) | scored | 22
+yeswehack | Bug bounty YesWeHack | parked | 22
+yoojo | Montage de meubles (Yoojo) | scored | 22
+codecanyon-plugins-wp | Plugins WordPress premium sur CodeCanyon/Envato | scored | 22
+malt-apport-affaires | Programme d'apport d'affaires Malt (5 %) | scored | 22
+formateur-logistique-vacataire | Formateur vacataire logistique (titre pro magasinier, CACES) | scored | 22
+rapidapi-api-niche | API de niche vendue sur RapidAPI | scored | 22
+concours-ecriture-dotes-appels-a-textes | Concours de nouvelles dotés et appels à textes rémunérés (romans/SF) | scored | 22
+cotransportage-colis-cocolis | Co-transport de colis sur ses trajets (Cocolis) | scored | 22
+github-sponsors-open-collective | Soutien financier d'un projet open source (GitHub Sponsors, Open Colle | scored | 22
+surveillant-examens-vacations-2027 | Surveillant d'examens ou de concours (vacations, bac juin 2027) | scored | 22
+agent-accueil-surveillance-musee-week-end | Agent d'accueil et de surveillance en musée (CDD week-end, intérim cul | parked | 22
+essais-cliniques-volontaire-sain | Essais cliniques rémunérés (volontaire sain) | scored | 21
+rover | Garde d'animaux (Rover) | scored | 21
+hackathons-ia-prix | Hackathons IA en ligne à prix (Devpost, lablab.ai) | scored | 21
+cults3d-stl | Fichiers 3D à imprimer (Cults3D) | scored | 21
+lemon-io-toptal | Plateformes de dev freelance sélectif (Lemon.io, Toptal) | scored | 21
+vacations-correction-copies | Vacations de correction / tutorat (CNED, académies) | scored | 21
+happyscribe-transcription | Transcripteur freelance Happy Scribe | scored | 21
+zindi-concours-data | Concours de data/IA payants (Zindi, DrivenData) | scored | 21
+figuration-cinema | Figuration / silhouette cinéma et TV (Île-de-France) | scored | 21
+flip-consoles-retro | Revente de consoles et jeux rétro (Leboncoin/Vinted) | scored | 21
+skool-communaute-fr | Communauté payante francophone (Skool) | scored | 20
+livre-technique-editeur-droits-auteur | Livre technique FR chez un éditeur (Eyrolles, Dunod, ENI) en droits d' | scored | 20
+domain-flipping | Revente de noms de domaine (.fr/.com) | scored | 20
+conciergerie-airbnb | Conciergerie de location courte durée (Paris/IDF) | scored | 19
+mise-sous-pli-propagande-presidentielle-2027 | Mise sous pli de la propagande électorale (présidentielle 18 avril et  | scored | 19
+pere-noel-evenementiel | Père Noël à domicile / animation d'événements (Île-de-France) | scored | 19
+palettes-retours-liquidation | Palettes de retours/déstockage revendues par lots | scored | 18

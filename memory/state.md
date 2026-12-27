@@ -1,16 +1,10 @@
-# État de l'agence — mis à jour le 23/12/2026 07:55
+# État de l'agence — mis à jour le 27/12/2026 10:50
 
-**23/12 : rien de Baptiste. renfort-soldes-hiver benchmarké → `parked` 23/45** (30 avant ; 1 offre compatible week-end sur 13, Chanel, exige expérience vente ; ~300 € nets/4 samedis ; `benchmarks/renfort-soldes-hiver.md`). Aucune nouvelle demande (T-09 urgente reste la seule priorité). Suivants `scored` sans statut, à greffer sur T-09 dès qu'il répond, pas avant : avoirs-oublies-ciclade (29, 5 min), droits-salarie-fmd-pee (29). frais-reels-2027 (30) : à préparer en mars (argent été 2027).
+**Hebdo 27/12 : cible 1 000 €/mois → 31/08/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 192 (+30 ; top nouveaux : IDFM ponctualité 30 si Navigo annuel, cave/garage 30 si possédé — à greffer sur sa première réponse, pas avant). **Offre Fortuneo FTNSEA prolongée au 11/01/2027** : un oui à A-09 avant cette date rouvre Fortuneo (250 €), sinon BoursoBank. Équipe inchangée. Journal 22-25/11 archivé (`archives/journal-2026-11.md`).
 
-**21/12 : rien de Baptiste. exp-06 → `parked`** (J+21 sans photo ; T-08 reste ouverte pour janvier). **exp-09 rachat de RTT lancé : T-09 envoyée** (15 min : solde RTT puis message à la paie, brouillon fourni ; +phrase facultative allocation télétravail). Note revue 32→27 (`benchmarks/rachat-rtt.md`, ~640-810 € nets pour 5 j, one-off) mais urgent (RTT perdus au 31/12 chez beaucoup d'employeurs). PLFSS 2027 (18/12) rendrait le dispositif permanent, CC/JO à confirmer. 0 test réellement en cours (exp-04 et exp-09 bloqués sur Baptiste).
+**Échéances :** T-09 RTT et A-08 recenseur (Sartrouville) ferment le 31/12 → au 01/01, parker exp-09 si T-09 muette et agent-recenseur-2027. exp-05 cashback (ready, jamais envoyé) : kill date 30/12 → parker. Suivants `scored` à greffer sur la première réponse : avoirs-oublies-ciclade (29, 5 min), droits-salarie-fmd-pee (29), idfm-remboursement-ponctualite-navigo (30). frais-reels-2027 (30) : mars.
 
-**Hebdo 20/12 : cible 1 000 €/mois → 31/07/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 162 (+31, surtout des droits ponctuels 10-60 €/mois ; top sans statut : rachat-rtt 32 avant le 31/12, renfort-soldes-hiver 30). Équipe inchangée. **Run 07:30 désormais sauté si rien de nouveau, sauf le mercredi** (`scripts/run.ps1`). Demain 21/12 : exp-06 → parked si pas de photos (la kill date réveille le run).
-
-**20/12 : rien de Baptiste. exp-02 et exp-03 → `parked`** à leur kill date (jamais publiés ; nouveau statut d'expérience, dashboard « en pause »). Option Fortuneo d'A-09 expirée : un oui = BoursoBank seul. Demain 21/12 : exp-06 → parked si toujours pas de photos (T-08). Hebdo 10:00 aujourd'hui : trancher `skipped_idle` aussi à 07:30.
-
-**13/12 : rien de Baptiste. A-09 envoyée** (prime bancaire, remplace A-05) : primes revérifiées — Fortuneo FTNSEA 250 € toujours en ligne mais ouverture ~15 j ouvrés → demande avant le 20/12 ; repli BoursoBank 180 € sans date. Pas-à-pas prêt : `drafts/pas-a-pas-A-09-prime-bancaire.md` (→ T-10 sur oui).
-
-**09/12 : A-08 (agent recenseur 2027) envoyée** (msg 41, priorité du digest à la place d'A-07, qui reste pending). Sur oui → T-09 (~25 min, brouillon complet dans `drafts/A-08-recenseur-brouillon.md`, nuance : Sartrouville veut aussi de la journée).
+**23/12 :** renfort-soldes-hiver → parked 23/45. **21/12 :** exp-06 → parked (T-08 reste ouverte pour janvier) ; exp-09 rachat RTT lancé (T-09, 15 min, ~640-810 € nets one-off ; PLFSS 2027 adopté le 18/12 le rendrait permanent, promulgation non confirmée). **20/12 :** exp-02/03 → parked (jamais publiés). Run 07:30 sauté si rien de nouveau, sauf le mercredi.
 
 > **Si Baptiste ouvre une session (chat) : lui poser A-07 en premier, en une ligne** (micro-entreprise oui/non, gratuit, 0 € si 0 vente). Puis T-08. Rien d'autre tant qu'elles sont sans réponse.
 
@@ -23,8 +17,8 @@ Baptiste n'a rien répondu depuis le 22/11 alors que le digest part bien chaque 
 ## Chiffres
 - Revenu net novembre (clos) : 0 €. Décembre : 0 € / objectif 1 000 €/mois. Dépenses : 0 € / 60 €.
 - Premier euro visé : avant le 22/12/2026.
-- **Date cible 1 000 €/mois : 31/07/2027** (repoussée le 20/12 : 4 semaines sans réponse, aucune route récurrente). Revue chaque dimanche.
-- Premier euro avant le 22/12 : improbable (exp-06 sans photos à J+13).
+- **Date cible 1 000 €/mois : 31/08/2027** (repoussée le 27/12 : 5 semaines sans réponse, aucune route lancée). Revue chaque dimanche.
+- Premier euro avant le 22/12 : manqué.
 
 ## Le blocage est réel, mais il se lève pour 0 € (24/11)
 Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont fermées, la micro-entreprise est la seule porte — et elle est quasi gratuite.
@@ -35,9 +29,9 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - **Droits d'auteur exclus de la micro-entreprise par la loi** (high) : redevances KDP/Gumroad = régime artiste-auteur BNC, auto-édition couverte. Un SIRET d'artiste-auteur resterait nécessaire (med, pages URSSAF inaccessibles). Sujet séparé, à poser après T-07.
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
-## Revue hebdo 20/12
-- Pipeline : 162 pistes (+31, 13 catégories, 7 types de sources). Top `scored` : primes-bancaires 33, rachat-rtt 32, indemnité-télétravail 31, renfort-soldes-hiver 30, frais-réels-2027 30. Détail : `memory/drafts/recherche-hebdo-2026-12-20.json`. Fusion : `python scripts/merge_research.py <fichier>`. Leçon du 14/12 : les pistes sans statut sont surévaluées de 5-8 points avant benchmark → benchmarker rachat-rtt et renfort-soldes mercredi 23/12.
-- Équipe inchangée (chercheur seul actif ; rédacteur/critique rien depuis le 08/12, atelier depuis le 26/11, faute d'entrée). Heures Baptiste : 0 h livrée du 14 au 20/12 vs 30 h ; ouvert ~1,75 h.
+## Revue hebdo 27/12
+- Pipeline : 192 pistes (+30, 20 catégories, 7 types de sources, 4 evidenced). Aucune récurrente ≥300 €/mois prouvée. Détail : `memory/drafts/recherche-hebdo-2026-12-27.json`. Fusion : `python scripts/merge_research.py <fichier>`. Leçon du 14/12 : pistes sans statut surévaluées de 5-8 points avant benchmark → benchmarker IDFM et cave/garage mercredi 30/12.
+- Équipe inchangée (chercheur seul actif ; rédacteur/critique rien depuis le 08/12, atelier depuis le 26/11, faute d'entrée). Heures Baptiste : 0 h livrée du 21 au 27/12 vs 30 h ; ouvert ~1,5 h.
 
 ## Priorités
 1. **exp-02 ComeUp** — la mieux notée (30/45, confiance high). Bloque uniquement sur **A-07** (micro-entreprise). Vidéos faites par l'agence (`livrables/comeup/videos/`, `scripts/record_demos.py`, T-04 annulée). **Critique passe 4 fiches+vidéos (26/11)** : S3 publiable ; S1 et S2 corrigées puis passe 5 : tout à 4. **Les 3 fiches + vidéos sont prêtes à publier** dès le oui à A-07 (seul point à confirmer ce jour-là : le délai « sous 48 h ouvrées »).
@@ -59,7 +53,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 
 ## En attente de Baptiste (3 approbations + 2 tâches)
 - **T-09** (15 min, 21/12) : RTT 2026 non pris → message à la paie (exp-09). Urgent avant le 31/12.
-- **A-09** (13/12) : ouvrir Fortuneo avant le 20/12, sinon BoursoBank. 0 €.
+- **A-09** (13/12) : prime bancaire ; Fortuneo possible jusqu au 11/01/2027 (revu 27/12), sinon BoursoBank. 0 €.
 - **A-08** (09/12) : candidater agent recenseur 2027, limite Sartrouville 31/12.
 - **A-07** (24/11) : créer la micro-entreprise maintenant. 0 €. Débloque exp-02, sites vitrines, GBP, Codeur.com, fiches-produits-ia.
 - **T-08** (40 min, 30/11) : photos de 6-10 objets à vendre (exp-06).
