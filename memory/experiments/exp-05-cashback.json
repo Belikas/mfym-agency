@@ -8,12 +8,17 @@
  "cost_eur": 0,
  "hours_budget": 0.5,
  "kill_date": "2026-12-30",
- "status": "ready",
+ "status": "parked",
  "results": [
   {
    "date": "2026-11-29",
    "note": "Préparé, pas lancé. Plateforme choisie sur memory/benchmarks/cashback-plateformes.md : eBuyClub (seuil de retrait 10 EUR bonus inclus, Trustpilot 4,3 sur 16 062 avis), Poulpeo en repli. Validation sous 28 j réaliste seulement chez Cdiscount (~18 j) et Carrefour (~27 j) ; Fnac 39 j, Darty 70 j. Pas de cashback Amazon ni Booking. Confiance low (bonus non publié, taux gonflés par le Black Friday). Lancement le 30/11 seulement si le directeur met exp-01 en pause (3 tests max) ; tâche pré-rédigée dans memory/drafts/tache-exp05-cashback.md, non envoyée tant que Baptiste ne répond à rien."
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Kill date atteinte sans lancement (tâche jamais envoyée, Baptiste muet depuis le 05/12). Parké, pas tué : hypothèse non testée. 0 € mesuré."
   }
  ],
- "owner_agent": "directeur"
+ "owner_agent": "directeur",
+ "decision": "parked"
 }

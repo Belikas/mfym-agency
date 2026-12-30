@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:45:00+01:00",
+ "updated": "2026-12-30T08:00:00+01:00",
  "scoring": "total = 2×délai + 2×preuve + revenu + coût + heures + automatisation + risque (max 45)",
  "leads": [
   {
@@ -496,93 +496,111 @@
    "id": "idfm-remboursement-ponctualite-navigo",
    "name": "Remboursement annuel de ponctualité Île-de-France Mobilités (abonnés Navigo annuel)",
    "category": "droits-non-reclames",
-   "description": "Chaque printemps IDFM rembourse un demi-mois à un mois de forfait aux abonnés d'un axe dont la ponctualité est passée sous 80 % pendant au moins 3 mois dans l'année. Campagne 2026 ouverte du 10 mars au 7 avril 2026 pour les abonnés annuels ; la prochaine devrait suivre le même calendrier (non confirmé). Récurrent chaque année, un seul formulaire en ligne.",
+   "description": "Remboursement annuel d'un demi-mois (45,40 EUR) à un mois (90,80 EUR) de Navigo aux abonnés Navigo Annuel ou Mois, imagine R, Senior, ayant détenu le forfait 3 mois ou plus sur un axe RER/Transilien sous 80 % de ponctualité 3 mois ou plus. Campagne 2026 (année 2025) du 10/03 au 07/04/2026 : 5 axes seulement (RER B Aulnay-Mitry et Aulnay-CDG2, C Dourdan-La Norville, D Vigneux-Corbeil et Creil-Goussainville), contre 15 en 2023. Résidence ou travail dans une commune de l'axe (hors Paris intra-muros). Campagne 2027 non annoncée (mars probable). C'est une réduction de dépense, pas un revenu. PREREQUIS A VERIFIER AUPRES DE BAPTISTE : habite ou travaille-t-il dans une commune de l'un de ces 5 axes et a-t-il un Navigo depuis 3 mois ou plus en 2026 (oui/non) ? Non = clore la piste. Partage avec la part employeur 50 % : aucun texte, probablement 100 % pour lui (non prouvé).",
    "edge": "Geste unique de 10 min par an ; l'agence surveille l'ouverture de la campagne et pré-remplit les données. Valable seulement s'il détient un Navigo annuel sur un axe éligible (à vérifier : l'agence ne sait pas quelle ligne il prend).",
    "sources": [
     {
-     "url": "https://www.iledefrance-mobilites.fr/actualites/campagne-2026-remboursement-qualite-de-service-transports",
+     "url": "https://www.iledefrance-mobilites.fr/conditions-generales-remboursement-ponctualite-2025",
      "kind": "site officiel",
      "financial_interest": false,
-     "finding": "Cinquième campagne annuelle de remboursement de ponctualité pour les abonnés Navigo annuel, Senior et imagine R ; plateforme ouverte en mars 2026."
+     "finding": "CGR lu en entier : dépôt 10/03-07/04/2026, Navigo Annuel et Mois éligibles, 0,5 ou 1 mois de forfait, Paris intra-muros exclu sauf travail en commune éligible, versé au Payeur, un remboursement par campagne."
+    },
+    {
+     "url": "https://www.iledefrance-mobilites.fr/en/actualites/campagne-2026-remboursement-qualite-de-service-transports",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Campagne 2026 : 5 axes RER B, C, D seulement (15 axes en 2023) ; dépôt 100 % en ligne."
     },
     {
      "url": "https://www.iledefrance-mobilites.fr/aide-et-contacts/dedommagements-et-remboursements/montant-du-remboursement",
      "kind": "site officiel",
      "financial_interest": false,
-     "finding": "Axe éligible si ponctualité mensuelle < 80 % pendant au moins 3 mois ; 3 à 5 mensualités détenues = demi-mois de forfait, 6 à 9 = un mois."
+     "finding": "Montant calculé sur le dernier forfait détenu, affiché en fin de demande ; aucune mention de part employeur."
     },
     {
-     "url": "https://www.lebonbon.fr/paris/news/rer-retard-campagne-remboursement-ouvre-ce-mercredi/",
-     "kind": "média / comparateur",
+     "url": "https://www.iledefrance-mobilites.fr/actualites/passe-navigo-augmentation-pourquoi",
+     "kind": "site officiel",
      "financial_interest": false,
-     "finding": "Presse locale : ouverture de la campagne de remboursement, démarche en ligne."
+     "finding": "Navigo 90,80 EUR/mois en 2026 (annuel 998,80 EUR), donc gain brut de 45 à 91 EUR par an (résultat de recherche non ouvert)."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": true,
    "scores": {
-    "time_to_first_euro": 2,
-    "evidence": 4,
+    "time_to_first_euro": 1,
+    "evidence": 3,
     "monthly_revenue": 1,
     "startup_cost": 5,
     "baptiste_hours": 5,
     "automation": 2,
     "risk": 5
    },
-   "total": 30,
-   "est_monthly_eur": 8,
+   "total": 26,
+   "est_monthly_eur": 5,
    "startup_cost_eur": 0,
-   "first_euro_days": 90,
-   "legal_notes": "Aucun statut requis. Remboursement d'un titre de transport, pas un revenu ; il vient en déduction si frais réels sont déclarés (cohérence avec frais-reels-declaration-2027).",
-   "first_test": "Baptiste indique s'il a un Navigo annuel et sa ligne (1 réponse oui/non + ligne) ; l'agence compare avec la liste des axes éligibles IDFM puis programme un rappel en mars 2027.",
+   "first_euro_days": 120,
+   "legal_notes": "Aucun statut requis. Remboursement d'un titre de transport, pas un revenu ; sans impact fiscal sauf frais réels. Benchmark : memory/benchmarks/idfm-remboursement-ponctualite.md.",
+   "first_test": "Question oui/non à Baptiste : habite ou travaille-t-il dans une commune des 5 axes (RER B Aulnay-Mitry/CDG2, C Dourdan-La Norville, D Vigneux-Corbeil/Creil-Goussainville) avec un Navigo depuis 3 mois ou plus ? Si oui, rappel mars 2027 ; sinon clore.",
    "status": "scored",
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   {
    "id": "stockage-cave-garage-costockage",
    "name": "Location d'une cave ou d'un garage en stockage entre particuliers (Jestocke, Costockage)",
    "category": "location-actifs",
-   "description": "Si Baptiste dispose d'une cave, d'un box ou d'un garage inutilisé, le louer en costockage : ordre de grandeur IDF 35 à 120 EUR/mois pour 1 à 5 m2, 120 à 220 EUR pour 5 à 10 m2 ; annonces parisiennes relevées de 40 EUR (cave 2 m2) à 328 EUR (garage 8 m2). Récurrent sans présence quotidienne. Actif à confirmer.",
+   "description": "Louer une cave, un box ou un garage vide en costockage sur Jestocke (Costockage est devenu Kostok, self-stockage pro). Relevé 30/12/2026 : 1102 annonces à Paris, caves 12-20 EUR/m2 (5 m2 : 65-89 EUR ; 2 m2 : 35-40 EUR), garages grande couronne 89-131 EUR pour 9-17 m2. Propriétaire sans commission ; 20 % TTC de frais payés en plus par le locataire depuis le 01/12/2026. Marché saturé (séries de caves, HLM). Occupation et délai de location non visibles. Net réaliste 35-55 EUR/mois (micro-foncier : 30 % d'abattement puis IR + 17,2 % de prélèvements sociaux). PREREQUIS A VERIFIER AUPRES DE BAPTISTE : est-il propriétaire (pas locataire) d'une cave, d'un box ou d'un garage inutilisé (oui/non) ? Locataire = clore (sous-location sans accord écrit interdite, loyer plafonné).",
    "edge": "Une annonce rédigée et photographiée une fois (action de 30 min), puis remise de clé ponctuelle ; l'agence rédige l'annonce et surveille les messages à sa place.",
    "sources": [
     {
-     "url": "https://businessornot.fr/creation-entreprise/louer-son-garage-comme-espace-de-stockage-en-2026-jusqua-720-eur-par-an",
-     "kind": "média / comparateur",
-     "financial_interest": false,
-     "finding": "Article 2026 : fourchettes de prix de location en IDF selon la surface (35 à 280 EUR/mois), à prendre comme ordres de grandeur."
-    },
-    {
-     "url": "https://www.generali.fr/actu/location-cave-box-garage/",
-     "kind": "média / comparateur",
-     "financial_interest": false,
-     "finding": "Assureur : cadre et précautions de la location d'une cave ou d'un box entre particuliers."
-    },
-    {
-     "url": "https://www.laposte.fr/demenager/costockage",
-     "kind": "média / comparateur",
+     "url": "https://www.jestocke.com/garde-meuble/france/paris/",
+     "kind": "marketplace",
      "financial_interest": true,
-     "finding": "La Poste présente le costockage entre particuliers comme usage répandu pour déménager."
+     "finding": "Page lue le 30/12/2026 : 1102 offres Paris, prix de 35 EUR (1 m2) à 324 EUR (18 m2), nombreuses séries de caves multi-lots."
+    },
+    {
+     "url": "https://www.jestocke.com/cgu/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Art. 9 : frais de service 20 % TTC (min 5 EUR) à la charge du locataire pour les locations confirmées depuis le 01/12/2026 ; propriétaire sans commission ; copropriété à vérifier par le propriétaire."
+    },
+    {
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1991",
+     "kind": "site officiel",
+     "financial_interest": false,
+     "finding": "Location nue : micro-foncier jusqu'à 15 000 EUR, abattement 30 %, prélèvements sociaux 17,2 %."
+    },
+    {
+     "url": "https://www.pap.fr/locataire/durant-bail/sous-location-ce-que-vous-avez-le-droit-de-faire-et-ce-qui-est-interdit/a31284",
+     "kind": "média / comparateur",
+     "financial_interest": false,
+     "finding": "Sous-location : accord écrit du bailleur obligatoire, loyer plafonné au prorata, sinon résiliation du bail et reversement des loyers."
+    },
+    {
+     "url": "https://www.costockage.fr/",
+     "kind": "marketplace",
+     "financial_interest": true,
+     "finding": "Costockage est désormais adossé à Kostok, centres de self-stockage automatisés : pas d'offre P2P visible."
     }
    ],
-   "confidence": "med",
+   "confidence": "low",
    "evidenced": true,
    "scores": {
     "time_to_first_euro": 3,
-    "evidence": 4,
+    "evidence": 3,
     "monthly_revenue": 2,
     "startup_cost": 5,
     "baptiste_hours": 3,
     "automation": 2,
-    "risk": 4
+    "risk": 3
    },
-   "total": 30,
-   "est_monthly_eur": 60,
+   "total": 27,
+   "est_monthly_eur": 45,
    "startup_cost_eur": 0,
-   "first_euro_days": 21,
-   "legal_notes": "Revenus fonciers (déclaration 2042) sous le plafond micro-foncier ; pas de micro-entreprise. Vérifier le règlement de copropriété et l'assurance (RC) avant de louer. Piste conditionnée à la possession d'un espace : à confirmer avec Baptiste (cave/box ?).",
-   "first_test": "Baptiste répond oui/non à « as-tu une cave, un box ou un garage utilisable ? » ; si oui, il envoie 3 photos (30 min) pour l'annonce rédigée par l'agence.",
+   "first_euro_days": 30,
+   "legal_notes": "Propriétaire : revenus fonciers (2042, micro-foncier jusqu'à 15 000 EUR, 30 % d'abattement, 17,2 % de prélèvements sociaux). Garage loué séparément : TVA par principe (franchise en base à confirmer au BOFiP). Locataire : sous-location sans accord écrit du bailleur interdite, loyer plafonné. Vérifier règlement de copropriété et assurance. Benchmark : memory/benchmarks/costockage-cave-garage.md.",
+   "first_test": "Question oui/non à Baptiste : propriétaire d'une cave, d'un box ou d'un garage inutilisé ? Si oui, 3 photos (30 min), annonce rédigée par l'agence.",
    "status": "scored",
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   {
    "id": "avoirs-oublies-ciclade-agira",

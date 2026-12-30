@@ -101,3 +101,7 @@ Aucun des deux n'a été publié (A-07 et A-04 sans réponse depuis le 24/11 et 
 - **Équipe : aucune embauche, aucun licenciement.** Chercheur seul productif (2 benchmarks + recherche hebdo livrés, notes revues à la baisse à juste titre). Critique, rédacteur, atelier inactifs depuis le 08/12 et le 26/11 faute d'entrée (tout bloqué sur Baptiste), coût nul à l'arrêt. Le manque réel n'est pas une compétence mais la disponibilité de Baptiste : aucun agent ne le comble.
 - **Pas de nouvelle demande** : « une seule à la fois » tient ; IDFM et cave/garage se grefferont sur la première réponse de Baptiste.
 - Journal : entrées du 22 au 25/11 archivées dans `memory/archives/journal-2026-11.md`.
+
+## 2026-12-30 — Run quotidien 07:30
+- exp-05 cashback parké à sa kill date (jamais lancé, hypothèse non testée).
+- Benchmarks : IDFM ponctualité 30→26 (réduction de dépense 45-91 €/an, 5 axes RER en 2026), costockage 30→27 (Jestocke 1 102 annonces Paris, 0 % commission propriétaire, 35-55 €/mois net, propriétaire seulement). Leçon du 14/12 confirmée (-3 à -4 points). Aucune des deux ne rapproche des 1 000 €/mois : questions oui/non à greffer sur la prochaine réponse de Baptiste, pas avant.

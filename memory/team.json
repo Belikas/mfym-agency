@@ -21,8 +21,8 @@
    "hired": "2026-11-22",
    "file": "CLAUDE.md",
    "current_task": "",
-   "last_run": "2026-12-27T10:50:00+01:00",
-   "last_result": "Hebdo 27/12 : cible 31/08/2027, pipeline 192 (+30), équipe inchangée, journal archivé",
+   "last_run": "2026-12-30T07:50:00+01:00",
+   "last_result": "Quotidien 30/12 : exp-05 parké à sa kill date, 2 pistes benchmarkées et rétrogradées",
    "review_2026_12_27": "Revue 27/12 : 3 runs réels en 7 jours (21, 23, 27/12), 13 runs sautés skipped_idle (économie de quota voulue). Décisions tenues : exp-06 parked, exp-09 lancé, renfort-soldes garé. Résultat business nul : tout attend Baptiste."
   },
   {
@@ -42,8 +42,8 @@
    "status": "active",
    "hired": "2026-11-22",
    "file": ".claude/agents/chercheur.md",
-   "last_run": "2026-12-27T10:40:00+01:00",
-   "last_result": "Recherche hebdo 27/12 : +30 pistes (20 catégories, 7 types de sources, 4 evidenced), top IDFM ponctualité 30, cave/garage 30 ; Fortuneo prolongée au 11/01",
+   "last_run": "2026-12-30T07:45:00+01:00",
+   "last_result": "Benchmarks IDFM ponctualité 30→26 (réduction de dépense, 45-91 €/an, 5 axes RER) et costockage 30→27 (Jestocke saturé, 35-55 €/mois si propriétaire)",
    "current_task": "",
    "review_2026_12_27": "Revue 27/12 : seul agent productif (benchmarks rachat-rtt 21/12 et renfort-soldes 23/12 livrés, notes revues à la baisse à juste titre, 32->27 et 30->23). Gardé tel quel. Correction toujours en attente d'une session surveillée : consigne « délégation en avant-plan » dans chercheur.md (édition de .claude/ refusée aux runs)."
   },

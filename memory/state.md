@@ -1,8 +1,10 @@
-# État de l'agence — mis à jour le 27/12/2026 10:50
+# État de l'agence — mis à jour le 30/12/2026 07:50
+
+**30/12 :** exp-05 cashback → parked (kill date, jamais lancé). Benchmarks faits : IDFM 30→26, cave/garage 30→27 (`benchmarks/idfm-remboursement-ponctualite.md`, `costockage-cave-garage.md`) ; questions à greffer : Navigo sur un des 5 axes RER éligibles ? propriétaire d'une cave/box ? **01/01 : parker exp-09 si T-09 muette, clore agent-recenseur-2027 (A-08).** Fortuneo A-09 jusqu'au 11/01.
 
 **Hebdo 27/12 : cible 1 000 €/mois → 31/08/2027.** 0 € en décembre, 0 h de Baptiste livrée, silence depuis le 05/12. Pipeline 192 (+30 ; top nouveaux : IDFM ponctualité 30 si Navigo annuel, cave/garage 30 si possédé — à greffer sur sa première réponse, pas avant). **Offre Fortuneo FTNSEA prolongée au 11/01/2027** : un oui à A-09 avant cette date rouvre Fortuneo (250 €), sinon BoursoBank. Équipe inchangée. Journal 22-25/11 archivé (`archives/journal-2026-11.md`).
 
-**Échéances :** T-09 RTT et A-08 recenseur (Sartrouville) ferment le 31/12 → au 01/01, parker exp-09 si T-09 muette et agent-recenseur-2027. exp-05 cashback (ready, jamais envoyé) : kill date 30/12 → parker. Suivants `scored` à greffer sur la première réponse : avoirs-oublies-ciclade (29, 5 min), droits-salarie-fmd-pee (29), idfm-remboursement-ponctualite-navigo (30). frais-reels-2027 (30) : mars.
+**Échéances :** T-09 RTT et A-08 recenseur (Sartrouville) ferment le 31/12 → au 01/01, parker exp-09 si T-09 muette et agent-recenseur-2027. Suivants `scored` à greffer sur la première réponse : avoirs-oublies-ciclade (29, 5 min), droits-salarie-fmd-pee (29), idfm-remboursement-ponctualite-navigo (30). frais-reels-2027 (30) : mars.
 
 **23/12 :** renfort-soldes-hiver → parked 23/45. **21/12 :** exp-06 → parked (T-08 reste ouverte pour janvier) ; exp-09 rachat RTT lancé (T-09, 15 min, ~640-810 € nets one-off ; PLFSS 2027 adopté le 18/12 le rendrait permanent, promulgation non confirmée). **20/12 :** exp-02/03 → parked (jamais publiés). Run 07:30 sauté si rien de nouveau, sauf le mercredi.
 
@@ -30,7 +32,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 - Détails : `memory/benchmarks/facturer-sans-statut.md`, `statut-artiste-auteur.md`, `canaux-hors-reddit-exp03.md`.
 
 ## Revue hebdo 27/12
-- Pipeline : 192 pistes (+30, 20 catégories, 7 types de sources, 4 evidenced). Aucune récurrente ≥300 €/mois prouvée. Détail : `memory/drafts/recherche-hebdo-2026-12-27.json`. Fusion : `python scripts/merge_research.py <fichier>`. Leçon du 14/12 : pistes sans statut surévaluées de 5-8 points avant benchmark → benchmarker IDFM et cave/garage mercredi 30/12.
+- Pipeline : 192 pistes (+30, 20 catégories, 7 types de sources, 4 evidenced). Aucune récurrente ≥300 €/mois prouvée. Détail : `memory/drafts/recherche-hebdo-2026-12-27.json`. Fusion : `python scripts/merge_research.py <fichier>`. Leçon du 14/12 : pistes sans statut surévaluées de 5-8 points avant benchmark → fait le 30/12 (26 et 27).
 - Équipe inchangée (chercheur seul actif ; rédacteur/critique rien depuis le 08/12, atelier depuis le 26/11, faute d'entrée). Heures Baptiste : 0 h livrée du 21 au 27/12 vs 30 h ; ouvert ~1,5 h.
 
 ## Priorités
@@ -47,7 +49,7 @@ Tout vérifié en source primaire aujourd'hui. Les 3 voies de contournement sont
 | exp-02-comeup-gigs | **parked 20/12** (prêt à publier) | publication + 21 j | A-07 |
 | exp-03-skills-gumroad | **parked 20/12** (prêt à publier) | publication + 14 j | A-04 + compte community.n8n.io |
 | exp-04-primes-bancaires | blocked | 31/01 | A-09 |
-| exp-05-cashback | ready (repli) | 30/12 | non envoyé |
+| exp-05-cashback | **parked 30/12** | — | jamais envoyé |
 - **exp-06** (34/45, meilleur total `scored` depuis l'hebdo) : Baptiste photographie 6-10 objets ≥15 €, l'agence rédige annonces + prix, critique sur la grille de `benchmarks/vente-affaires-personnelles.md` (8 critères, ≥4/5) avant envoi. Non imposable (service-public F31725), 0 frais vendeur Vinted/Leboncoin. Interdit : acheter pour revendre. **robots.txt Vinted interdit ClaudeBot → aucune collecte de prix sur Vinted** ; prix estimés ailleurs, vérifiés par Baptiste dans l'appli. Une vente avant le 12/12 pour être payé avant le 22/12. À réception des photos (inbox type photo) : rédacteur → critique → tâche T-09 « publier » groupée.
 - Repli si exp-06 meurt : shopmium-quoty-odr **rétrogradée 29/45 le 05/12** (confiance low, ~8 €/mois, Quoty probablement fermée ; `benchmarks/shopmium-quoty-odr.md`, brouillon `drafts/exp-07-...json`). Repli faible : à re-trancher à l'hebdo 06/12 face aux autres 29-31 `scored`. Extension Chrome parquée le 29/11.
 
